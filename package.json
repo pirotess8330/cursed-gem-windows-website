@@ -1,0 +1,24 @@
+{
+  "name": "cursed-gem-windows-website",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev --host 0.0.0.0",
+    "build": "astro build",
+    "check": "astro check",
+    "test": "node scripts/check-site.mjs",
+    "preview": "astro preview --host 0.0.0.0",
+    "test:browser": "node scripts/browser-qa.mjs",
+    "test:performance": "node scripts/performance-qa.mjs"
+  },
+  "dependencies": {
+    "astro": "7.4.5"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "@axe-core/playwright": "4.14.0",
+    "playwright": "1.62.1",
+    "typescript": "5.9.3"
+  }
+}

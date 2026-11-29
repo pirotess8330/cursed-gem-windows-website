@@ -1,0 +1,50 @@
+---
+import LookPreview from "../components/LookPreview.astro";
+import Layout from "../layouts/Layout.astro";
+import Intro from "../components/Intro.astro";
+import Media from "../components/Media.astro";
+---
+
+<Layout
+  title="Gemstones, frames and opal finishes"
+  description="Explore gemstone designs, ornamental frames, color palettes and opal finishes in Cursed Gem Windows, an atmospheric Android puzzle game."
+>
+  <Intro
+    title="Make every jewel your own."
+    description="A collection of small, beautiful choices. Find the colors and details that feel like you."
+  />
+  <section class="wrap section">
+    <div class="split">
+      <div>
+        <p class="eyebrow">Your own light</p>
+        <h2>
+          Details worth
+          <br />
+          <em>looking closer.</em>
+        </h2>
+        <p>
+          Customize gemstone designs, frames, palettes and finishes. Some visual
+          customization is offered through optional purchases.
+        </p>
+      </div>
+      <Media id="PUBLIC-CUSTOM" />
+    </div>
+    <div class="split section">
+      {[
+        "Gemstone designs",
+        "Ornamental frames",
+        "Color palettes",
+        "Opal finishes",
+      ].map((name, i) => (
+        <article>
+          <h2>{name}</h2>
+          <Media id={`CUSTOM-0${i + 1}`} />
+        </article>
+      ))}
+    </div>
+    <LookPreview />
+    <Media id="CUSTOM-05" />
+    <Media id="CUSTOM-06" />
+    <Media id="VID-09" />
+  </section>
+</Layout>

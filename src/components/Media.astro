@@ -1,0 +1,94 @@
+---
+import manifest from "../data/media-manifest.json";
+import { url, review } from "../data/site";
+interface Props {
+  id: string;
+  priority?: boolean;
+  class?: string;
+  sizes?: string;
+}
+const {
+  id,
+  priority = false,
+  class: cls = "",
+  sizes = "(max-width: 760px) 100vw, (max-width: 1050px) 50vw, 45vw",
+} = Astro.props;
+const item = manifest.find((m) => m.id === id || m.aliases.includes(id));
+const available = item?.path && item.approval === "public-approved";
+---
+
+{available && item?.type === "video" ? (
+  <figure class="media">
+    <video
+      controls
+      preload="none"
+      width={item.targetWidth}
+      height={item.targetHeight}
+      poster={item.poster ? url(item.poster) : undefined}
+    >
+      <source src={url(item.path!)} type="video/mp4" />
+      {item.captions && (
+        <track
+          kind="captions"
+          src={url(item.captions)}
+          srclang="en"
+          label="English"
+          default
+        />
+      )}
+      <a href={url(item.path!)}>Download {item.alt}</a>
+    </video>
+    <figcaption>{item.alt}</figcaption>
+  </figure>
+) : available && item ? (
+  <figure class:list={["media", cls]} data-asset={id}>
+    <img
+      src={url(item.path!)}
+      alt={item.alt}
+      width={item.targetWidth}
+      height={item.targetHeight}
+      srcset={
+        item.variants.length
+          ? item.variants
+              .map((v) => `${url(v.path)} ${v.width}w`)
+              .concat(`${url(item.path!)} ${item.targetWidth}w`)
+              .join(", ")
+          : undefined
+      }
+      sizes={sizes}
+      loading={priority ? "eager" : "lazy"}
+      fetchpriority={priority ? "high" : "auto"}
+      decoding="async"
+    />
+    <figcaption>{item.alt}</figcaption>
+  </figure>
+) : item?.externalUrl && item.approval === "public-approved" ? (
+  <div class="video-link">
+    <p>{item.alt}</p>
+    <a
+      class="button"
+      href={item.externalUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Watch on YouTube ↗
+    </a>
+    <p class="fineprint">
+      Opens YouTube in a new tab. Its privacy policy applies.
+    </p>
+  </div>
+) : review && item ? (
+  <div
+    class:list={["media-placeholder", cls]}
+    style={`--ratio:${item.aspectRatio.replace(":", "/")}`}
+    data-asset={id}
+  >
+    <span class="asset-id">{id}</span>
+    <strong>{item.alt}</strong>
+    <small>
+      {item.type} · {item.targetWidth} × {item.targetHeight} ·{" "}
+      {item.aspectRatio}
+    </small>
+    <small>{item.status.replaceAll("-", " ")} · Awaiting approved media</small>
+  </div>
+) : null}

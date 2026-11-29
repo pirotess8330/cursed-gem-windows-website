@@ -1,0 +1,93 @@
+---
+import choices from "../data/customization.json";
+import manifest from "../data/media-manifest.json";
+import Media from "./Media.astro";
+import { url } from "../data/site";
+interface Choice {
+  label: string;
+  mediaId: string;
+}
+const approved = (items: Choice[]) =>
+  items
+    .map((c) => ({
+      ...c,
+      media: manifest.find(
+        (m) => m.id === c.mediaId && m.path && m.approval === "public-approved",
+      ),
+    }))
+    .filter((c) => c.media);
+const gemstones = approved(choices.gemstones);
+const frames = approved(choices.frames);
+const ready = gemstones.length > 0 && frames.length > 0;
+---
+
+<section class="preview section" data-customization>
+  <p class="eyebrow">Promotional look preview</p>
+  <h2>A setting for your imagination.</h2>
+  <p>
+    A limited look preview using approved game components. Website selections do
+    not change your game.
+  </p>
+  {ready ? (
+    <>
+      <fieldset>
+        <legend>Choose a look</legend>
+        <label>
+          Gemstone
+          <select data-layer="gemstone">
+            {gemstones.map((c) => (
+              <option data-src={url(c.media!.path!)}>{c.label}</option>
+            ))}
+          </select>
+        </label>
+        <label>
+          Frame
+          <select data-layer="frame">
+            {frames.map((c) => (
+              <option data-src={url(c.media!.path!)}>{c.label}</option>
+            ))}
+          </select>
+        </label>
+      </fieldset>
+      <div class="look-layers" data-preview-output aria-live="polite">
+        <img
+          data-layer="gemstone"
+          src={url(gemstones[0].media!.path!)}
+          alt={gemstones[0].label}
+          width="600"
+          height="600"
+        />
+        <img
+          data-layer="frame"
+          src={url(frames[0].media!.path!)}
+          alt={frames[0].label}
+          width="600"
+          height="600"
+        />
+      </div>
+    </>
+  ) : (
+    <>
+      <p>
+        Interactive samples will be added when approved component artwork is
+        available.
+      </p>
+      <fieldset disabled>
+        <legend>Preview not available yet</legend>
+        <label>
+          Gemstone
+          <select>
+            <option>Samples awaiting approval</option>
+          </select>
+        </label>
+        <label>
+          Frame
+          <select>
+            <option>Samples awaiting approval</option>
+          </select>
+        </label>
+      </fieldset>
+      <Media id="CUSTOM-07" />
+    </>
+  )}
+</section>

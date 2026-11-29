@@ -1,0 +1,174 @@
+---
+import "../styles/global.css";
+import manifest from "../data/media-manifest.json";
+import { url, review, parent, contact } from "../data/site";
+interface Props {
+  title: string;
+  description: string;
+  noindex?: boolean;
+  accent?: string;
+}
+const { title, description, noindex = false, accent = "#cdb17c" } = Astro.props;
+const social = manifest.find(
+  (m) => m.id === "SOCIAL-01" && m.path && m.approval === "public-approved",
+);
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const navigation = [
+  ["", "Home"],
+  ["gameplay/", "Gameplay"],
+  ["chapels/", "Chapels"],
+  ["grand-restorations/", "Restorations"],
+  ["customization/", "Customization"],
+  ["gallery/", "Gallery"],
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{title} | Cursed Gem Windows</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta
+      name="robots"
+      content={review || noindex ? "noindex, nofollow" : "index, follow"}
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title + " | Cursed Gem Windows"} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta
+      name="twitter:card"
+      content={social ? "summary_large_image" : "summary"}
+    />
+    {social?.path && (
+      <>
+        <meta
+          property="og:image"
+          content={new URL(url(social.path), Astro.site)}
+        />
+        <meta property="og:image:alt" content={social.alt} />
+        <meta
+          name="twitter:image"
+          content={new URL(url(social.path), Astro.site)}
+        />
+      </>
+    )}
+    <link
+      rel="icon"
+      type="image/png"
+      href={url("assets/branding/favicon.png")}
+    />
+    <meta name="theme-color" content="#0b0e12" />
+    <link
+      rel="preload"
+      href={url("assets/fonts/display.woff2")}
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        name: "Cursed Gem Windows",
+        url: new URL(url(), Astro.site).href,
+        description,
+      })}
+    />
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        name: "Cursed Gem Windows",
+        operatingSystem: "Android",
+        applicationCategory: "GameApplication",
+        genre: ["Puzzle", "Jewel sorting"],
+        description:
+          "An upcoming atmospheric jewel sorting and stained-glass restoration puzzle game.",
+        author: {
+          "@type": "Organization",
+          name: "Velvet & Pixel",
+          url: parent,
+        },
+      })}
+    />
+  </head>
+  <body data-review={String(review)} style={`--accent:${accent}`}>
+    <a class="skip" href="#main">
+      Skip to content
+    </a>
+    {review && (
+      <div class="review-banner">
+        Design review · Game not yet released · Public launch disabled
+      </div>
+    )}
+    <header class="site-header">
+      <a class="wordmark" href={url()} aria-label="Cursed Gem Windows home">
+        Cursed Gem <span>Windows</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary">
+        {navigation.map(([href, label]) => (
+          <a
+            href={url(href)}
+            aria-current={Astro.url.pathname === url(href) ? "page" : undefined}
+          >
+            {label}
+          </a>
+        ))}
+      </nav>
+      <details class="mobile-nav">
+        <summary>
+          Menu <span aria-hidden="true">☰</span>
+        </summary>
+        <nav aria-label="Mobile primary">
+          {navigation.map(([href, label]) => (
+            <a href={url(href)}>{label}</a>
+          ))}
+        </nav>
+      </details>
+    </header>
+    <main id="main">
+      <slot />
+    </main>
+    <footer>
+      <div class="footer-intro">
+        <a class="wordmark" href={url()}>
+          Cursed Gem <span>Windows</span>
+        </a>
+        <p>
+          A game by{" "}
+          <a class="studio" href={parent}>
+            <span>Velvet &amp;</span> <b>Pixel</b>
+          </a>
+        </p>
+        <p>Restore what was lost.</p>
+      </div>
+      <nav aria-label="Footer">
+        {[
+          ["content/", "Content & unlocks"],
+          ["news/", "News & updates"],
+          ["faq/", "FAQ"],
+          ["support/", "Support"],
+          ["press/", "Press resources"],
+          ["privacy/", "Privacy"],
+        ].map(([p, t]) => (
+          <a href={url(p)}>{t}</a>
+        ))}
+        <a href={parent}>Velvet &amp; Pixel ↗</a>
+        <a href={`mailto:${contact}`}>Contact the studio ↗</a>
+      </nav>
+      <p class="copyright">
+        © {new Date().getUTCFullYear()} Velvet &amp; Pixel.{" "}
+        <span>Coming to Android.</span>
+      </p>
+    </footer>
+    <script>
+      import "../scripts/interactions";
+    </script>
+  </body>
+</html>

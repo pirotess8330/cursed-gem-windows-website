@@ -1,0 +1,100 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Intro from "../components/Intro.astro";
+import Media from "../components/Media.astro";
+import { url, review } from "../data/site";
+---
+
+<Layout
+  title="How to play — jewel sorting and stained-glass restoration"
+  description="Learn about light-to-dark jewel sorting, Peaceful and Challenge modes, window restoration and three gate mini-games in Cursed Gem Windows."
+>
+  <Intro
+    title="Follow the gems. Find the light."
+    description="A color sorting puzzle game where each strand brings you closer to a window restored."
+  />
+  <section class="wrap section">
+    <div class="split">
+      <div>
+        <h2>
+          A little order,
+          <br />
+          <em>one jewel at a time.</em>
+        </h2>
+        <p>
+          Arrange luminous jewels from light to dark. As you complete puzzles,
+          discover the stained-glass restoration at the heart of each chapel.
+        </p>
+        <ol class="steps">
+          <li>
+            <h3>Select a jewel</h3>
+            <p>Look at the colors along the strand.</p>
+          </li>
+          <li>
+            <h3>Swap and sort</h3>
+            <p>Bring the jewels into light-to-dark order.</p>
+          </li>
+          <li>
+            <h3>Complete the strand</h3>
+            <p>Finish the sequence and continue your restoration journey.</p>
+          </li>
+        </ol>
+        {review && (
+          <p class="review-note">
+            Final gesture illustrations await verified gameplay captures.
+          </p>
+        )}
+      </div>
+      <Media id="GAME-01" />
+    </div>
+    <div class="split section">
+      <article>
+        <h2>Peaceful</h2>
+        <p>A relaxed way to spend time with color and stained glass.</p>
+        <Media id="GAME-02" />
+      </article>
+      <article>
+        <h2>Challenge</h2>
+        <p>
+          Explore increasing puzzle complexity, including arrangements with up
+          to six strands.
+        </p>
+        <Media id="GAME-03" />
+      </article>
+    </div>
+    <h2>
+      Bring the glass <em>back to life.</em>
+    </h2>
+    <p>
+      Restoring stained-glass windows is part of the journey. Discover
+      collectible artwork across the chapels.
+    </p>
+    <div class="split">
+      <Media id="GAME-04" />
+      <Media id="PUBLIC-COLLECTION" />
+    </div>
+    <section class="section">
+      <p class="eyebrow">At the gates</p>
+      <h2>Three moments of discovery.</h2>
+      <p>
+        Three gate mini-games bring variety to your chapel journey. Detailed
+        instructions will accompany approved captures.
+      </p>
+      <div class="three-col">
+        {["Connect the Light", "Gemstone Echoes", "Lantern Weave"].map(
+          (name, i) => (
+            <article>
+              <h3>{name}</h3>
+              <Media id={`GAME-0${i + 5}`} />
+            </article>
+          ),
+        )}
+      </div>
+    </section>
+    <h2>A ritual complete.</h2>
+    <Media id="GAME-08" />
+    <a class="button" href={url("chapels/")}>
+      Explore the chapels ↗
+    </a>
+  </section>
+</Layout>

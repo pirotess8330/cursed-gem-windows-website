@@ -1,0 +1,21 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Intro from "../components/Intro.astro";
+import { url } from "../data/site";
+---
+
+<Layout
+  title="Page not found"
+  description="Find your way back to Cursed Gem Windows."
+  noindex
+>
+  <Intro
+    title="A quiet corner of the chapel."
+    description="This page could not be found."
+  />
+  <p class="wrap">
+    <a class="button" href={url()}>
+      Return home ↗
+    </a>
+  </p>
+</Layout>

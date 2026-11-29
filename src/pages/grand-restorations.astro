@@ -1,0 +1,50 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Intro from "../components/Intro.astro";
+import Comparison from "../components/Comparison.astro";
+import Media from "../components/Media.astro";
+---
+
+<Layout
+  title="Grand Restorations — stained glass on a grand scale"
+  description="Discover the Candlelit Abbey and Moonlit Cathedral Grand Restorations in Cursed Gem Windows. Restore larger stained-glass works piece by piece."
+>
+  <Intro
+    title="Restore something grand."
+    description="A larger canvas for the light. Two distinctive stained-glass restorations, piece by piece."
+  />
+  <section class="wrap section">
+    <p class="eyebrow">Included restoration</p>
+    <h2>Candlelit Abbey</h2>
+    <p>
+      The Abbey Grand Restoration is included. Bring its stained glass together
+      through the restoration experience.
+    </p>
+    <Comparison />
+    <Media id="PUBLIC-ABBEY" />
+    <div class="split">
+      <Media id="GRAND-06" />
+      <Media id="GRAND-09" />
+    </div>
+  </section>
+  <section class="wrap section">
+    <p class="eyebrow">Optional premium restoration</p>
+    <h2>Moonlit Cathedral</h2>
+    <p>
+      A separate premium Grand Restoration in the moonlit world. Its purchase is
+      distinct from access to the free Moonlit Cathedral chapel.
+    </p>
+    <Comparison before="GRAND-03" after="GRAND-04" name="Moonlit Cathedral" />
+    <Media id="PUBLIC-MOONLIT" />
+    <div class="split">
+      <Media id="GRAND-07" />
+      <Media id="GRAND-08" />
+      <Media id="GRAND-10" />
+    </div>
+  </section>
+  <section class="wrap section">
+    <h2>Piece by piece.</h2>
+    <Media id="GRAND-05" />
+    <Media id="VID-05" />
+  </section>
+</Layout>

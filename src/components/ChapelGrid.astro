@@ -1,0 +1,30 @@
+---
+import { chapels } from "../data/chapels";
+import { url } from "../data/site";
+import Media from "./Media.astro";
+---
+
+<div class="chapel-grid">
+  {chapels.map((c) => (
+    <article class="chapel-card" style={`--accent:${c.accent}`}>
+      <a href={url(`chapels/${c.slug}/`)}>
+        <Media
+          sizes="(max-width: 440px) calc(100vw - 40px), (max-width: 1050px) 45vw, 395px"
+          id={`CHAPEL-${c.slug}-COVER`}
+        />
+        <div class="card-copy">
+          <p class="eyebrow">
+            {c.access === "free"
+              ? "Included · 30 levels"
+              : "Premium · 6 opening levels free"}
+          </p>
+          <h3>{c.name}</h3>
+          <p>{c.description}</p>
+          <span class="text-link">
+            Enter the chapel <span aria-hidden="true">↗</span>
+          </span>
+        </div>
+      </a>
+    </article>
+  ))}
+</div>

@@ -1,0 +1,28 @@
+# Deployment and launch checklist
+
+**Not authorized for public launch. No Pages deployment has been performed.**
+
+Confirmed project repository: `pirotess8330/cursed-gem-windows-website`. Confirmed eventual project base: `/cursed-gem-windows-website/`. The default Astro site origin is `https://pirotess8330.github.io`. All navigation/media paths use the base helper. Parent studio is a separate external link.
+
+Validation runs on main pushes and pull requests with concurrency cancellation, npm cache, read-only permissions and an eight-minute timeout. It builds/checks both review and production modes without deploying or uploading routine artifacts.
+
+The `Owner-approved production launch` workflow is manual only. It requires a true owner input, main branch, committed `launch-approval.json` approval, all six owner creative media approved, and the `github-pages` environment. It cannot deploy on an ordinary push. Keep approval false until the owner reviews the final site. Configure environment required reviewers if available for this repository/account.
+
+## Owner launch checklist
+
+- [ ] Approve six owner compositions and other public media; resolve launch-critical media gaps.
+- [ ] Confirm current game scope, free access, store status and purchase recovery against actual release.
+- [ ] Review game privacy policy with the final release integrations.
+- [ ] Verify trailer is current; deliver poster, captions and optimized local file if desired.
+- [ ] Review desktop/mobile screenshots and final accessibility/performance findings with real media.
+- [ ] Approve public website launch explicitly; record approval and commit it deliberately.
+- [ ] In repository Settings → Pages, choose **GitHub Actions** as source.
+- [ ] Configure protected `github-pages` environment / allowed main branch where supported.
+- [ ] Set the six media records to public-approved with real paths; run local checks and production build.
+- [ ] Run the manual launch workflow with owner approval checked.
+- [ ] Verify the successful deployment URL, HTTP status, assets, sitemap, robots and key routes before claiming live.
+- [ ] Submit the final sitemap in the verified Search Console property and request indexing.
+
+## Custom domain migration
+
+Set `SITE_URL` to the HTTPS domain origin and `BASE_PATH=/` in build configuration, add the owner's approved domain in Pages and DNS, add a CNAME only after approval, rebuild metadata/sitemap, and validate all links. Do not reuse the project base under a root custom domain. No DNS or repository settings were changed in this implementation.

@@ -1,0 +1,62 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Intro from "../components/Intro.astro";
+import { url, contact } from "../data/site";
+---
+
+<Layout
+  title="Player support"
+  description="Contact Velvet & Pixel for Cursed Gem Windows support, local progress questions and purchase troubleshooting."
+  noindex={false}
+>
+  <Intro
+    title="Let us help you find the light."
+    eyebrow="Player support"
+    description="Contact Velvet & Pixel for Cursed Gem Windows support, local progress questions and purchase troubleshooting."
+  />
+  <div class="wrap prose section">
+    <section>
+      <h2>Contact the studio</h2>
+      <p>
+        Email velvetandpixel@gmail.com with your device model, Android version,
+        game version and the steps that led to the issue. A screenshot can help.
+        Avoid including private payment information.
+      </p>
+    </section>
+    <section>
+      <h2>Before clearing app data</h2>
+      <p>
+        Progress is local. Clearing storage or uninstalling can remove it.
+        Contact support before trying destructive troubleshooting if you want to
+        preserve your progress.
+      </p>
+    </section>
+    <section>
+      <h2>Purchase questions</h2>
+      <p>
+        Check that Google Play uses the purchasing account and that your device
+        is online. Final recovery instructions will be added after release
+        verification. Do not send full payment details.
+      </p>
+    </section>
+    <section>
+      <h2>Release status</h2>
+      <p>
+        Cursed Gem Windows is not yet publicly available. Compatibility, store
+        access and final support instructions will be confirmed at launch.
+      </p>
+    </section>
+    <p>
+      <a
+        class="button"
+        href={`mailto:${contact}?subject=Cursed%20Gem%20Windows%20support`}
+      >
+        Email player support ↗
+      </a>
+    </p>
+    <p>
+      <a href={url("faq/")}>Frequently asked questions</a> ·{" "}
+      <a href={url("privacy/")}>Privacy</a>
+    </p>
+  </div>
+</Layout>

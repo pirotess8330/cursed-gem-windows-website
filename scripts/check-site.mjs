@@ -1,0 +1,74 @@
+import fs from "node:fs";
+import path from "node:path";
+import assert from "node:assert/strict";
+const base = process.env.BASE_PATH || "/cursed-gem-windows-website/";
+const production = process.env.SITE_MODE === "production";
+const walk = (p) =>
+  fs
+    .readdirSync(p, { withFileTypes: true })
+    .flatMap((e) =>
+      e.isDirectory() ? walk(path.join(p, e.name)) : [path.join(p, e.name)],
+    );
+const files = walk("dist");
+const html = files.filter((f) => f.endsWith(".html"));
+const titles = new Set();
+const descriptions = new Set();
+let checked = 0;
+for (const file of html) {
+  const s = fs.readFileSync(file, "utf8");
+  assert.equal(
+    (s.match(/<h1[ >]/g) || []).length,
+    1,
+    `${file} needs exactly one h1`,
+  );
+  const title = s.match(/<title>(.*?)<\/title>/)?.[1];
+  assert(title && !titles.has(title), `${file} unique title`);
+  titles.add(title);
+  const desc = s.match(/name="description" content="([^"]+)"/)?.[1];
+  assert(desc && !descriptions.has(desc), `${file} unique description`);
+  descriptions.add(desc);
+  assert(s.includes('rel="canonical"'), `${file} canonical`);
+  assert(
+    !/drive\.google\.com|docs\.google\.com|AIza|-----BEGIN .*PRIVATE KEY/.test(
+      s,
+    ),
+    `${file} private data`,
+  );
+  if (!production) assert(s.includes("noindex, nofollow"));
+  if (production)
+    assert(!s.includes('class="media-placeholder'), `${file} placeholder leak`);
+  for (const match of s.matchAll(/(?:href|src)="([^"#]+)(?:#[^"]*)?"/g)) {
+    let value = match[1].replaceAll("&amp;", "&");
+    if (!value.startsWith("/")) continue;
+    assert(value.startsWith(base), `${file}: ${value} escapes base`);
+    let local = decodeURIComponent(value.slice(base.length).split("?")[0]);
+    let target = path.join("dist", local);
+    if (value.endsWith("/")) target = path.join(target, "index.html");
+    assert(fs.existsSync(target), `${file}: missing ${value}`);
+    checked++;
+  }
+  assert(
+    !s.includes("play.google.com/store"),
+    `${file} premature download link`,
+  );
+}
+const manifest = JSON.parse(fs.readFileSync("src/data/media-manifest.json"));
+const ids = new Set();
+for (const m of manifest) {
+  for (const id of [m.id, ...m.aliases]) {
+    assert(!ids.has(id), `duplicate ${id}`);
+    ids.add(id);
+  }
+  if (m.path) assert(fs.existsSync("public/" + m.path));
+  assert(!JSON.stringify(m).includes("drive.google.com"));
+}
+for (let i = 1; i <= 17; i++)
+  assert(ids.has(`HOME-${String(i).padStart(2, "0")}`));
+const sitemap = fs.readFileSync("dist/sitemap.xml", "utf8");
+assert(!/\/demo\/|\/media-status\//.test(sitemap));
+assert(
+  fs.readFileSync("dist/demo/index.html", "utf8").includes("noindex, nofollow"),
+);
+console.log(
+  `PASS: ${html.length} HTML pages; ${checked} local references; ${manifest.length} media records; ${ids.size} stable IDs/aliases. ${production ? "Production" : "Review"} safeguards checked.`,
+);

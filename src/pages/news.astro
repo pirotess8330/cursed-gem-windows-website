@@ -1,0 +1,37 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Intro from "../components/Intro.astro";
+import { news } from "../data/news";
+---
+
+<Layout
+  title="News & updates"
+  description="Official Cursed Gem Windows news and future release updates from Velvet & Pixel."
+  noindex={false}
+>
+  <Intro
+    title="The next light is still ahead."
+    eyebrow="News & updates"
+    description="Official Cursed Gem Windows news and future release updates from Velvet & Pixel."
+  />
+  <div class="wrap prose section">
+    <section>
+      <h2>Development continues</h2>
+      <p>
+        Cursed Gem Windows is in development and has not yet been publicly
+        released. Confirmed release announcements and patch notes will appear
+        here when approved. There are no published release announcements yet.
+      </p>
+    </section>
+    {news.map((item) => (
+      <article>
+        <time datetime={item.date}>{item.date}</time>
+        <h2>{item.title}</h2>
+        <p>{item.summary}</p>
+        {item.paragraphs.map((p) => (
+          <p>{p}</p>
+        ))}
+      </article>
+    ))}
+  </div>
+</Layout>

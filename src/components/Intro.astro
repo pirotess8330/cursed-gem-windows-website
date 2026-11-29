@@ -1,0 +1,12 @@
+---
+const { eyebrow = "Discover the game", title, description } = Astro.props;
+---
+
+<section class="page-intro wrap">
+  <p class="eyebrow">{eyebrow}</p>
+  <h1>{title}</h1>
+  <p class="lede">{description}</p>
+  <div class="ornament" aria-hidden="true">
+    ◇
+  </div>
+</section>

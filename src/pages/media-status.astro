@@ -1,0 +1,41 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Intro from "../components/Intro.astro";
+import Media from "../components/Media.astro";
+import manifest from "../data/media-manifest.json";
+import { review } from "../data/site";
+---
+
+<Layout
+  title="Media handoff status"
+  description="Development media integration inventory."
+  noindex
+>
+  <Intro
+    title="Media handoff inventory."
+    description={
+      review
+        ? "Review-only inventory of stable media IDs, approvals and required compositions."
+        : "This internal review page is unavailable in production."
+    }
+  />
+  {review && (
+    <section class="wrap section">
+      <p>
+        {manifest.filter((m) => m.path).length} integrated ·{" "}
+        {manifest.filter((m) => !m.path).length} unresolved
+      </p>
+      <div class="gallery-grid">
+        {manifest.map((m) => (
+          <article>
+            <Media id={m.id} />
+            <p>
+              {m.id} · {m.status}
+            </p>
+            <p>Aliases: {m.aliases.join(", ") || "none"}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+  )}
+</Layout>

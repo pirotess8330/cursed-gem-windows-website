@@ -1,0 +1,23 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import Intro from "../../components/Intro.astro";
+import ChapelGrid from "../../components/ChapelGrid.astro";
+---
+
+<Layout
+  title="Nine fantasy chapels"
+  description="Explore the nine distinct worlds of Cursed Gem Windows, from Candlelit Abbey to Cathedral of Cascades. Four complete free chapels and five premium worlds."
+>
+  <Intro
+    title="Nine worlds, waiting for light."
+    description="A different atmosphere behind every window. Find the chapel that feels like yours."
+  />
+  <section class="wrap section">
+    <p>
+      Four chapels include all 30 levels free. Each of the five premium chapels
+      offers six introductory levels free; the remaining chapel content requires
+      an optional purchase.
+    </p>
+    <ChapelGrid />
+  </section>
+</Layout>

@@ -1,0 +1,69 @@
+---
+import Media from "./Media.astro";
+import manifest from "../data/media-manifest.json";
+import { review, url } from "../data/site";
+const {
+  before = "GRAND-01",
+  after = "GRAND-02",
+  name = "Candlelit Abbey",
+} = Astro.props;
+const first = manifest.find((m) => m.id === before);
+const second = manifest.find((m) => m.id === after);
+const available =
+  first?.path &&
+  second?.path &&
+  first.approval === "public-approved" &&
+  second.approval === "public-approved" &&
+  first.targetWidth === second.targetWidth &&
+  first.targetHeight === second.targetHeight;
+---
+
+{available ? (
+  <div class="comparison" data-comparison>
+    <div class="comparison-images">
+      <img
+        src={url(first.path!)}
+        alt={`${name} before restoration`}
+        width="1600"
+        height="900"
+        loading="lazy"
+      />
+      <img
+        class="comparison-after"
+        src={url(second.path!)}
+        alt={`${name} fully restored`}
+        width="1600"
+        height="900"
+        loading="lazy"
+      />
+    </div>
+    <label>
+      Reveal the restored {name}
+      <input
+        type="range"
+        min="0"
+        max="100"
+        value="50"
+        aria-label={`Reveal restored ${name}`}
+      />
+    </label>
+    <details>
+      <summary>View the two images separately</summary>
+      <Media id={before} />
+      <Media id={after} />
+    </details>
+  </div>
+) : review ? (
+  <div class="comparison-pending">
+    <div class="split">
+      <Media id={before} />
+      <Media id={after} />
+    </div>
+    <p>
+      Comparison reserved for a pixel-aligned, approved before-and-after pair.
+      The interactive reveal activates when both images are delivered.
+    </p>
+  </div>
+) : (
+  <p>Restoration artwork previews will be added as launch approaches.</p>
+)}

@@ -1,0 +1,84 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Intro from "../components/Intro.astro";
+import Media from "../components/Media.astro";
+import manifest from "../data/media-manifest.json";
+import { url } from "../data/site";
+---
+
+<Layout
+  title="Press resources"
+  description="Approved Cursed Gem Windows descriptions, public artwork and media contact for press and creators."
+  noindex={false}
+>
+  <Intro
+    title="A little world, ready to be discovered."
+    eyebrow="Press resources"
+    description="Approved Cursed Gem Windows descriptions, public artwork and media contact for press and creators."
+  />
+  <div class="wrap prose section">
+    <section>
+      <h2>At a glance</h2>
+      <p>
+        Cursed Gem Windows is an upcoming Android puzzle game by Velvet & Pixel.
+        It combines light-to-dark jewel sorting, stained-glass restoration, nine
+        fantasy chapels, gate mini-games and visual customization. It has not
+        yet been publicly released. Release date and pricing are not announced
+        here.
+      </p>
+    </section>
+    <section>
+      <h2>Short description</h2>
+      <p>
+        Restore what was lost. Sort luminous jewels and discover intricate
+        stained-glass windows in an atmospheric gothic fantasy puzzle game.
+      </p>
+    </section>
+    <section>
+      <h2>Long description</h2>
+      <p>
+        Journey through nine distinct chapels, from candlelit interiors to
+        celestial worlds. Choose Peaceful or Challenge gameplay, restore
+        collectible windows, encounter three gate mini-games and personalize
+        your gemstones and frames. Four complete chapels form the free
+        experience, with introductory levels in five additional premium worlds
+        and optional one-time purchases.
+      </p>
+    </section>
+    <section>
+      <h2>Media contact</h2>
+      <p>
+        For press and creator enquiries: velvetandpixel@gmail.com. Download
+        approved public artwork individually below. Production masters and
+        complete premium artwork libraries are not distributed here.
+      </p>
+    </section>
+    <div class="gallery-grid">
+      {manifest
+        .filter(
+          (m) =>
+            m.path &&
+            (m.id.includes("COVER") ||
+              m.id === "CHAPEL-moonlit-cathedral-GAMEPLAY" ||
+              m.id === "PUBLIC-CUSTOM"),
+        )
+        .map((m) => (
+          <article>
+            <Media id={m.id} />
+            <a class="text-link" href={url(m.path!)} download>
+              Download {m.alt} ↓
+            </a>
+          </article>
+        ))}
+    </div>
+    <div class="press-icon">
+      <Media id="BRAND-03" />
+      <a class="text-link" href={url("assets/branding/app-icon.png")} download>
+        Download official app icon ↓
+      </a>
+    </div>
+    <Media id="BRAND-01" />
+    <Media id="PRESS-01" />
+    <Media id="VID-01" />
+  </div>
+</Layout>

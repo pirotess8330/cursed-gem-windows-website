@@ -1,0 +1,47 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Intro from "../components/Intro.astro";
+import { parent } from "../data/site";
+---
+
+<Layout
+  title="Privacy"
+  description="Privacy information for the Cursed Gem Windows website and a link to the game privacy policy."
+  noindex={false}
+>
+  <Intro
+    title="Clear information, in one place."
+    eyebrow="Privacy"
+    description="Privacy information for the Cursed Gem Windows website and a link to the game privacy policy."
+  />
+  <div class="wrap prose section">
+    <section>
+      <h2>This website</h2>
+      <p>
+        This static website does not provide user accounts, registration,
+        purchases or a backend. It does not include analytics, advertising
+        scripts or third-party embedded players. No cookies are set by the
+        website code. Hosting providers may process normal technical request
+        information under their own policies.
+      </p>
+    </section>
+    <section>
+      <h2>The Android game</h2>
+      <p>
+        The game’s privacy policy is maintained by Velvet & Pixel on the studio
+        website. Read it there for game-specific information, including optional
+        Google Play purchases. Website behavior should not be used to infer the
+        behavior of the game or third-party SDKs.
+      </p>
+    </section>
+    <section>
+      <h2>Contact</h2>
+      <p>For privacy questions, email velvetandpixel@gmail.com.</p>
+    </section>
+    <p>
+      <a class="button" href={parent + "privacy/cursed-gem-windows/"}>
+        Read the game privacy policy ↗
+      </a>
+    </p>
+  </div>
+</Layout>

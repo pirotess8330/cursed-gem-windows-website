@@ -1,0 +1,146 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Media from "../components/Media.astro";
+import ChapelGrid from "../components/ChapelGrid.astro";
+import Comparison from "../components/Comparison.astro";
+import Trailer from "../components/Trailer.astro";
+import { url } from "../data/site";
+---
+
+<Layout
+  title="Restore what was lost"
+  description="Discover Cursed Gem Windows, an upcoming Android jewel sorting puzzle game with luminous stained glass, nine fantasy chapels and Grand Restorations."
+>
+  <section class="hero">
+    <div class="hero-art desktop-art">
+      <Media id="HOME-01" priority />
+    </div>
+    <div class="hero-art mobile-art">
+      <Media id="HOME-17" priority />
+    </div>
+    <div class="hero-copy">
+      <p class="eyebrow">A stained-glass puzzle journey · Coming to Android</p>
+      <h1>
+        Restore what
+        <br />
+        was <em>lost.</em>
+      </h1>
+      <p>
+        A quiet chapel. A strand of jewels.
+        <br />A window waiting for its light.
+      </p>
+      <div class="actions">
+        <a class="button" href={url("gameplay/")}>
+          Discover the game <span aria-hidden="true">↗</span>
+        </a>
+        <a class="text-link" href="#trailer">
+          Watch the trailer ↓
+        </a>
+      </div>
+    </div>
+    <div class="hero-foot" aria-hidden="true">
+      Jewel sorting · Stained glass · Quiet wonder
+    </div>
+  </section>
+  <section class="wrap section split introduction">
+    <div>
+      <p class="eyebrow">A little order. A little wonder.</p>
+      <h2>
+        Follow the gems.
+        <br />
+        <em>Find the light.</em>
+      </h2>
+      <p class="lede">
+        Sort luminous jewels from light to dark, solve puzzles and restore
+        intricate stained-glass windows.
+      </p>
+      <p>
+        Choose Peaceful or Challenge mode. Follow your curiosity through nine
+        distinct chapels, each with its own atmosphere and collectible artwork.
+      </p>
+      <a class="text-link" href={url("gameplay/")}>
+        How to play ↗
+      </a>
+    </div>
+    <div class="phone-media">
+      <Media id="HOME-02" />
+      <Media id="CHAPEL-moonlit-cathedral-GAMEPLAY" />
+    </div>
+  </section>
+  <section class="wrap section">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow">Find your sanctuary</p>
+        <h2>
+          Nine chapels.
+          <br />
+          <em>Nine worlds.</em>
+        </h2>
+      </div>
+      <p>
+        Four complete free chapels. Five premium worlds, each with six
+        introductory levels available free.
+      </p>
+    </div>
+    <ChapelGrid />
+  </section>
+  <section class="restoration-section section">
+    <div class="wrap">
+      <p class="eyebrow">Piece by luminous piece</p>
+      <h2>
+        Restore something <em>grand.</em>
+      </h2>
+      <p class="lede">
+        Bring a larger work of stained glass back into the light.
+      </p>
+      <Comparison />
+      <p>
+        Candlelit Abbey includes a Grand Restoration. A separate Moonlit
+        Cathedral Grand Restoration is a premium experience.
+      </p>
+      <a class="text-link" href={url("grand-restorations/")}>
+        Discover Grand Restorations ↗
+      </a>
+    </div>
+  </section>
+  <section class="wrap section split">
+    <div>
+      <p class="eyebrow">An eye for the exquisite</p>
+      <h2>
+        Make every jewel
+        <br />
+        <em>your own.</em>
+      </h2>
+      <p class="lede">
+        Gemstone designs. Ornamental frames. Color palettes. Opal finishes.
+      </p>
+      <p>
+        Explore the visual details that make your puzzle space feel personal.
+      </p>
+      <a class="text-link" href={url("customization/")}>
+        Explore customization ↗
+      </a>
+    </div>
+    <Media id="HOME-14" />
+  </section>
+  <Trailer />
+  <section class="closing section">
+    <Media id="HOME-16" />
+    <div class="wrap">
+      <p class="eyebrow">Your first light awaits</p>
+      <h2>
+        Which chapel
+        <br />
+        <em>calls to you?</em>
+      </h2>
+      <p>
+        Start with four complete free chapels, each with 30 levels.
+        <br />
+        Cursed Gem Windows is not yet publicly released.
+      </p>
+      <a class="button" href={url("chapels/")}>
+        Find your chapel ↗
+      </a>
+    </div>
+  </section>
+</Layout>
