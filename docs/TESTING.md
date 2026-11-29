@@ -1,6 +1,8 @@
 # Validation and findings
 
-Verified November 28, 2026 Pacific on Linux, Node 24.22.1 / npm 11.9.0. These are local review/build results, not a public deployment or final production certification.
+Current 0.2.0 media-review evidence is recorded at the end of this document. The original foundation measurements below are retained as history.
+
+Foundation measurements verified November 28, 2026 Pacific on Linux, Node 24.22.1 / npm 11.9.0. These are local review/build results, not a public deployment or final production certification.
 
 ## Build and static checks
 
@@ -50,3 +52,32 @@ QA_ORIGIN=http://localhost:4321 npm run test:performance
 ```
 
 Set `CHROMIUM_PATH` to an existing executable when appropriate. `QA_OUTPUT` selects screenshot/JSON output (default ignored `artifacts/browser`). `BASE_PATH` and build configuration must agree. Keep the build stable during browser runs; development reloads or a different project's occupied port invalidate results. Screenshots include desktop/mobile home, chapel overview and Obsidian page, with genuine review placeholders.
+
+## 0.2.0 current-media review — November 29, 2026
+
+39 source files type-check with zero errors/warnings/hints. The local review build passes 24 HTML pages and 1,142 local references; the production build passes 729 references and has **no `dist/review-media/` directory**, even while all private review files are present in the workspace. Public source still contains only the previously approved originals and responsive derivatives. A fresh clone without the private overlay retains valid fallbacks.
+
+125 delivery files matched their manifest SHA-256 hashes. Review data contains 136 normalized overrides, merging into 157 records. The public manifest has 115 records / 128 IDs and aliases, with 86 delivered-for-review slots, six owner compositions, one withheld historical reference, 21 approved images and one existing trailer link.
+
+Browser QA passes 32 representative route/viewport combinations at 320, 390, 768 and 1440px, with zero overflow, broken image requests, browser exceptions or automated WCAG A/AA violations. Tests also operate an authentic restoration slider with keyboard input and all 16 delivered gem/frame combinations. The synthetic touch/keyboard fixtures and no-JavaScript chapel checks continue to pass. Native delivered-video playback also passes. ffprobe confirms all eight clips are silent H.264/yuv420p: seven 360×720 captures and one 360×640 teaser, with the supplied 6–18 second durations. A preview overflow revealed a mislabeled delivery geometry order; alpha inspection confirmed the correction documented in MEDIA.md, and all combinations now fit.
+
+New review screenshots cover home, chapel overview, Obsidian, Grand Restorations and customization at mobile/desktop sizes, plus the selected Moonlit look preview. Review images/MP4s are not production assets merely because these tests pass.
+
+### Representative review performance
+
+Same 100ms / 200KB/s / 4× CPU laboratory method as the foundation test, with the integrated review data and responsive derivatives. These are milestone observations, not field metrics or final launch certification. Below-the-fold media may continue loading after each short sample; do not interpret requested bytes as the complete page payload. Final owner hero compositions remain absent.
+
+| Page                      | Width | Observed LCP |    CLS | Completed resource bytes |
+| ------------------------- | ----: | -----------: | -----: | -----------------------: |
+| Home                      |   390 |        976ms | 0.0135 |                  301,088 |
+| chapels/obsidian-organum/ |   390 |       1796ms | 0.0003 |                  396,620 |
+| gallery/                  |   390 |       1140ms | 0.0006 |                  911,570 |
+| grand-restorations/       |   390 |        912ms | 0.0002 |                  785,434 |
+| customization/            |   390 |       1112ms | 0.0011 |                  625,699 |
+| Home                      |  1440 |        956ms | 0.0050 |                  591,872 |
+| chapels/obsidian-organum/ |  1440 |       4120ms | 0.0001 |                  766,088 |
+| gallery/                  |  1440 |        992ms | 0.0016 |                1,781,128 |
+| grand-restorations/       |  1440 |        992ms | 0.0009 |                  786,194 |
+| customization/            |  1440 |        904ms | 0.0023 |                  710,887 |
+
+Review mobile LCP samples are approximately 0.9–1.8 seconds. The large desktop Obsidian showcase remains the slowest image at approximately 4.1 seconds under the artificial slow network, improved from the earlier 5.7s foundation measurement; additional responsive artwork delivery/launch measurement remains a tracked limitation. The expanded desktop gallery also loads more artwork than the foundation sample. Native clips defer video bytes until play, provide supplied posters/captions and are not upscaled into cinematic hero assets.

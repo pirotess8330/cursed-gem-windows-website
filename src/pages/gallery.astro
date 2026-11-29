@@ -2,21 +2,41 @@
 import Layout from "../layouts/Layout.astro";
 import Intro from "../components/Intro.astro";
 import Media from "../components/Media.astro";
-import manifest from "../data/media-manifest.json";
+import manifest from "../data/media";
 import { url } from "../data/site";
 const items = manifest.filter(
-  (m) => m.path && m.type === "image" && !m.id.startsWith("BRAND-"),
+  (m) =>
+    m.path &&
+    m.type === "image" &&
+    !m.id.startsWith("BRAND-") &&
+    m.gallery !== false,
 );
-const category = (id: string) =>
-  id.includes("COVER")
+const category = (m: (typeof manifest)[number]) =>
+  m.category ||
+  (m.id.includes("COVER")
     ? "Chapels"
-    : id.includes("WINDOW") || id === "PUBLIC-COLLECTION"
+    : m.id.includes("WINDOW") || m.id === "PUBLIC-COLLECTION"
       ? "Stained glass"
-      : id === "PUBLIC-CUSTOM"
+      : m.id === "PUBLIC-CUSTOM"
         ? "Customization"
-        : id.includes("PUBLIC-")
+        : m.id.includes("PUBLIC-")
           ? "Grand Restorations"
-          : "Gameplay";
+          : "Gameplay");
+const videos = manifest.filter(
+  (m) =>
+    m.path &&
+    m.type === "video" &&
+    [
+      "VID-02",
+      "VID-04",
+      "VID-05",
+      "VID-06",
+      "VID-07",
+      "VID-08",
+      "VID-09",
+      "VID-10",
+    ].includes(m.id),
+);
 ---
 
 <Layout
@@ -44,11 +64,11 @@ const category = (id: string) =>
       ))}
     </div>
     <p class="gallery-status" role="status">
-      Showing all approved artwork.
+      Showing the selected artwork and gameplay captures.
     </p>
     <div class="gallery-grid">
       {items.map((m) => (
-        <article data-category={category(m.id)}>
+        <article data-category={category(m)}>
           <a href={url(m.path!)} data-lightbox data-caption={m.alt}>
             <Media
               sizes="(max-width: 440px) calc(100vw - 40px), (max-width: 1050px) 45vw, 395px"
@@ -57,15 +77,22 @@ const category = (id: string) =>
             <span class="text-link">Enlarge image ↗</span>
           </a>
           <p class="media-kind">
-            {m.id.includes("COVER")
-              ? "Official promotional showcase"
-              : "Actual game screenshot"}
+            {m.kind ||
+              (m.id.includes("COVER")
+                ? "Official promotional showcase"
+                : "Actual game screenshot")}
           </p>
+        </article>
+      ))}
+      {videos.map((m) => (
+        <article data-category="Videos">
+          <Media id={m.id} />
+          <p class="media-kind">Actual game capture · Silent video</p>
         </article>
       ))}
     </div>
     <p data-gallery-empty hidden>
-      No approved media in this category yet.
+      No media in this category yet.
     </p>
     <dialog class="lightbox" aria-label="Artwork viewer">
       <button data-close autofocus aria-label="Close artwork viewer">

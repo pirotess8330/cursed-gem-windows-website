@@ -66,7 +66,13 @@ const siteBase =
       });
       if (
         (width === 1440 || width === 390) &&
-        ["", "chapels/", "chapels/obsidian-organum/"].includes(route)
+        [
+          "",
+          "chapels/",
+          "chapels/obsidian-organum/",
+          "grand-restorations/",
+          "customization/",
+        ].includes(route)
       )
         await page.screenshot({
           path:
@@ -93,6 +99,43 @@ const siteBase =
         mobileNavigation: page.url().endsWith("/gameplay/"),
       });
     }
+    if (width === 390) {
+      await page.goto(siteBase + "grand-restorations/");
+      const realRange = page
+        .locator("[data-comparison] input[type=range]")
+        .first();
+      if (await realRange.count()) {
+        await realRange.fill("100");
+        await realRange.dispatchEvent("input");
+        assert.equal(await realRange.inputValue(), "100");
+        await realRange.focus();
+        await page.keyboard.press("ArrowLeft");
+        assert.equal(await realRange.inputValue(), "99");
+        report.interactions.push({ authenticRestorationKeyboard: true });
+      }
+      await page.goto(siteBase + "customization/");
+      const gemSelect = page.locator('select[data-layer="gemstone"]');
+      const frameSelect = page.locator('select[data-layer="frame"]');
+      if (await gemSelect.count()) {
+        const gc = await gemSelect.locator("option").count();
+        const fc = await frameSelect.locator("option").count();
+        for (let g = 0; g < gc; g++)
+          for (let f = 0; f < fc; f++) {
+            await gemSelect.selectOption({ index: g });
+            await frameSelect.selectOption({ index: f });
+            assert(
+              await page.evaluate(
+                () => document.documentElement.scrollWidth <= innerWidth,
+              ),
+              "Preview combination overflow",
+            );
+          }
+        report.interactions.push({ authenticPreviewCombinations: gc * fc });
+        await page
+          .locator("[data-customization]")
+          .screenshot({ path: out + "/look-preview-moonlit-390.png" });
+      }
+    }
     if (width === 1440) {
       await page.goto(siteBase + "gallery/");
       await page.locator('[data-filter="Stained glass"]').click();
@@ -111,8 +154,30 @@ const siteBase =
       });
       await page.locator('[data-filter="Videos"]').click();
       report.interactions.push({
-        emptyGallery: await page.locator("[data-gallery-empty]").isVisible(),
+        videoFilter:
+          (await page.locator('[data-category="Videos"]:visible').count()) >
+            0 || (await page.locator("[data-gallery-empty]").isVisible()),
       });
+      const nativeVideo = page
+        .locator('[data-category="Videos"]:visible video')
+        .first();
+      if (await nativeVideo.count()) {
+        await nativeVideo.evaluate((video) => {
+          if (!(video instanceof HTMLVideoElement))
+            throw new Error("Expected a video element");
+          return video.play();
+        });
+        await page.waitForFunction(() => {
+          const video = document.querySelector(
+            '[data-category="Videos"] video',
+          );
+          return video && video.currentTime > 0.1;
+        });
+        await nativeVideo.evaluate((video) => {
+          if (video instanceof HTMLVideoElement) video.pause();
+        });
+        report.interactions.push({ nativeDeliveredVideoPlayback: true });
+      }
     }
     await context.close();
   }

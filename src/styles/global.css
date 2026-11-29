@@ -1201,3 +1201,80 @@ legend {
     width: clamp(125px, 40vw, 160px);
   }
 }
+.comparison {
+  max-width: 600px;
+  margin: 40px auto;
+}
+.comparison-images {
+  background: #10161c;
+}
+.comparison-images img {
+  object-fit: contain;
+}
+.comparison-images:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border: 1px solid var(--line);
+}
+.media video {
+  max-height: 680px;
+  object-fit: contain;
+  background: #080c12;
+}
+.three-col .media {
+  max-width: 360px;
+  margin-inline: auto;
+}
+.page-intro .ornament img {
+  max-width: 240px;
+  margin: auto;
+}
+.chapel-hero > .media img {
+  max-height: 480px;
+  object-fit: contain;
+}
+.video-link {
+  padding: 30px;
+  border: 1px solid var(--line);
+}
+.look-layers img {
+  inset: auto;
+}
+.comparison-images {
+  aspect-ratio: 2/3;
+}
+.media-download {
+  padding: 20px;
+  border: 1px solid var(--line);
+}
+.media.portrait-video {
+  max-width: 360px;
+  margin-inline: auto;
+}
+.comparison-images:before {
+  content: "";
+  position: absolute;
+  left: var(--reveal, 50%);
+  top: 0;
+  bottom: 0;
+  border-left: 1px solid #e8d3a5;
+  z-index: 1;
+  pointer-events: none;
+}
+.gallery-grid .portrait-video {
+  width: 100%;
+}
+.ornament:has(.media):before,
+.ornament:has(.media):after {
+  display: none;
+}
+.ornament .media figcaption {
+  display: none;
+}
+.ornament .media img {
+  max-height: 50px;
+  width: 240px;
+  object-fit: contain;
+}

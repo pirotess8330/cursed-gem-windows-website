@@ -1,5 +1,5 @@
 ---
-import manifest from "../data/media-manifest.json";
+import manifest, { canDisplay } from "../data/media";
 import { url, review } from "../data/site";
 interface Props {
   id: string;
@@ -14,11 +14,20 @@ const {
   sizes = "(max-width: 760px) 100vw, (max-width: 1050px) 50vw, 45vw",
 } = Astro.props;
 const item = manifest.find((m) => m.id === id || m.aliases.includes(id));
-const available = item?.path && item.approval === "public-approved";
+const available = canDisplay(item);
 ---
 
-{available && item?.type === "video" ? (
-  <figure class="media">
+{review && item?.type === "configuration" ? (
+  <p class="media-download">
+    {id} · Component alignment contract; its authoring data remains internal.
+  </p>
+) : available && item?.type === "video" ? (
+  <figure
+    class:list={[
+      "media",
+      { "portrait-video": item.targetHeight > item.targetWidth },
+    ]}
+  >
     <video
       controls
       preload="none"
@@ -40,6 +49,12 @@ const available = item?.path && item.approval === "public-approved";
     </video>
     <figcaption>{item.alt}</figcaption>
   </figure>
+) : available && item && !["image", "video"].includes(item.type) ? (
+  <div class="media-download">
+    <a class="text-link" href={url(item.path!)} download>
+      Download {item.alt} ↓
+    </a>
+  </div>
 ) : available && item ? (
   <figure class:list={["media", cls]} data-asset={id}>
     <img

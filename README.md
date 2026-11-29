@@ -38,3 +38,7 @@ Local review: `http://localhost:4321/cursed-gem-windows-website/`. `/media-statu
 - [Project handoff and portfolio summary](docs/PROJECT_HANDOFF.md)
 
 There is no automatic deployment on push. Do not change `launch-approval.json` or run the launch workflow without explicit owner authorization. No game assets are synchronized automatically. Only previously published, approved promotional derivatives have been reused; new game media must be approved individually.
+
+## Current media review (0.2.0)
+
+The completed game media handoff is integrated locally through ignored `.internal/` overrides. New files are still marked pending owner public selection, so this repository intentionally does not contain them. A fresh clone shows the safe approved-media scaffold; the owner's current workspace includes the full current media review. See [the integration notes](docs/MEDIA.md) for the private overlay contract, normalization and production exclusion. Production publication remains unapproved.

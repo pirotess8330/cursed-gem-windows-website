@@ -1,4 +1,5 @@
 ---
+import manifest from "../../data/media";
 import Layout from "../../layouts/Layout.astro";
 import Media from "../../components/Media.astro";
 import { chapels } from "../../data/chapels";
@@ -10,6 +11,10 @@ export function getStaticPaths() {
   }));
 }
 const { chapel: c, index } = Astro.props;
+const environment = manifest.find((m) => m.id === `CHAPEL-${c.slug}-HERO`);
+const heroUsesCover = Boolean(
+  environment?.path && environment.targetWidth < 900,
+);
 const previous = chapels[(index + 8) % 9];
 const next = chapels[(index + 1) % 9];
 const breadcrumb = {
@@ -45,8 +50,9 @@ const breadcrumb = {
   </div>
   <section class="chapel-hero">
     <Media
+      priority
       sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1320px) calc(100vw - 80px), 1240px"
-      id={`CHAPEL-${c.slug}-HERO`}
+      id={`CHAPEL-${c.slug}-${heroUsesCover ? "COVER" : "HERO"}`}
     />
     <div class="wrap page-intro">
       <p class="eyebrow">
@@ -59,10 +65,12 @@ const breadcrumb = {
     </div>
   </section>
   <section class="wrap section">
-    <Media
-      sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1320px) calc(100vw - 80px), 1240px"
-      id={`CHAPEL-${c.slug}-COVER`}
-    />
+    {!heroUsesCover && (
+      <Media
+        sizes="(max-width: 760px) calc(100vw - 40px), (max-width: 1320px) calc(100vw - 80px), 1240px"
+        id={`CHAPEL-${c.slug}-COVER`}
+      />
+    )}
     <div class="split section">
       <div>
         <p class="eyebrow">Within these walls</p>

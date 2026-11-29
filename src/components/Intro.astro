@@ -1,4 +1,7 @@
 ---
+import Media from "./Media.astro";
+import manifest, { canDisplay } from "../data/media";
+const ornament = manifest.find((m) => m.id === "BRAND-04" && canDisplay(m));
 const { eyebrow = "Discover the game", title, description } = Astro.props;
 ---
 
@@ -7,6 +10,6 @@ const { eyebrow = "Discover the game", title, description } = Astro.props;
   <h1>{title}</h1>
   <p class="lede">{description}</p>
   <div class="ornament" aria-hidden="true">
-    ◇
+    {ornament ? <Media id="BRAND-04" /> : "◇"}
   </div>
 </section>

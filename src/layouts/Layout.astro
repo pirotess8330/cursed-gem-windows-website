@@ -1,7 +1,7 @@
 ---
 import "../styles/global.css";
 import Wordmark from "../components/Wordmark.astro";
-import manifest from "../data/media-manifest.json";
+import manifest, { canDisplay } from "../data/media";
 import { url, review, parent, contact } from "../data/site";
 interface Props {
   title: string;
@@ -13,9 +13,7 @@ const { title, description, noindex = false, accent = "#cdb17c" } = Astro.props;
 const social = manifest.find(
   (m) => m.id === "SOCIAL-01" && m.path && m.approval === "public-approved",
 );
-const favicon = manifest.find(
-  (m) => m.id === "BRAND-07" && m.path && m.approval === "public-approved",
-);
+const favicon = manifest.find((m) => m.id === "BRAND-07" && canDisplay(m));
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const navigation = [
   ["", "Home"],
@@ -145,7 +143,7 @@ const navigation = [
         </a>
         <p>
           A game by{" "}
-          <a class="studio" href={parent}>
+          <a class="studio" href={parent} aria-label="Velvet and Pixel">
             <Wordmark studio />
           </a>
         </p>

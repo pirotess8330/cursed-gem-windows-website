@@ -8,8 +8,16 @@ const browser = await chromium.launch({
   args: ["--no-sandbox"],
 });
 const results = [];
-for (const width of [390, 1440])
-  for (const route of ["", "chapels/obsidian-organum/", "gallery/"]) {
+for (const width of process.env.QA_WIDTHS
+  ? process.env.QA_WIDTHS.split(",").map(Number)
+  : [390, 1440])
+  for (const route of [
+    "",
+    "chapels/obsidian-organum/",
+    "gallery/",
+    "grand-restorations/",
+    "customization/",
+  ]) {
     const context = await browser.newContext({
       viewport: { width, height: 844 },
     });

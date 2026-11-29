@@ -1,6 +1,6 @@
 ---
 import Media from "./Media.astro";
-import manifest from "../data/media-manifest.json";
+import manifest, { canDisplay } from "../data/media";
 import { review, url } from "../data/site";
 const {
   before = "GRAND-01",
@@ -12,17 +12,25 @@ const second = manifest.find((m) => m.id === after);
 const available =
   first?.path &&
   second?.path &&
-  first.approval === "public-approved" &&
-  second.approval === "public-approved" &&
+  canDisplay(first) &&
+  canDisplay(second) &&
   first.targetWidth === second.targetWidth &&
   first.targetHeight === second.targetHeight;
 ---
 
 {available ? (
   <div class="comparison" data-comparison>
-    <div class="comparison-images">
+    <div
+      class="comparison-images"
+      style={`aspect-ratio:${first.targetWidth}/${first.targetHeight}`}
+    >
       <img
         src={url(first.path!)}
+        srcset={first.variants
+          .map((v) => `${url(v.path)} ${v.width}w`)
+          .concat(`${url(first.path!)} ${first.targetWidth}w`)
+          .join(", ")}
+        sizes="(max-width: 640px) calc(100vw - 40px), 600px"
         alt={`${name} before restoration`}
         width={first.targetWidth}
         height={first.targetHeight}
@@ -31,6 +39,11 @@ const available =
       <img
         class="comparison-after"
         src={url(second.path!)}
+        srcset={second.variants
+          .map((v) => `${url(v.path)} ${v.width}w`)
+          .concat(`${url(second.path!)} ${second.targetWidth}w`)
+          .join(", ")}
+        sizes="(max-width: 640px) calc(100vw - 40px), 600px"
         alt={`${name} fully restored`}
         width={second.targetWidth}
         height={second.targetHeight}

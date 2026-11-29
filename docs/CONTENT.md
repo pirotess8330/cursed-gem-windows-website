@@ -13,3 +13,7 @@ Add approved news items to `src/data/news.ts` with slug, real date, title, summa
 Add public, explicitly approved media through the manifest. Private Drive provenance belongs in the private Drive tracker or ignored `.internal/`, never this public repo.
 
 When the owner confirms public availability, verify the actual listing, update release copy and add the official Google Play CTA consistently through a shared component. Do not derive availability from a known Android package ID. Recheck schema, FAQ, content/unlocks and support instructions together. Future expansions remain private until approved.
+
+## Current media review
+
+The current handoff is version 2.52 build91. Website 0.2.0 integrates those captures privately for owner review; this is not a game release or approval to redistribute every delivered file. Low-resolution environments and historical references are handled explicitly. The existing official YouTube trailer predates current UI and is retained as an existing public link, not represented as a newly updated trailer. No gameplay names, prices, purchase entitlements or availability claims were changed by this media milestone.

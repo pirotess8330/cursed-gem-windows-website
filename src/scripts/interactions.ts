@@ -1,3 +1,4 @@
+import { previewPlacement, previewStyle } from "../lib/preview-layout";
 // Progressive enhancement: static links and separate comparison images remain usable.
 document.querySelectorAll<HTMLElement>("[data-comparison]").forEach((root) => {
   const range = root.querySelector<HTMLInputElement>("input[type=range]");
@@ -5,6 +6,7 @@ document.querySelectorAll<HTMLElement>("[data-comparison]").forEach((root) => {
   range?.addEventListener("input", () => {
     if (after)
       after.style.clipPath = `inset(0 ${100 - Number(range.value)}% 0 0)`;
+    root.style.setProperty("--reveal", `${range.value}%`);
   });
 });
 document.querySelectorAll<HTMLElement>("[data-gallery]").forEach((root) => {
@@ -79,23 +81,56 @@ document.querySelectorAll<HTMLElement>("[data-gallery]").forEach((root) => {
     if (event.key === "ArrowLeft") move(-1);
   });
 });
-// Approved component delivery contract: selectors provide data-layer and data-src
-// options. Separate layers preserve original components without recoloring them.
+// Use delivered sprite crop offsets and opening bounds; do not recenter tight crops.
 document
   .querySelectorAll<HTMLElement>("[data-customization]")
   .forEach((root) => {
-    root
-      .querySelectorAll<HTMLSelectElement>("select[data-layer]")
-      .forEach((select) =>
-        select.addEventListener("change", () => {
-          const option = select.selectedOptions[0];
-          const layer = root.querySelector<HTMLImageElement>(
-            `img[data-layer="${select.dataset.layer}"]`,
-          );
-          if (layer && option.dataset.src) {
-            layer.src = option.dataset.src;
-            layer.alt = option.textContent || "Selected game component";
-          }
-        }),
+    const update = () => {
+      const gem = root.querySelector<HTMLSelectElement>(
+        'select[data-layer="gemstone"]',
+      )?.selectedOptions[0];
+      const frame = root.querySelector<HTMLSelectElement>(
+        'select[data-layer="frame"]',
+      )?.selectedOptions[0];
+      const gemImage = root.querySelector<HTMLImageElement>(
+        'img[data-layer="gemstone"]',
       );
+      const frameImage = root.querySelector<HTMLImageElement>(
+        'img[data-layer="frame"]',
+      );
+      for (const [option, image] of [
+        [gem, gemImage],
+        [frame, frameImage],
+      ] as const) {
+        if (option?.dataset.src && image) {
+          image.src = option.dataset.src;
+          image.alt = option.textContent || "Selected component";
+        }
+      }
+      if (
+        !gem?.dataset.crop ||
+        !frame?.dataset.crop ||
+        !gem.dataset.bounds ||
+        !frame.dataset.bounds ||
+        !gemImage ||
+        !frameImage
+      )
+        return;
+      const layout = previewPlacement(
+        {
+          crop: JSON.parse(gem.dataset.crop),
+          bounds: JSON.parse(gem.dataset.bounds),
+        },
+        {
+          crop: JSON.parse(frame.dataset.crop),
+          bounds: JSON.parse(frame.dataset.bounds),
+        },
+      );
+      gemImage.style.cssText = previewStyle(layout.gem);
+      frameImage.style.cssText = previewStyle(layout.frame);
+    };
+    root
+      .querySelectorAll("select[data-layer]")
+      .forEach((select) => select.addEventListener("change", update));
+    update();
   });

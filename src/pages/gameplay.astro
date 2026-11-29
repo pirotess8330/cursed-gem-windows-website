@@ -70,7 +70,10 @@ import { url, review } from "../data/site";
       collectible artwork across the chapels.
     </p>
     <div class="split">
-      <Media id="GAME-04" />
+      <div>
+        <Media id="GAME-04" />
+        <Media id="VID-04" />
+      </div>
       <Media id="PUBLIC-COLLECTION" />
     </div>
     <section class="section">
@@ -86,6 +89,7 @@ import { url, review } from "../data/site";
             <article>
               <h3>{name}</h3>
               <Media id={`GAME-0${i + 5}`} />
+              <Media id={`VID-0${i + 6}`} />
             </article>
           ),
         )}

@@ -33,3 +33,7 @@ Reserved `/demo/`: no playable code; hidden from all navigation, noindex, omitte
 ## Modes
 
 Default review mode: noindex/nofollow on every page, crawl disallowed, clearly labeled media slots, review banner. Production mode: labels and review notes suppressed, safe missing-media fallbacks, crawl allowed except internal/reserved routes. The production deployment workflow remains gated independently. Never treat robots directives as access control: the public source repository is public.
+
+## Private review overlay (0.2.0)
+
+The media loader optionally merges ignored local review metadata at build time. The `/review-media/[...path]` static endpoint emits only the staged derivative files during review. It returns no paths in production; the build remains entirely static, with no runtime filesystem/server requirement. The same public source therefore supports a full owner review locally and a safe public/CI build without unapproved files. A shared pure preview-geometry function keeps server-rendered initial layers and progressive client selections aligned.

@@ -2,8 +2,11 @@
 import Layout from "../layouts/Layout.astro";
 import Intro from "../components/Intro.astro";
 import Media from "../components/Media.astro";
-import manifest from "../data/media-manifest.json";
+import manifest, { canDisplay } from "../data/media";
 import { url } from "../data/site";
+const icon = manifest.find((m) => m.id === "BRAND-03" && canDisplay(m));
+const wordmark = manifest.find((m) => m.id === "BRAND-01" && canDisplay(m));
+const currentInterface = canDisplay(manifest.find((m) => m.id === "CUSTOM-05"));
 ---
 
 <Layout
@@ -60,7 +63,8 @@ import { url } from "../data/site";
             m.path &&
             (m.id.includes("COVER") ||
               m.id === "CHAPEL-moonlit-cathedral-GAMEPLAY" ||
-              m.id === "PUBLIC-CUSTOM"),
+              (m.id === "PUBLIC-CUSTOM" && !currentInterface) ||
+              m.id === "CUSTOM-05"),
         )
         .map((m) => (
           <article>
@@ -73,11 +77,20 @@ import { url } from "../data/site";
     </div>
     <div class="press-icon">
       <Media id="BRAND-03" />
-      <a class="text-link" href={url("assets/branding/app-icon.png")} download>
+      <a
+        class="text-link"
+        href={url(icon?.path || "assets/branding/app-icon.png")}
+        download
+      >
         Download official app icon ↓
       </a>
     </div>
     <Media id="BRAND-01" />
+    {wordmark?.path && (
+      <a class="text-link" href={url(wordmark.path)} download>
+        Download game wordmark ↓
+      </a>
+    )}
     <Media id="PRESS-01" />
     <Media id="VID-01" />
   </div>

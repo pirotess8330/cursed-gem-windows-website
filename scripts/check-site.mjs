@@ -9,6 +9,15 @@ const walk = (p) =>
     .flatMap((e) =>
       e.isDirectory() ? walk(path.join(p, e.name)) : [path.join(p, e.name)],
     );
+if (production)
+  assert(
+    !fs.existsSync("dist/review-media"),
+    "Unapproved review files must never enter production output",
+  );
+assert(
+  !fs.existsSync("dist/review-media/customization/component-layout.json"),
+  "Raw authoring geometry must remain internal",
+);
 const files = walk("dist");
 const html = files.filter((f) => f.endsWith(".html"));
 const titles = new Set();
@@ -59,7 +68,14 @@ for (const m of manifest) {
     assert(!ids.has(id), `duplicate ${id}`);
     ids.add(id);
   }
-  if (m.path) assert(fs.existsSync("public/" + m.path));
+  if (m.path) {
+    assert.equal(
+      m.approval,
+      "public-approved",
+      `${m.id} unapproved public file`,
+    );
+    assert(fs.existsSync("public/" + m.path));
+  }
   assert(!JSON.stringify(m).includes("drive.google.com"));
 }
 for (let i = 1; i <= 17; i++)

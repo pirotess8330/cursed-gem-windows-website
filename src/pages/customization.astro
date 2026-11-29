@@ -1,8 +1,10 @@
 ---
+import manifest, { canDisplay } from "../data/media";
 import LookPreview from "../components/LookPreview.astro";
 import Layout from "../layouts/Layout.astro";
 import Intro from "../components/Intro.astro";
 import Media from "../components/Media.astro";
+const currentInterface = canDisplay(manifest.find((m) => m.id === "CUSTOM-05"));
 ---
 
 <Layout
@@ -27,7 +29,7 @@ import Media from "../components/Media.astro";
           customization is offered through optional purchases.
         </p>
       </div>
-      <Media id="PUBLIC-CUSTOM" />
+      <Media id={currentInterface ? "CUSTOM-05" : "PUBLIC-CUSTOM"} />
     </div>
     <div class="split section">
       {[
@@ -43,8 +45,7 @@ import Media from "../components/Media.astro";
       ))}
     </div>
     <LookPreview />
-    <Media id="CUSTOM-05" />
-    <Media id="CUSTOM-06" />
+
     <Media id="VID-09" />
   </section>
 </Layout>

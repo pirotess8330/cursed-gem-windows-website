@@ -1,4 +1,5 @@
 ---
+import manifest, { canDisplay } from "../data/media";
 import Layout from "../layouts/Layout.astro";
 import Intro from "../components/Intro.astro";
 import Comparison from "../components/Comparison.astro";
@@ -21,7 +22,9 @@ import Media from "../components/Media.astro";
       through the restoration experience.
     </p>
     <Comparison />
-    <Media id="PUBLIC-ABBEY" />
+    {!canDisplay(manifest.find((m) => m.id === "GRAND-01")) && (
+      <Media id="PUBLIC-ABBEY" />
+    )}
     <div class="split">
       <Media id="GRAND-06" />
       <Media id="GRAND-09" />
@@ -35,16 +38,17 @@ import Media from "../components/Media.astro";
       distinct from access to the free Moonlit Cathedral chapel.
     </p>
     <Comparison before="GRAND-03" after="GRAND-04" name="Moonlit Cathedral" />
-    <Media id="PUBLIC-MOONLIT" />
+    {!canDisplay(manifest.find((m) => m.id === "GRAND-03")) && (
+      <Media id="PUBLIC-MOONLIT" />
+    )}
     <div class="split">
       <Media id="GRAND-07" />
-      <Media id="GRAND-08" />
+
       <Media id="GRAND-10" />
     </div>
   </section>
   <section class="wrap section">
     <h2>Piece by piece.</h2>
     <Media id="GRAND-05" />
-    <Media id="VID-05" />
   </section>
 </Layout>
