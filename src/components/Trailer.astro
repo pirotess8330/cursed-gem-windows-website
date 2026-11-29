@@ -1,31 +1,39 @@
 ---
+import manifest from "../data/media-manifest.json";
 import Media from "./Media.astro";
 import { url, review } from "../data/site";
+const localTrailer = manifest.find(
+  (m) => m.id === "VID-01" && m.path && m.approval === "public-approved",
+);
 ---
 
 <section class="wrap section" id="trailer">
   <p class="eyebrow">The official trailer</p>
   <h2>See the magic in motion.</h2>
-  <div class="trailer-frame">
-    <div>
-      <span class="trailer-glyph" aria-hidden="true">
-        ▷
-      </span>
-      <p class="lede">Step into the world of Cursed Gem Windows.</p>
-      <a
-        class="button"
-        href="https://www.youtube.com/watch?v=93B7MufBgNo"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Watch on YouTube ↗
-      </a>
-      <p class="fineprint">
-        Opens YouTube in a new tab. Its privacy policy applies.
-      </p>
+  {localTrailer ? (
+    <Media id="VID-01" />
+  ) : (
+    <div class="trailer-frame">
+      <div>
+        <span class="trailer-glyph" aria-hidden="true">
+          ▷
+        </span>
+        <p class="lede">Step into the world of Cursed Gem Windows.</p>
+        <a
+          class="button"
+          href="https://www.youtube.com/watch?v=93B7MufBgNo"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Watch on YouTube ↗
+        </a>
+        <p class="fineprint">
+          Opens YouTube in a new tab. Its privacy policy applies.
+        </p>
+      </div>
+      <Media id="CHAPEL-obsidian-organum-COVER" />
     </div>
-    <Media id="CHAPEL-obsidian-organum-COVER" />
-  </div>
+  )}
   {review && (
     <p class="review-note">
       A local trailer with an approved poster and captions is reserved for the

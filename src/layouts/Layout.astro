@@ -1,5 +1,6 @@
 ---
 import "../styles/global.css";
+import Wordmark from "../components/Wordmark.astro";
 import manifest from "../data/media-manifest.json";
 import { url, review, parent, contact } from "../data/site";
 interface Props {
@@ -11,6 +12,9 @@ interface Props {
 const { title, description, noindex = false, accent = "#cdb17c" } = Astro.props;
 const social = manifest.find(
   (m) => m.id === "SOCIAL-01" && m.path && m.approval === "public-approved",
+);
+const favicon = manifest.find(
+  (m) => m.id === "BRAND-07" && m.path && m.approval === "public-approved",
 );
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const navigation = [
@@ -58,8 +62,7 @@ const navigation = [
     )}
     <link
       rel="icon"
-      type="image/png"
-      href={url("assets/branding/favicon.png")}
+      href={url(favicon?.path || "assets/branding/favicon.png")}
     />
     <meta name="theme-color" content="#0b0e12" />
     <link
@@ -109,7 +112,7 @@ const navigation = [
     )}
     <header class="site-header">
       <a class="wordmark" href={url()} aria-label="Cursed Gem Windows home">
-        Cursed Gem <span>Windows</span>
+        <Wordmark />
       </a>
       <nav class="desktop-nav" aria-label="Primary">
         {navigation.map(([href, label]) => (
@@ -138,12 +141,12 @@ const navigation = [
     <footer>
       <div class="footer-intro">
         <a class="wordmark" href={url()}>
-          Cursed Gem <span>Windows</span>
+          <Wordmark />
         </a>
         <p>
           A game by{" "}
           <a class="studio" href={parent}>
-            <span>Velvet &amp;</span> <b>Pixel</b>
+            <Wordmark studio />
           </a>
         </p>
         <p>Restore what was lost.</p>

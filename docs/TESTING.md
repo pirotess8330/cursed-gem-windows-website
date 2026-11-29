@@ -4,7 +4,7 @@ Verified November 28, 2026 Pacific on Linux, Node 24.22.1 / npm 11.9.0. These ar
 
 ## Build and static checks
 
-- Astro/TypeScript: zero errors, warnings or hints across 35 source files.
+- Astro/TypeScript: zero errors, warnings or hints across 36 source files.
 - Review and production builds pass: 24 HTML pages, including all 22 specified routes, custom 404 and review inventory.
 - Static assertions check unique titles/descriptions, one H1, canonical presence, internal references/assets, base-path safety, media aliases and privacy/security patterns.
 - Production check: 729 local references passed. 115 manifest records resolve 128 stable IDs/aliases; 21 approved image files integrated. The public trailer link is separately approved.

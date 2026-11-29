@@ -24,16 +24,16 @@ const available =
       <img
         src={url(first.path!)}
         alt={`${name} before restoration`}
-        width="1600"
-        height="900"
+        width={first.targetWidth}
+        height={first.targetHeight}
         loading="lazy"
       />
       <img
         class="comparison-after"
         src={url(second.path!)}
         alt={`${name} fully restored`}
-        width="1600"
-        height="900"
+        width={second.targetWidth}
+        height={second.targetHeight}
         loading="lazy"
       />
     </div>

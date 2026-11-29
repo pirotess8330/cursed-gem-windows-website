@@ -1,0 +1,32 @@
+---
+import manifest from "../data/media-manifest.json";
+import { url } from "../data/site";
+interface Props {
+  studio?: boolean;
+}
+const { studio = false } = Astro.props;
+const asset = manifest.find(
+  (m) =>
+    m.id === (studio ? "BRAND-06" : "BRAND-01") &&
+    m.path &&
+    m.approval === "public-approved",
+);
+---
+
+{asset?.path ? (
+  <img
+    class={studio ? "studio-wordmark-image" : "game-wordmark-image"}
+    src={url(asset.path)}
+    alt={studio ? "Velvet & Pixel" : "Cursed Gem Windows"}
+    width={asset.targetWidth}
+    height={asset.targetHeight}
+  />
+) : studio ? (
+  <>
+    <span>Velvet &amp;</span> <b>Pixel</b>
+  </>
+) : (
+  <>
+    Cursed Gem <span>Windows</span>
+  </>
+)}

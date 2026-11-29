@@ -12,7 +12,7 @@
 4. Generate smaller proportional variants, preferably WebP quality 88 or visually reviewed equivalent; include widths in `variants`. Never change controls/artwork or independently scale a comparison pair.
 5. For comparisons, both records must be approved, have identical dimensions and pixel-aligned composition. The native range supports touch/mouse/keyboard; separate images are the static alternative. Dimension equality is a safety check, not proof of alignment.
 6. To enable the look preview, add a small approved selection to `src/data/customization.json` as `{label, mediaId}` in `gemstones` and `frames`. Components need matched transparent square canvases and approved alignment. The layered preview activates automatically; no recoloring or full premium catalog.
-7. Video records support a local MP4 path, approved poster and WebVTT captions. The official public trailer is linked externally now to avoid unapproved tracking embeds. Switch Trailer.astro to Media VID-01 when the local captioned file is approved; preserve external fallback.
+7. Video records support a local MP4 path, approved poster and WebVTT captions. The official public trailer is linked externally now to avoid unapproved tracking embeds. The trailer component automatically switches to the native captioned player when VID-01 has an approved local path; otherwise it preserves the external watch link. Game/studio wordmarks and the favicon also resolve approved BRAND-01/06/07 records automatically.
 8. Check the review media status route, production fallbacks, image crops, mobile layouts, links and bandwidth.
 
 ## Integrated sources
