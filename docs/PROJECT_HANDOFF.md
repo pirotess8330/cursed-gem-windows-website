@@ -1,5 +1,12 @@
 # Website project handoff
 
+## Official whole-game trailer update — December 2, 2026
+
+Owner selected https://www.youtube.com/watch?v=mCbLhHf5xJU and explicitly authorized publication. Replaced the previous whole-game link throughout homepage/manifest/press output and VideoGame trailer structured data; removed the obsolete older-interface review note. Provider player identifies Velvet & Pixel and title “Cursed Gem Windows: Color Sort | Official Game Trailer – Find Your Light”, duration70seconds. VideoObject uses that verified title/duration, current watch/privacy-enhanced embed URLs and the existing approved site poster. Upload date is not invented.
+
+The site retains click-through watch links and existing local feature clips; no third-party iframe/tracking/autoplay was introduced. YouTube player response is OK with playableInEmbed=true when tested with the site's actual referrer. End-to-end stream advancement is UNVERIFIED in this environment because googlevideo.com and thumbnail CDN requests fail with ERR_TUNNEL_CONNECTION_FAILED. This is a verification limit, not a reported video restriction. 40-file Astro check, review/production builds and static tests pass (24 authored pages;976 production references). Regression checks require the new watch/embed URLs and exclude the old ID from all generated content. Game availability remains in Play review. Earlier trailer entries are historical.
+
+
 ## Search Console verification file — December 2, 2026
 
 Added the owner-supplied google7f2cd9ba668ab396.html unchanged at the project root. Search Console URL-prefix property must be https://pirotess8330.github.io/cursed-gem-windows-website/ (not sitemap.xml/). Submit sitemap.xml separately after verification. Static checker validates Google token files separately from authored HTML pages; stack/design/game status unchanged. Owner clicking Verify and Google acceptance remain separate from hosting the file.

@@ -20,6 +20,10 @@ export interface MediaRecord {
   notes: string;
   variants: { path: string; width: number }[];
   externalUrl: string | null;
+  embedUrl?: string;
+  videoTitle?: string;
+  duration?: string;
+  uploadDate?: string;
   poster: string | null;
   captions: string | null;
   expectedPath?: string;

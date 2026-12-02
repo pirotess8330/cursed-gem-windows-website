@@ -1,8 +1,9 @@
 ---
 import manifest, { canDisplay } from "../data/media";
 import Media from "./Media.astro";
-import { url, review } from "../data/site";
-const localTrailer = manifest.find((m) => m.id === "VID-01" && canDisplay(m));
+import { url } from "../data/site";
+const trailer = manifest.find((m) => m.id === "VID-01")!;
+const localTrailer = canDisplay(trailer);
 ---
 
 <section class="wrap section" id="trailer">
@@ -19,7 +20,7 @@ const localTrailer = manifest.find((m) => m.id === "VID-01" && canDisplay(m));
         <p class="lede">Step into the world of Cursed Gem Windows.</p>
         <a
           class="button"
-          href="https://www.youtube.com/watch?v=93B7MufBgNo"
+          href={trailer.externalUrl!}
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -31,12 +32,6 @@ const localTrailer = manifest.find((m) => m.id === "VID-01" && canDisplay(m));
       </div>
       <Media id="CHAPEL-obsidian-organum-COVER" />
     </div>
-  )}
-  {review && (
-    <p class="review-note">
-      This whole-game trailer predates the latest UI. Current gameplay and
-      feature clips are included throughout this review.
-    </p>
   )}
   <a class="text-link" href={url("gallery/")}>
     Explore the gallery ↗

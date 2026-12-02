@@ -11,6 +11,10 @@ interface Props {
 }
 const { title, description, noindex = false, accent = "#cdb17c" } = Astro.props;
 const social = manifest.find((m) => m.id === "SOCIAL-01" && canDisplay(m));
+const trailer = manifest.find((m) => m.id === "VID-01")!;
+const trailerPoster = manifest.find(
+  (m) => m.id === "CHAPEL-obsidian-organum-COVER",
+);
 const favicon = manifest.find((m) => m.id === "BRAND-07" && canDisplay(m));
 const canonical = new URL(
   Astro.url.pathname.endsWith("/404/") ? url("404.html") : Astro.url.pathname,
@@ -95,6 +99,19 @@ const navigation = [
         operatingSystem: "Android",
         applicationCategory: "GameApplication",
         genre: ["Puzzle", "Jewel sorting"],
+        trailer: {
+          "@type": "VideoObject",
+          name: trailer.videoTitle,
+          description:
+            "The official whole-game trailer for Cursed Gem Windows.",
+          url: trailer.externalUrl,
+          embedUrl: trailer.embedUrl,
+          duration: trailer.duration,
+          ...(trailer.uploadDate ? { uploadDate: trailer.uploadDate } : {}),
+          thumbnailUrl: trailerPoster?.path
+            ? new URL(url(trailerPoster.path), Astro.site).href
+            : undefined,
+        },
         description:
           "An upcoming atmospheric jewel sorting and stained-glass restoration puzzle game.",
         author: {

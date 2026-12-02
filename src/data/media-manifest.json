@@ -3207,15 +3207,18 @@
     "targetWidth": 1600,
     "targetHeight": 900,
     "status": "approved-link",
-    "source": "Owner-supplied public trailer, already linked on studio site",
+    "source": "Owner-supplied new official whole-game trailer, December 2, 2026.",
     "alt": "Official whole-game trailer",
     "approval": "public-approved",
-    "notes": "Public watch link available. Local video, poster, captions and current-build consistency await media handoff.",
+    "notes": "Current official YouTube trailer selected by the owner; watch-link presentation retained. No local MP4 or caption file supplied.",
     "variants": [],
-    "externalUrl": "https://www.youtube.com/watch?v=93B7MufBgNo",
+    "externalUrl": "https://www.youtube.com/watch?v=mCbLhHf5xJU",
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/videos/vid-01.webp"
+    "expectedPath": "assets/videos/vid-01.webp",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/mCbLhHf5xJU",
+    "videoTitle": "Cursed Gem Windows: Color Sort | Official Game Trailer \u2013 Find Your Light",
+    "duration": "PT1M10S"
   },
   {
     "id": "VID-02",

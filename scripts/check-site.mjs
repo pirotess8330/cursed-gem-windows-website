@@ -19,10 +19,18 @@ assert(
   "Raw authoring geometry must remain internal",
 );
 const files = walk("dist");
-const verificationFiles = files.filter((f) => /^google[a-f0-9]+\.html$/.test(path.basename(f)));
+const verificationFiles = files.filter((f) =>
+  /^google[a-f0-9]+\.html$/.test(path.basename(f)),
+);
 for (const file of verificationFiles)
-  assert.equal(fs.readFileSync(file, "utf8").trim(), `google-site-verification: ${path.basename(file)}`, `${file} verification token`);
-const html = files.filter((f) => f.endsWith(".html") && !verificationFiles.includes(f));
+  assert.equal(
+    fs.readFileSync(file, "utf8").trim(),
+    `google-site-verification: ${path.basename(file)}`,
+    `${file} verification token`,
+  );
+const html = files.filter(
+  (f) => f.endsWith(".html") && !verificationFiles.includes(f),
+);
 const titles = new Set();
 const descriptions = new Set();
 let checked = 0;
@@ -110,3 +118,18 @@ assert(
 console.log(
   `PASS: ${html.length} HTML pages; ${checked} local references; ${manifest.length} media records; ${ids.size} stable IDs/aliases. ${production ? "Production" : "Review"} safeguards checked.`,
 );
+
+const trailer = manifest.find((m) => m.id === "VID-01");
+assert.equal(
+  trailer.externalUrl,
+  "https://www.youtube.com/watch?v=mCbLhHf5xJU",
+);
+for (const route of ["index.html", "press/index.html"]) {
+  const s = fs.readFileSync(path.join("dist", route), "utf8");
+  assert(s.includes(trailer.externalUrl), `${route} current trailer`);
+}
+for (const file of html) {
+  const s = fs.readFileSync(file, "utf8");
+  assert(!s.includes("93B7MufBgNo"), `${file} old trailer leak`);
+  assert(s.includes(trailer.embedUrl), `${file} trailer schema embed URL`);
+}
