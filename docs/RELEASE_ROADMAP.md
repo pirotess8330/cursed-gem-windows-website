@@ -1,5 +1,10 @@
 # Website release roadmap
 
+## Search Console verification file — December 2, 2026
+
+Added the owner-supplied google7f2cd9ba668ab396.html unchanged at the project root. Search Console URL-prefix property must be https://pirotess8330.github.io/cursed-gem-windows-website/ (not sitemap.xml/). Submit sitemap.xml separately after verification. Static checker validates Google token files separately from authored HTML pages; stack/design/game status unchanged. Owner clicking Verify and Google acceptance remain separate from hosting the file.
+
+
 ## Cross-site launch complete — December 2, 2026
 
 The studio update is now also published: https://pirotess8330.github.io/velvet-and-pixel/ . Final studio source 19964a1, successful deployment 46817213792; active links on home/catalog/product and authentic portfolio captures verified across twelve public responsive browser checks. Its corrected game policy is HTTP200. Standalone game deployment 46816472884 remains live from 5253b4f, with 21 routes, 298 assets and 32 browser checks verified. No website launch blockers remain. Android app remains in Google Play review; no store availability is claimed. Future listing publication is a separate content update. This docs-only record does not dispatch another deployment.

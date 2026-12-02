@@ -19,7 +19,10 @@ assert(
   "Raw authoring geometry must remain internal",
 );
 const files = walk("dist");
-const html = files.filter((f) => f.endsWith(".html"));
+const verificationFiles = files.filter((f) => /^google[a-f0-9]+\.html$/.test(path.basename(f)));
+for (const file of verificationFiles)
+  assert.equal(fs.readFileSync(file, "utf8").trim(), `google-site-verification: ${path.basename(file)}`, `${file} verification token`);
+const html = files.filter((f) => f.endsWith(".html") && !verificationFiles.includes(f));
 const titles = new Set();
 const descriptions = new Set();
 let checked = 0;

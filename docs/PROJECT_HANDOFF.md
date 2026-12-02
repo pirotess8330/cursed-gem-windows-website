@@ -1,5 +1,10 @@
 # Website project handoff
 
+## Search Console verification file — December 2, 2026
+
+Added the owner-supplied google7f2cd9ba668ab396.html unchanged at the project root. Search Console URL-prefix property must be https://pirotess8330.github.io/cursed-gem-windows-website/ (not sitemap.xml/). Submit sitemap.xml separately after verification. Static checker validates Google token files separately from authored HTML pages; stack/design/game status unchanged. Owner clicking Verify and Google acceptance remain separate from hosting the file.
+
+
 ## Verified public website release — December 2, 2026
 
 Live: https://pirotess8330.github.io/cursed-gem-windows-website/ . Production workflow 46816472884 succeeded from source 5253b4fc1ba77b1c77b487df9435eb74b4310242 (website 0.3.1). GitHub Pages artifact 15573354607, 61,884,242 bytes, SHA-256 e5f19f23737f7d49ce1f621cff0d8669a06c2652b3806a9e167cfff367457d91. Owner approval, selected-media redistribution, policy verification and Pages configuration gates are resolved.
