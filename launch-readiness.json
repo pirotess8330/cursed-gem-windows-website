@@ -5,10 +5,10 @@
   "publicDeploymentAuthorized": true,
   "checks": {
     "mediaRedistributionApproved": true,
-    "releaseContentAndPolicyVerified": false,
+    "releaseContentAndPolicyVerified": true,
     "approvedProductionMediaIntegrated": true,
     "productionCandidateValidated": true,
-    "pagesConfigurationVerified": false
+    "pagesConfigurationVerified": true
   },
-  "note": "Owner visual/media/public-launch approval recorded December 2. Release-policy verification and Pages configuration remain blocking; Pages API returned integration HTTP 403. Keep pre-release copy and no Play CTA while listing is not public."
+  "note": "All launch-critical gates verified December 2: owner authorizes launch/media; Pages uses workflow; live game policy HTTP200 includes source-verified optional Firebase Authentication/Firestore and deletion-request disclosures (studio commit 6f3f98d, deployment run 46816152064). Game listing remains in review; preserve pre-release messaging/no download CTA. Ready for authorized production dispatch."
 }

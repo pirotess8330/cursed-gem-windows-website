@@ -1,5 +1,10 @@
 # Authorized launch candidate — December 2, 2026
 
+## December 2, 2026 — Launch gates cleared; production authorized
+
+The owner explicitly requires immediate publication once gates pass. GitHub Pages is now enabled with workflow builds. The stable linked game policy was corrected against current source and official Firebase documentation, published by studio commit 6f3f98d / successful run 46816152064, and read back at HTTP200 with Authentication, Firestore and deletion-request disclosures. All readiness gates are now true. Prior Pages/policy blockers below are historical and resolved. Game remains in Google Play review, so pre-release language/no download CTA remains. Production deployment is being dispatched; do not infer a live website until successful workflow and public HTTP verification are recorded.
+
+
 **The owner approved the design, selected promotional media for public distribution, and the official website launch conditional on passing all critical checks. No further design or media approval is needed for this selection. Public deployment is blocked by the linked game policy and GitHub Pages setup permissions.**
 
 ## Completed
