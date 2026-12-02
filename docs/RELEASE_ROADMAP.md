@@ -1,5 +1,10 @@
 # Website release roadmap
 
+## Cross-site launch complete — December 2, 2026
+
+The studio update is now also published: https://pirotess8330.github.io/velvet-and-pixel/ . Final studio source 19964a1, successful deployment 46817213792; active links on home/catalog/product and authentic portfolio captures verified across twelve public responsive browser checks. Its corrected game policy is HTTP200. Standalone game deployment 46816472884 remains live from 5253b4f, with 21 routes, 298 assets and 32 browser checks verified. No website launch blockers remain. Android app remains in Google Play review; no store availability is claimed. Future listing publication is a separate content update. This docs-only record does not dispatch another deployment.
+
+
 ## Verified public website release — December 2, 2026
 
 Live: https://pirotess8330.github.io/cursed-gem-windows-website/ . Production workflow 46816472884 succeeded from source 5253b4fc1ba77b1c77b487df9435eb74b4310242 (website 0.3.1). GitHub Pages artifact 15573354607, 61,884,242 bytes, SHA-256 e5f19f23737f7d49ce1f621cff0d8669a06c2652b3806a9e167cfff367457d91. Owner approval, selected-media redistribution, policy verification and Pages configuration gates are resolved.
