@@ -1,5 +1,12 @@
 # Website project handoff
 
+## Trailer update published — December 2, 2026
+
+Current official whole-game trailer: https://www.youtube.com/watch?v=mCbLhHf5xJU . Successful game Pages run46839590002 deployed source b5757656074df861fe93946a5e29650f55b21d03; artifact15582719641,61885077bytes,SHA25663f6f8bfe6b9edc82b1aae3f571429ce64da3aa0c512218a90cc0234909f8d95. Studio product update source31372f99b44d8b7093aa931df72d521fe14b3a28/run46839609255 also succeeded. Live scan of22 public pages confirms new watch/embed metadata and no old video ID. Four live desktop/mobile trailer-link/a11y checks pass. Sites remain watch-link based; no iframe/tracking/autoplay added.
+
+YouTube anonymous embedded player reports correct owner/title,70-second duration,statusOK and playableInEmbed=true. Actual stream advancement remains UNVERIFIED because this execution environment rejects Google video/thumbnail CDN tunnels; no claim of full streaming playback is made. Earlier unrelated standalone-frame Error153 was resolved by testing with the correct site referrer. Upload date is not supplied/verified and is not invented in metadata. Game release status remains Play review. Earlier trailer records below are historical.
+
+
 ## Official whole-game trailer update — December 2, 2026
 
 Owner selected https://www.youtube.com/watch?v=mCbLhHf5xJU and explicitly authorized publication. Replaced the previous whole-game link throughout homepage/manifest/press output and VideoGame trailer structured data; removed the obsolete older-interface review note. Provider player identifies Velvet & Pixel and title “Cursed Gem Windows: Color Sort | Official Game Trailer – Find Your Light”, duration70seconds. VideoObject uses that verified title/duration, current watch/privacy-enhanced embed URLs and the existing approved site poster. Upload date is not invented.
