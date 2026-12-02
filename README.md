@@ -1,6 +1,6 @@
 # Cursed Gem Windows — official website
 
-Visual design accepted December 2, 2026; public launch remains unauthorized. See [final launch readiness](docs/LAUNCH_READINESS.md) for verified checks, media/policy blockers and deployment decisions.
+Owner approved design, selected promotional media distribution and conditional public launch December 2, 2026. Policy verification and GitHub Pages permissions/setup still block deployment. See [final launch readiness](docs/LAUNCH_READINESS.md) for verified checks, media/policy blockers and deployment decisions.
 
 ## December 2, 2026 — Integrated owner-composition review (0.3.0)
 

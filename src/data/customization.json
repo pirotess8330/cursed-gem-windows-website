@@ -1,1 +1,182 @@
-{ "gemstones": [], "frames": [] }
+{
+  "gemstones": [
+    {
+      "label": "Abbey free",
+      "mediaId": "COMPONENT-abbey-free-gem",
+      "placement": [
+        12.73524790502793,
+        10.469317388268157,
+        79.57960893854748,
+        83.66480446927375
+      ],
+      "crop": [
+        25,
+        0,
+        487,
+        512
+      ],
+      "bounds": [
+        265,
+        245.5,
+        358,
+        365
+      ]
+    },
+    {
+      "label": "Abbey ornate",
+      "mediaId": "COMPONENT-abbey-ornate-gem",
+      "placement": [
+        14.416852678571423,
+        15.198660714285712,
+        70.85714285714286,
+        70.85714285714286
+      ],
+      "crop": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "bounds": [
+        255,
+        243,
+        372,
+        364
+      ]
+    },
+    {
+      "label": "Moonlit free",
+      "mediaId": "COMPONENT-moonlit-free-gem",
+      "placement": [
+        4.450078342618386,
+        8.788409644846794,
+        92.12256267409471,
+        87.80431754874652
+      ],
+      "crop": [
+        0,
+        0,
+        512,
+        488
+      ],
+      "bounds": [
+        257.5,
+        247.5,
+        359,
+        369
+      ]
+    },
+    {
+      "label": "Moonlit ornate",
+      "mediaId": "COMPONENT-moonlit-ornate-gem",
+      "placement": [
+        13.679212136243384,
+        15.021908068783068,
+        72.34044312169313,
+        72.91005291005291
+      ],
+      "crop": [
+        1,
+        0,
+        508,
+        512
+      ],
+      "bounds": [
+        254,
+        247,
+        378,
+        374
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "label": "Abbey free",
+      "mediaId": "COMPONENT-abbey-free-frame",
+      "placement": [
+        0.0,
+        1.7578125,
+        100.0,
+        98.2421875
+      ],
+      "crop": [
+        0,
+        9,
+        512,
+        503
+      ],
+      "bounds": [
+        266,
+        259,
+        288,
+        264
+      ]
+    },
+    {
+      "label": "Abbey ornate",
+      "mediaId": "COMPONENT-abbey-ornate-frame",
+      "placement": [
+        0.0,
+        0.0,
+        100.0,
+        100.0
+      ],
+      "crop": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "bounds": [
+        254.5,
+        250,
+        253,
+        248
+      ]
+    },
+    {
+      "label": "Moonlit free",
+      "mediaId": "COMPONENT-moonlit-free-frame",
+      "placement": [
+        0.0,
+        0.0,
+        100.0,
+        100.0
+      ],
+      "crop": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "bounds": [
+        260,
+        273,
+        318,
+        316
+      ]
+    },
+    {
+      "label": "Moonlit ornate",
+      "mediaId": "COMPONENT-moonlit-ornate-frame",
+      "placement": [
+        0.0,
+        0.0,
+        100.0,
+        100.0
+      ],
+      "crop": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "bounds": [
+        254.5,
+        257,
+        265,
+        258
+      ]
+    }
+  ]
+}

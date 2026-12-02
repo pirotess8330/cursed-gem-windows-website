@@ -1,5 +1,12 @@
 # Website project handoff
 
+## December 2, 2026 — Owner-authorized launch; production media integrated
+
+Owner explicitly approved final design, selected promotional media redistribution and conditional official launch. No repeat design/media approval is required. The 120 selected media records / 287 files are promoted with font licenses and limited public preview configuration. Production metadata/social image, 24-page build, 976 local links / 1,579 extended references, 32 responsive/a11y checks, 201 decoded image instances and eight video playback checks pass. Stack/design/content remain unchanged.
+
+Deployment is still blocked: live linked game policy conflicts with current optional account services; parent-policy changes are outside this repository's scope. GitHub Pages configuration POST was denied with integration HTTP 403; owner must set Pages source GitHub Actions or provide suitable connector permissions. Both approvals now record authorization; only policy and Pages readiness gates remain false. No public Pages deployment or live URL is claimed. The Play listing still returns 404 in the US check; pre-release messaging/no download CTA is preserved. See [current launch candidate](LAUNCH_READINESS.md). Historical entries below describe earlier approval states.
+
+
 ## December 2, 2026 — Final pre-launch audit (0.3.1)
 
 Owner has accepted the visual design, mobile hero and return-to-top control. Engineering validation passes; public launch is not authorized and MVP launch acceptance is not implied. Full evidence and remaining decisions: [launch readiness](LAUNCH_READINESS.md). No design changes: corrected only the 404 canonical path and strengthened the manual launch guard. Stack and portfolio scope are unchanged from the records below. Current source game code is 93, while prior roadmap/media/signing checkpoints reference 85/91/92; actual signed release and policy confirmation remain UNVERIFIED. No game or parent-studio code changed.

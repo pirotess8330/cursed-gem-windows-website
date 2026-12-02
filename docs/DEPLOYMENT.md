@@ -1,6 +1,6 @@
 # Deployment and launch checklist
 
-**Not authorized for public launch. No Pages deployment has been performed.**
+**Owner authorized conditional public launch December 2, 2026. Policy and Pages-permission/setup gates remain open; no Pages deployment has been performed.**
 
 Confirmed project repository: `pirotess8330/cursed-gem-windows-website`. Confirmed eventual project base: `/cursed-gem-windows-website/`. The default Astro site origin is `https://pirotess8330.github.io`. All navigation/media paths use the base helper. Parent studio is a separate external link.
 
@@ -28,3 +28,5 @@ The `Owner-approved production launch` workflow is manual only. It requires a tr
 Set `SITE_URL` to the HTTPS domain origin and `BASE_PATH=/` in build configuration, add the owner's approved domain in Pages and DNS, add a CNAME only after approval, rebuild metadata/sitemap, and validate all links. Do not reuse the project base under a root custom domain. No DNS or repository settings were changed in this implementation.
 
 December 2 audit: visual design accepted, publication not authorized. Pages has_pages=false; Actions permissions UNVERIFIED (integration HTTP 403). See LAUNCH_READINESS.md for media promotion, policy and final artifact gates. GitHub project robots is not domain-root robots; submit the sitemap directly after launch.
+
+Latest authorization: selected production media is integrated and tested. Pages setup POST returned integration HTTP 403. Owner must select GitHub Actions in repository Pages settings or grant suitable access; game policy owner must reconcile the linked policy with current optional accounts. No repeat visual/media approval is required. See LAUNCH_READINESS.md.

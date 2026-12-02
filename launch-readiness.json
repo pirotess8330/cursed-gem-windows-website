@@ -2,13 +2,13 @@
   "lastReviewed": "2026-12-02",
   "websiteVersion": "0.3.1",
   "ownerVisualApproval": true,
-  "publicDeploymentAuthorized": false,
+  "publicDeploymentAuthorized": true,
   "checks": {
-    "mediaRedistributionApproved": false,
+    "mediaRedistributionApproved": true,
     "releaseContentAndPolicyVerified": false,
-    "approvedProductionMediaIntegrated": false,
-    "productionCandidateValidated": false,
+    "approvedProductionMediaIntegrated": true,
+    "productionCandidateValidated": true,
     "pagesConfigurationVerified": false
   },
-  "note": "Visual acceptance is recorded. Public media selection, current game policy/release verification and final production artifact review remain open. A pre-launch website does not require a public app listing; never show a download link until that listing is verified public."
+  "note": "Owner visual/media/public-launch approval recorded December 2. Release-policy verification and Pages configuration remain blocking; Pages API returned integration HTTP 403. Keep pre-release copy and no Play CTA while listing is not public."
 }

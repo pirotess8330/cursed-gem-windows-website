@@ -47,20 +47,36 @@
     "section": "hero",
     "type": "image",
     "filename": "environment-landscape.webp",
-    "path": null,
+    "path": "assets/game/chapels/candlelit-abbey/environment-landscape.webp",
     "aspectRatio": "1024:576",
     "targetWidth": 1024,
     "targetHeight": 576,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Candlelit Abbey hero",
-    "approval": "pending",
-    "notes": "Candlelit Abbey hero",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Candlelit Abbey environment landscape crop.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/candlelit-abbey/environment-landscape-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/candlelit-abbey/environment-landscape-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/game/chapels/candlelit-abbey/environment-landscape-720.webp",
+        "width": 720
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/candlelit-abbey/environment-landscape.webp"
+    "expectedPath": "assets/game/chapels/candlelit-abbey/environment-landscape.webp",
+    "gallery": false,
+    "kind": "Original chapel environment",
+    "category": "Chapels"
   },
   {
     "id": "CHAPEL-candlelit-abbey-GAMEPLAY",
@@ -69,20 +85,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "gameplay.webp",
-    "path": null,
+    "path": "assets/game/chapels/candlelit-abbey/gameplay.webp",
     "aspectRatio": "720:1440",
     "targetWidth": 720,
     "targetHeight": 1440,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Candlelit Abbey gameplay",
-    "approval": "pending",
-    "notes": "Candlelit Abbey gameplay",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Candlelit Abbey sorting gameplay.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/candlelit-abbey/gameplay-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/candlelit-abbey/gameplay-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/candlelit-abbey/gameplay.webp"
+    "expectedPath": "assets/game/chapels/candlelit-abbey/gameplay.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot",
+    "category": "Gameplay"
   },
   {
     "id": "CHAPEL-candlelit-abbey-MAP",
@@ -91,20 +119,31 @@
     "section": "showcase",
     "type": "image",
     "filename": "map.webp",
-    "path": null,
+    "path": "assets/game/chapels/candlelit-abbey/map.webp",
     "aspectRatio": "672:1802",
     "targetWidth": 672,
     "targetHeight": 1802,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Candlelit Abbey map",
-    "approval": "pending",
-    "notes": "Candlelit Abbey map",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Candlelit Abbey chapter road.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/candlelit-abbey/map-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/candlelit-abbey/map-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/candlelit-abbey/map.webp"
+    "expectedPath": "assets/game/chapels/candlelit-abbey/map.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "CHAPEL-candlelit-abbey-WINDOW",
@@ -113,20 +152,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-1.webp",
-    "path": null,
+    "path": "assets/game/chapels/candlelit-abbey/window-1.webp",
     "aspectRatio": "672:1010",
     "targetWidth": 672,
     "targetHeight": 1010,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Candlelit Abbey window",
-    "approval": "pending",
-    "notes": "Candlelit Abbey window",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Candlelit Abbey restored chapter 1 window.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/candlelit-abbey/window-1-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/candlelit-abbey/window-1-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/candlelit-abbey/window-1.webp"
+    "expectedPath": "assets/game/chapels/candlelit-abbey/window-1.webp",
+    "gallery": true,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-candlelit-abbey-GALLERY-01",
@@ -135,20 +186,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-3.webp",
-    "path": null,
+    "path": "assets/game/chapels/candlelit-abbey/window-3.webp",
     "aspectRatio": "672:1162",
     "targetWidth": 672,
     "targetHeight": 1162,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Candlelit Abbey gallery 01",
-    "approval": "pending",
-    "notes": "Candlelit Abbey gallery 01",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Candlelit Abbey restored chapter 3 window.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/candlelit-abbey/window-3-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/candlelit-abbey/window-3-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/candlelit-abbey/window-3.webp"
+    "expectedPath": "assets/game/chapels/candlelit-abbey/window-3.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-candlelit-abbey-GALLERY-02",
@@ -157,20 +220,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-5.webp",
-    "path": null,
+    "path": "assets/game/chapels/candlelit-abbey/window-5.webp",
     "aspectRatio": "672:1010",
     "targetWidth": 672,
     "targetHeight": 1010,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Candlelit Abbey gallery 02",
-    "approval": "pending",
-    "notes": "Candlelit Abbey gallery 02",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Candlelit Abbey restored chapter 5 window.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/candlelit-abbey/window-5-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/candlelit-abbey/window-5-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/candlelit-abbey/window-5.webp"
+    "expectedPath": "assets/game/chapels/candlelit-abbey/window-5.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-moonlit-cathedral-COVER",
@@ -220,20 +295,28 @@
     "section": "hero",
     "type": "image",
     "filename": "environment-landscape.webp",
-    "path": null,
+    "path": "assets/game/chapels/moonlit-cathedral/environment-landscape.webp",
     "aspectRatio": "376:212",
     "targetWidth": 376,
     "targetHeight": 212,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Moonlit Cathedral hero",
-    "approval": "pending",
-    "notes": "Moonlit Cathedral hero",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Moonlit Cathedral environment landscape crop.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/environment-landscape-360.webp",
+        "width": 360
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/moonlit-cathedral/environment-landscape.webp"
+    "expectedPath": "assets/game/chapels/moonlit-cathedral/environment-landscape.webp",
+    "gallery": false,
+    "kind": "Original chapel environment",
+    "category": "Chapels"
   },
   {
     "id": "CHAPEL-moonlit-cathedral-GAMEPLAY",
@@ -242,25 +325,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "gameplay.webp",
-    "path": "assets/chapels/moonlit-cathedral/gameplay.webp",
-    "aspectRatio": "780:1688",
-    "targetWidth": 780,
-    "targetHeight": 1688,
-    "status": "approved",
-    "source": "Previously published studio promotional media",
-    "alt": "Moonlit Cathedral gameplay",
+    "path": "assets/game/chapels/moonlit-cathedral/gameplay.webp",
+    "aspectRatio": "720:1440",
+    "targetWidth": 720,
+    "targetHeight": 1440,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Moonlit Cathedral sorting gameplay.",
     "approval": "public-approved",
-    "notes": "Moonlit Cathedral gameplay Current-release replacement received for private review; retain this public derivative until owner selection.",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/chapels/moonlit-cathedral/gameplay-400.webp",
-        "width": 400
+        "path": "assets/game/chapels/moonlit-cathedral/gameplay-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/gameplay-600.webp",
+        "width": 600
       }
     ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/moonlit-cathedral/gameplay.webp"
+    "expectedPath": "assets/game/chapels/moonlit-cathedral/gameplay.webp",
+    "gallery": true,
+    "kind": "Actual game screenshot",
+    "category": "Gameplay"
   },
   {
     "id": "CHAPEL-moonlit-cathedral-MAP",
@@ -269,20 +359,31 @@
     "section": "showcase",
     "type": "image",
     "filename": "map.webp",
-    "path": null,
+    "path": "assets/game/chapels/moonlit-cathedral/map.webp",
     "aspectRatio": "672:1802",
     "targetWidth": 672,
     "targetHeight": 1802,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Moonlit Cathedral map",
-    "approval": "pending",
-    "notes": "Moonlit Cathedral map",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Moonlit Cathedral chapter road.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/map-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/map-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/moonlit-cathedral/map.webp"
+    "expectedPath": "assets/game/chapels/moonlit-cathedral/map.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "CHAPEL-moonlit-cathedral-WINDOW",
@@ -291,20 +392,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-1.webp",
-    "path": null,
+    "path": "assets/game/chapels/moonlit-cathedral/window-1.webp",
     "aspectRatio": "672:1010",
     "targetWidth": 672,
     "targetHeight": 1010,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Moonlit Cathedral window",
-    "approval": "pending",
-    "notes": "Moonlit Cathedral window",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Moonlit Cathedral restored chapter 1 window.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/window-1-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/window-1-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/moonlit-cathedral/window-1.webp"
+    "expectedPath": "assets/game/chapels/moonlit-cathedral/window-1.webp",
+    "gallery": true,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-moonlit-cathedral-GALLERY-01",
@@ -313,20 +426,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-3.webp",
-    "path": null,
+    "path": "assets/game/chapels/moonlit-cathedral/window-3.webp",
     "aspectRatio": "672:1162",
     "targetWidth": 672,
     "targetHeight": 1162,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Moonlit Cathedral gallery 01",
-    "approval": "pending",
-    "notes": "Moonlit Cathedral gallery 01",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Moonlit Cathedral restored chapter 3 window.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/window-3-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/window-3-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/moonlit-cathedral/window-3.webp"
+    "expectedPath": "assets/game/chapels/moonlit-cathedral/window-3.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-moonlit-cathedral-GALLERY-02",
@@ -335,20 +460,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-5.webp",
-    "path": null,
+    "path": "assets/game/chapels/moonlit-cathedral/window-5.webp",
     "aspectRatio": "672:1010",
     "targetWidth": 672,
     "targetHeight": 1010,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Moonlit Cathedral gallery 02",
-    "approval": "pending",
-    "notes": "Moonlit Cathedral gallery 02",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Moonlit Cathedral restored chapter 5 window.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/window-5-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/window-5-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/moonlit-cathedral/window-5.webp"
+    "expectedPath": "assets/game/chapels/moonlit-cathedral/window-5.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-overgrown-chapel-COVER",
@@ -398,20 +535,28 @@
     "section": "hero",
     "type": "image",
     "filename": "environment-landscape.webp",
-    "path": null,
+    "path": "assets/game/chapels/overgrown-chapel/environment-landscape.webp",
     "aspectRatio": "376:212",
     "targetWidth": 376,
     "targetHeight": 212,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Overgrown Chapel hero",
-    "approval": "pending",
-    "notes": "Overgrown Chapel hero",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Overgrown Chapel environment landscape crop.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/overgrown-chapel/environment-landscape-360.webp",
+        "width": 360
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/overgrown-chapel/environment-landscape.webp"
+    "expectedPath": "assets/game/chapels/overgrown-chapel/environment-landscape.webp",
+    "gallery": false,
+    "kind": "Original chapel environment",
+    "category": "Chapels"
   },
   {
     "id": "CHAPEL-overgrown-chapel-GAMEPLAY",
@@ -420,20 +565,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "gameplay.webp",
-    "path": null,
+    "path": "assets/game/chapels/overgrown-chapel/gameplay.webp",
     "aspectRatio": "720:1440",
     "targetWidth": 720,
     "targetHeight": 1440,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Overgrown Chapel gameplay",
-    "approval": "pending",
-    "notes": "Overgrown Chapel gameplay",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Overgrown Chapel sorting gameplay.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/overgrown-chapel/gameplay-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/overgrown-chapel/gameplay-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/overgrown-chapel/gameplay.webp"
+    "expectedPath": "assets/game/chapels/overgrown-chapel/gameplay.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot",
+    "category": "Gameplay"
   },
   {
     "id": "CHAPEL-overgrown-chapel-MAP",
@@ -442,20 +599,31 @@
     "section": "showcase",
     "type": "image",
     "filename": "map.webp",
-    "path": null,
+    "path": "assets/game/chapels/overgrown-chapel/map.webp",
     "aspectRatio": "672:1802",
     "targetWidth": 672,
     "targetHeight": 1802,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Overgrown Chapel map",
-    "approval": "pending",
-    "notes": "Overgrown Chapel map",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Overgrown Chapel chapter road.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/overgrown-chapel/map-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/overgrown-chapel/map-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/overgrown-chapel/map.webp"
+    "expectedPath": "assets/game/chapels/overgrown-chapel/map.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "CHAPEL-overgrown-chapel-WINDOW",
@@ -464,20 +632,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-1.webp",
-    "path": null,
+    "path": "assets/game/chapels/overgrown-chapel/window-1.webp",
     "aspectRatio": "672:1010",
     "targetWidth": 672,
     "targetHeight": 1010,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Overgrown Chapel window",
-    "approval": "pending",
-    "notes": "Overgrown Chapel window",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Overgrown Chapel restored chapter 1 window.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/overgrown-chapel/window-1-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/overgrown-chapel/window-1-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/overgrown-chapel/window-1.webp"
+    "expectedPath": "assets/game/chapels/overgrown-chapel/window-1.webp",
+    "gallery": true,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-overgrown-chapel-GALLERY-01",
@@ -486,20 +666,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-3.webp",
-    "path": null,
+    "path": "assets/game/chapels/overgrown-chapel/window-3.webp",
     "aspectRatio": "672:1162",
     "targetWidth": 672,
     "targetHeight": 1162,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Overgrown Chapel gallery 01",
-    "approval": "pending",
-    "notes": "Overgrown Chapel gallery 01",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Overgrown Chapel restored chapter 3 window.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/overgrown-chapel/window-3-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/overgrown-chapel/window-3-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/overgrown-chapel/window-3.webp"
+    "expectedPath": "assets/game/chapels/overgrown-chapel/window-3.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-overgrown-chapel-GALLERY-02",
@@ -508,20 +700,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-5.webp",
-    "path": null,
+    "path": "assets/game/chapels/overgrown-chapel/window-5.webp",
     "aspectRatio": "672:1010",
     "targetWidth": 672,
     "targetHeight": 1010,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Overgrown Chapel gallery 02",
-    "approval": "pending",
-    "notes": "Overgrown Chapel gallery 02",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Overgrown Chapel restored chapter 5 window.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/overgrown-chapel/window-5-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/overgrown-chapel/window-5-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/overgrown-chapel/window-5.webp"
+    "expectedPath": "assets/game/chapels/overgrown-chapel/window-5.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-blooming-cloister-COVER",
@@ -571,20 +775,28 @@
     "section": "hero",
     "type": "image",
     "filename": "environment-landscape.webp",
-    "path": null,
+    "path": "assets/game/chapels/blooming-cloister/environment-landscape.webp",
     "aspectRatio": "376:212",
     "targetWidth": 376,
     "targetHeight": 212,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Blooming Cloister hero",
-    "approval": "pending",
-    "notes": "Blooming Cloister hero",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Blooming Cloister environment landscape crop.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/blooming-cloister/environment-landscape-360.webp",
+        "width": 360
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/blooming-cloister/environment-landscape.webp"
+    "expectedPath": "assets/game/chapels/blooming-cloister/environment-landscape.webp",
+    "gallery": false,
+    "kind": "Original chapel environment",
+    "category": "Chapels"
   },
   {
     "id": "CHAPEL-blooming-cloister-GAMEPLAY",
@@ -593,20 +805,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "gameplay.webp",
-    "path": null,
+    "path": "assets/game/chapels/blooming-cloister/gameplay.webp",
     "aspectRatio": "720:1440",
     "targetWidth": 720,
     "targetHeight": 1440,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Blooming Cloister gameplay",
-    "approval": "pending",
-    "notes": "Blooming Cloister gameplay",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Blooming Cloister sorting gameplay.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/blooming-cloister/gameplay-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/blooming-cloister/gameplay-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/blooming-cloister/gameplay.webp"
+    "expectedPath": "assets/game/chapels/blooming-cloister/gameplay.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot",
+    "category": "Gameplay"
   },
   {
     "id": "CHAPEL-blooming-cloister-MAP",
@@ -615,25 +839,31 @@
     "section": "showcase",
     "type": "image",
     "filename": "map.webp",
-    "path": "assets/chapels/blooming-cloister/map.webp",
-    "aspectRatio": "780:1688",
-    "targetWidth": 780,
-    "targetHeight": 1688,
-    "status": "approved",
-    "source": "Previously published studio promotional media",
-    "alt": "Blooming Cloister map",
+    "path": "assets/game/chapels/blooming-cloister/map.webp",
+    "aspectRatio": "672:1802",
+    "targetWidth": 672,
+    "targetHeight": 1802,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Blooming Cloister chapter road.",
     "approval": "public-approved",
-    "notes": "Blooming Cloister map Current-release replacement received for private review; retain this public derivative until owner selection.",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/chapels/blooming-cloister/map-400.webp",
-        "width": 400
+        "path": "assets/game/chapels/blooming-cloister/map-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/blooming-cloister/map-600.webp",
+        "width": 600
       }
     ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/blooming-cloister/map.webp"
+    "expectedPath": "assets/game/chapels/blooming-cloister/map.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "CHAPEL-blooming-cloister-WINDOW",
@@ -642,20 +872,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-1.webp",
-    "path": null,
+    "path": "assets/game/chapels/blooming-cloister/window-1.webp",
     "aspectRatio": "672:1010",
     "targetWidth": 672,
     "targetHeight": 1010,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Blooming Cloister window",
-    "approval": "pending",
-    "notes": "Blooming Cloister window",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Blooming Cloister restored chapter 1 window.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/blooming-cloister/window-1-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/blooming-cloister/window-1-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/blooming-cloister/window-1.webp"
+    "expectedPath": "assets/game/chapels/blooming-cloister/window-1.webp",
+    "gallery": true,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-blooming-cloister-GALLERY-01",
@@ -664,20 +906,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-3.webp",
-    "path": null,
+    "path": "assets/game/chapels/blooming-cloister/window-3.webp",
     "aspectRatio": "672:1162",
     "targetWidth": 672,
     "targetHeight": 1162,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Blooming Cloister gallery 01",
-    "approval": "pending",
-    "notes": "Blooming Cloister gallery 01",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Blooming Cloister restored chapter 3 window.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/blooming-cloister/window-3-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/blooming-cloister/window-3-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/blooming-cloister/window-3.webp"
+    "expectedPath": "assets/game/chapels/blooming-cloister/window-3.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-blooming-cloister-GALLERY-02",
@@ -686,20 +940,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-5.webp",
-    "path": null,
+    "path": "assets/game/chapels/blooming-cloister/window-5.webp",
     "aspectRatio": "672:1010",
     "targetWidth": 672,
     "targetHeight": 1010,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Blooming Cloister gallery 02",
-    "approval": "pending",
-    "notes": "Blooming Cloister gallery 02",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Blooming Cloister restored chapter 5 window.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/blooming-cloister/window-5-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/blooming-cloister/window-5-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/blooming-cloister/window-5.webp"
+    "expectedPath": "assets/game/chapels/blooming-cloister/window-5.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-crimson-vespers-COVER",
@@ -749,20 +1015,28 @@
     "section": "hero",
     "type": "image",
     "filename": "environment-landscape.webp",
-    "path": null,
+    "path": "assets/game/chapels/crimson-vespers/environment-landscape.webp",
     "aspectRatio": "376:212",
     "targetWidth": 376,
     "targetHeight": 212,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Crimson Vespers hero",
-    "approval": "pending",
-    "notes": "Crimson Vespers hero",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Crimson Vespers environment landscape crop.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/crimson-vespers/environment-landscape-360.webp",
+        "width": 360
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/crimson-vespers/environment-landscape.webp"
+    "expectedPath": "assets/game/chapels/crimson-vespers/environment-landscape.webp",
+    "gallery": false,
+    "kind": "Original chapel environment",
+    "category": "Chapels"
   },
   {
     "id": "CHAPEL-crimson-vespers-GAMEPLAY",
@@ -771,20 +1045,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "gameplay.webp",
-    "path": null,
+    "path": "assets/game/chapels/crimson-vespers/gameplay.webp",
     "aspectRatio": "720:1440",
     "targetWidth": 720,
     "targetHeight": 1440,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Crimson Vespers gameplay",
-    "approval": "pending",
-    "notes": "Crimson Vespers gameplay",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Crimson Vespers sorting gameplay.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/crimson-vespers/gameplay-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/crimson-vespers/gameplay-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/crimson-vespers/gameplay.webp"
+    "expectedPath": "assets/game/chapels/crimson-vespers/gameplay.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot",
+    "category": "Gameplay"
   },
   {
     "id": "CHAPEL-crimson-vespers-MAP",
@@ -793,20 +1079,31 @@
     "section": "showcase",
     "type": "image",
     "filename": "map.webp",
-    "path": null,
+    "path": "assets/game/chapels/crimson-vespers/map.webp",
     "aspectRatio": "672:1802",
     "targetWidth": 672,
     "targetHeight": 1802,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Crimson Vespers map",
-    "approval": "pending",
-    "notes": "Crimson Vespers map",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Crimson Vespers chapter road.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/crimson-vespers/map-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/crimson-vespers/map-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/crimson-vespers/map.webp"
+    "expectedPath": "assets/game/chapels/crimson-vespers/map.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "CHAPEL-crimson-vespers-WINDOW",
@@ -814,34 +1111,33 @@
     "page": "/chapels/crimson-vespers/",
     "section": "showcase",
     "type": "image",
-    "filename": "window.webp",
-    "path": "assets/chapels/crimson-vespers/window.webp",
-    "aspectRatio": "1266:2532",
-    "targetWidth": 1266,
-    "targetHeight": 2532,
-    "status": "approved",
-    "source": "Previously published studio promotional media",
-    "alt": "Crimson Vespers window",
+    "filename": "window-1.webp",
+    "path": "assets/game/chapels/crimson-vespers/window-1.webp",
+    "aspectRatio": "672:1010",
+    "targetWidth": 672,
+    "targetHeight": 1010,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Crimson Vespers restored chapter 1 window.",
     "approval": "public-approved",
-    "notes": "Crimson Vespers window Current-release replacement received for private review; retain this public derivative until owner selection.",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/chapels/crimson-vespers/window-400.webp",
-        "width": 400
+        "path": "assets/game/chapels/crimson-vespers/window-1-360.webp",
+        "width": 360
       },
       {
-        "path": "assets/chapels/crimson-vespers/window-800.webp",
-        "width": 800
-      },
-      {
-        "path": "assets/chapels/crimson-vespers/window-1200.webp",
-        "width": 1200
+        "path": "assets/game/chapels/crimson-vespers/window-1-600.webp",
+        "width": 600
       }
     ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/crimson-vespers/window.webp"
+    "expectedPath": "assets/game/chapels/crimson-vespers/window-1.webp",
+    "gallery": true,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-crimson-vespers-GALLERY-01",
@@ -850,20 +1146,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-3.webp",
-    "path": null,
+    "path": "assets/game/chapels/crimson-vespers/window-3.webp",
     "aspectRatio": "672:1162",
     "targetWidth": 672,
     "targetHeight": 1162,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Crimson Vespers gallery 01",
-    "approval": "pending",
-    "notes": "Crimson Vespers gallery 01",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Crimson Vespers restored chapter 3 window.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/crimson-vespers/window-3-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/crimson-vespers/window-3-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/crimson-vespers/window-3.webp"
+    "expectedPath": "assets/game/chapels/crimson-vespers/window-3.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-crimson-vespers-GALLERY-02",
@@ -872,20 +1180,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-5.webp",
-    "path": null,
+    "path": "assets/game/chapels/crimson-vespers/window-5.webp",
     "aspectRatio": "672:1010",
     "targetWidth": 672,
     "targetHeight": 1010,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Crimson Vespers gallery 02",
-    "approval": "pending",
-    "notes": "Crimson Vespers gallery 02",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Crimson Vespers restored chapter 5 window.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/crimson-vespers/window-5-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/crimson-vespers/window-5-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/crimson-vespers/window-5.webp"
+    "expectedPath": "assets/game/chapels/crimson-vespers/window-5.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-obsidian-organum-COVER",
@@ -935,20 +1255,28 @@
     "section": "hero",
     "type": "image",
     "filename": "environment-landscape.webp",
-    "path": null,
+    "path": "assets/game/chapels/obsidian-organum/environment-landscape.webp",
     "aspectRatio": "376:212",
     "targetWidth": 376,
     "targetHeight": 212,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Obsidian Organum hero",
-    "approval": "pending",
-    "notes": "Obsidian Organum hero",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Obsidian Organum environment landscape crop.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/obsidian-organum/environment-landscape-360.webp",
+        "width": 360
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/obsidian-organum/environment-landscape.webp"
+    "expectedPath": "assets/game/chapels/obsidian-organum/environment-landscape.webp",
+    "gallery": false,
+    "kind": "Original chapel environment",
+    "category": "Chapels"
   },
   {
     "id": "CHAPEL-obsidian-organum-GAMEPLAY",
@@ -957,20 +1285,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "gameplay.webp",
-    "path": null,
+    "path": "assets/game/chapels/obsidian-organum/gameplay.webp",
     "aspectRatio": "720:1440",
     "targetWidth": 720,
     "targetHeight": 1440,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Obsidian Organum gameplay",
-    "approval": "pending",
-    "notes": "Obsidian Organum gameplay",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Obsidian Organum sorting gameplay.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/obsidian-organum/gameplay-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/obsidian-organum/gameplay-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/obsidian-organum/gameplay.webp"
+    "expectedPath": "assets/game/chapels/obsidian-organum/gameplay.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot",
+    "category": "Gameplay"
   },
   {
     "id": "CHAPEL-obsidian-organum-MAP",
@@ -979,20 +1319,31 @@
     "section": "showcase",
     "type": "image",
     "filename": "map.webp",
-    "path": null,
+    "path": "assets/game/chapels/obsidian-organum/map.webp",
     "aspectRatio": "672:1802",
     "targetWidth": 672,
     "targetHeight": 1802,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Obsidian Organum map",
-    "approval": "pending",
-    "notes": "Obsidian Organum map",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Obsidian Organum chapter road.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/obsidian-organum/map-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/obsidian-organum/map-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/obsidian-organum/map.webp"
+    "expectedPath": "assets/game/chapels/obsidian-organum/map.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "CHAPEL-obsidian-organum-WINDOW",
@@ -1000,34 +1351,33 @@
     "page": "/chapels/obsidian-organum/",
     "section": "showcase",
     "type": "image",
-    "filename": "window.webp",
-    "path": "assets/chapels/obsidian-organum/window.webp",
-    "aspectRatio": "1266:2532",
-    "targetWidth": 1266,
-    "targetHeight": 2532,
-    "status": "approved",
-    "source": "Previously published studio promotional media",
-    "alt": "Obsidian Organum window",
+    "filename": "window-1.webp",
+    "path": "assets/game/chapels/obsidian-organum/window-1.webp",
+    "aspectRatio": "672:1010",
+    "targetWidth": 672,
+    "targetHeight": 1010,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Obsidian Organum restored chapter 1 window.",
     "approval": "public-approved",
-    "notes": "Obsidian Organum window Current-release replacement received for private review; retain this public derivative until owner selection.",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/chapels/obsidian-organum/window-400.webp",
-        "width": 400
+        "path": "assets/game/chapels/obsidian-organum/window-1-360.webp",
+        "width": 360
       },
       {
-        "path": "assets/chapels/obsidian-organum/window-800.webp",
-        "width": 800
-      },
-      {
-        "path": "assets/chapels/obsidian-organum/window-1200.webp",
-        "width": 1200
+        "path": "assets/game/chapels/obsidian-organum/window-1-600.webp",
+        "width": 600
       }
     ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/obsidian-organum/window.webp"
+    "expectedPath": "assets/game/chapels/obsidian-organum/window-1.webp",
+    "gallery": true,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-obsidian-organum-GALLERY-01",
@@ -1036,20 +1386,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-3.webp",
-    "path": null,
+    "path": "assets/game/chapels/obsidian-organum/window-3.webp",
     "aspectRatio": "672:1162",
     "targetWidth": 672,
     "targetHeight": 1162,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Obsidian Organum gallery 01",
-    "approval": "pending",
-    "notes": "Obsidian Organum gallery 01",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Obsidian Organum restored chapter 3 window.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/obsidian-organum/window-3-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/obsidian-organum/window-3-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/obsidian-organum/window-3.webp"
+    "expectedPath": "assets/game/chapels/obsidian-organum/window-3.webp",
+    "gallery": true,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-obsidian-organum-GALLERY-02",
@@ -1058,20 +1420,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-5.webp",
-    "path": null,
+    "path": "assets/game/chapels/obsidian-organum/window-5.webp",
     "aspectRatio": "672:1010",
     "targetWidth": 672,
     "targetHeight": 1010,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Obsidian Organum gallery 02",
-    "approval": "pending",
-    "notes": "Obsidian Organum gallery 02",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Obsidian Organum restored chapter 5 window.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/obsidian-organum/window-5-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/obsidian-organum/window-5-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/obsidian-organum/window-5.webp"
+    "expectedPath": "assets/game/chapels/obsidian-organum/window-5.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-emerald-abyss-COVER",
@@ -1121,20 +1495,36 @@
     "section": "hero",
     "type": "image",
     "filename": "environment-landscape.webp",
-    "path": null,
+    "path": "assets/game/chapels/emerald-abyss/environment-landscape.webp",
     "aspectRatio": "900:506",
     "targetWidth": 900,
     "targetHeight": 506,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Emerald Abyss hero",
-    "approval": "pending",
-    "notes": "Emerald Abyss hero",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Emerald Abyss environment landscape crop.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/emerald-abyss/environment-landscape-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/emerald-abyss/environment-landscape-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/game/chapels/emerald-abyss/environment-landscape-720.webp",
+        "width": 720
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/emerald-abyss/environment-landscape.webp"
+    "expectedPath": "assets/game/chapels/emerald-abyss/environment-landscape.webp",
+    "gallery": false,
+    "kind": "Original chapel environment",
+    "category": "Chapels"
   },
   {
     "id": "CHAPEL-emerald-abyss-GAMEPLAY",
@@ -1143,20 +1533,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "gameplay.webp",
-    "path": null,
+    "path": "assets/game/chapels/emerald-abyss/gameplay.webp",
     "aspectRatio": "720:1440",
     "targetWidth": 720,
     "targetHeight": 1440,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Emerald Abyss gameplay",
-    "approval": "pending",
-    "notes": "Emerald Abyss gameplay",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Emerald Abyss sorting gameplay.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/emerald-abyss/gameplay-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/emerald-abyss/gameplay-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/emerald-abyss/gameplay.webp"
+    "expectedPath": "assets/game/chapels/emerald-abyss/gameplay.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot",
+    "category": "Gameplay"
   },
   {
     "id": "CHAPEL-emerald-abyss-MAP",
@@ -1165,20 +1567,31 @@
     "section": "showcase",
     "type": "image",
     "filename": "map.webp",
-    "path": null,
+    "path": "assets/game/chapels/emerald-abyss/map.webp",
     "aspectRatio": "672:1802",
     "targetWidth": 672,
     "targetHeight": 1802,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Emerald Abyss map",
-    "approval": "pending",
-    "notes": "Emerald Abyss map",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Emerald Abyss chapter road.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/emerald-abyss/map-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/emerald-abyss/map-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/emerald-abyss/map.webp"
+    "expectedPath": "assets/game/chapels/emerald-abyss/map.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "CHAPEL-emerald-abyss-WINDOW",
@@ -1186,30 +1599,33 @@
     "page": "/chapels/emerald-abyss/",
     "section": "showcase",
     "type": "image",
-    "filename": "window.webp",
-    "path": "assets/chapels/emerald-abyss/window.webp",
-    "aspectRatio": "1080:2160",
-    "targetWidth": 1080,
-    "targetHeight": 2160,
-    "status": "approved",
-    "source": "Previously published studio promotional media",
-    "alt": "Emerald Abyss window",
+    "filename": "window-1.webp",
+    "path": "assets/game/chapels/emerald-abyss/window-1.webp",
+    "aspectRatio": "672:1112",
+    "targetWidth": 672,
+    "targetHeight": 1112,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Emerald Abyss restored chapter 1 window.",
     "approval": "public-approved",
-    "notes": "Emerald Abyss window Current-release replacement received for private review; retain this public derivative until owner selection.",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/chapels/emerald-abyss/window-400.webp",
-        "width": 400
+        "path": "assets/game/chapels/emerald-abyss/window-1-360.webp",
+        "width": 360
       },
       {
-        "path": "assets/chapels/emerald-abyss/window-800.webp",
-        "width": 800
+        "path": "assets/game/chapels/emerald-abyss/window-1-600.webp",
+        "width": 600
       }
     ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/emerald-abyss/window.webp"
+    "expectedPath": "assets/game/chapels/emerald-abyss/window-1.webp",
+    "gallery": true,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-emerald-abyss-GALLERY-01",
@@ -1218,20 +1634,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-3.webp",
-    "path": null,
+    "path": "assets/game/chapels/emerald-abyss/window-3.webp",
     "aspectRatio": "672:1414",
     "targetWidth": 672,
     "targetHeight": 1414,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Emerald Abyss gallery 01",
-    "approval": "pending",
-    "notes": "Emerald Abyss gallery 01",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Emerald Abyss restored chapter 3 window.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/emerald-abyss/window-3-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/emerald-abyss/window-3-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/emerald-abyss/window-3.webp"
+    "expectedPath": "assets/game/chapels/emerald-abyss/window-3.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-emerald-abyss-GALLERY-02",
@@ -1240,20 +1668,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-5.webp",
-    "path": null,
+    "path": "assets/game/chapels/emerald-abyss/window-5.webp",
     "aspectRatio": "672:1414",
     "targetWidth": 672,
     "targetHeight": 1414,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Emerald Abyss gallery 02",
-    "approval": "pending",
-    "notes": "Emerald Abyss gallery 02",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Emerald Abyss restored chapter 5 window.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/emerald-abyss/window-5-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/emerald-abyss/window-5-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/emerald-abyss/window-5.webp"
+    "expectedPath": "assets/game/chapels/emerald-abyss/window-5.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-astral-basilica-COVER",
@@ -1303,20 +1743,36 @@
     "section": "hero",
     "type": "image",
     "filename": "environment-landscape.webp",
-    "path": null,
+    "path": "assets/game/chapels/astral-basilica/environment-landscape.webp",
     "aspectRatio": "800:450",
     "targetWidth": 800,
     "targetHeight": 450,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Astral Basilica hero",
-    "approval": "pending",
-    "notes": "Astral Basilica hero",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Astral Basilica environment landscape crop.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/astral-basilica/environment-landscape-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/astral-basilica/environment-landscape-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/game/chapels/astral-basilica/environment-landscape-720.webp",
+        "width": 720
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/astral-basilica/environment-landscape.webp"
+    "expectedPath": "assets/game/chapels/astral-basilica/environment-landscape.webp",
+    "gallery": false,
+    "kind": "Original chapel environment",
+    "category": "Chapels"
   },
   {
     "id": "CHAPEL-astral-basilica-GAMEPLAY",
@@ -1325,20 +1781,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "gameplay.webp",
-    "path": null,
+    "path": "assets/game/chapels/astral-basilica/gameplay.webp",
     "aspectRatio": "720:1440",
     "targetWidth": 720,
     "targetHeight": 1440,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Astral Basilica gameplay",
-    "approval": "pending",
-    "notes": "Astral Basilica gameplay",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Astral Basilica sorting gameplay.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/astral-basilica/gameplay-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/astral-basilica/gameplay-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/astral-basilica/gameplay.webp"
+    "expectedPath": "assets/game/chapels/astral-basilica/gameplay.webp",
+    "gallery": true,
+    "kind": "Actual game screenshot",
+    "category": "Gameplay"
   },
   {
     "id": "CHAPEL-astral-basilica-MAP",
@@ -1347,20 +1815,31 @@
     "section": "showcase",
     "type": "image",
     "filename": "map.webp",
-    "path": null,
+    "path": "assets/game/chapels/astral-basilica/map.webp",
     "aspectRatio": "672:1802",
     "targetWidth": 672,
     "targetHeight": 1802,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Astral Basilica map",
-    "approval": "pending",
-    "notes": "Astral Basilica map",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Astral Basilica chapter road.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/astral-basilica/map-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/astral-basilica/map-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/astral-basilica/map.webp"
+    "expectedPath": "assets/game/chapels/astral-basilica/map.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "CHAPEL-astral-basilica-WINDOW",
@@ -1368,30 +1847,33 @@
     "page": "/chapels/astral-basilica/",
     "section": "showcase",
     "type": "image",
-    "filename": "window.webp",
-    "path": "assets/chapels/astral-basilica/window.webp",
-    "aspectRatio": "1080:2160",
-    "targetWidth": 1080,
-    "targetHeight": 2160,
-    "status": "approved",
-    "source": "Previously published studio promotional media",
-    "alt": "Astral Basilica window",
+    "filename": "window-1.webp",
+    "path": "assets/game/chapels/astral-basilica/window-1.webp",
+    "aspectRatio": "672:1112",
+    "targetWidth": 672,
+    "targetHeight": 1112,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Astral Basilica restored chapter 1 window.",
     "approval": "public-approved",
-    "notes": "Astral Basilica window Current-release replacement received for private review; retain this public derivative until owner selection.",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/chapels/astral-basilica/window-400.webp",
-        "width": 400
+        "path": "assets/game/chapels/astral-basilica/window-1-360.webp",
+        "width": 360
       },
       {
-        "path": "assets/chapels/astral-basilica/window-800.webp",
-        "width": 800
+        "path": "assets/game/chapels/astral-basilica/window-1-600.webp",
+        "width": 600
       }
     ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/astral-basilica/window.webp"
+    "expectedPath": "assets/game/chapels/astral-basilica/window-1.webp",
+    "gallery": true,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-astral-basilica-GALLERY-01",
@@ -1400,20 +1882,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-3.webp",
-    "path": null,
+    "path": "assets/game/chapels/astral-basilica/window-3.webp",
     "aspectRatio": "672:1414",
     "targetWidth": 672,
     "targetHeight": 1414,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Astral Basilica gallery 01",
-    "approval": "pending",
-    "notes": "Astral Basilica gallery 01",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Astral Basilica restored chapter 3 window.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/astral-basilica/window-3-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/astral-basilica/window-3-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/astral-basilica/window-3.webp"
+    "expectedPath": "assets/game/chapels/astral-basilica/window-3.webp",
+    "gallery": true,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-astral-basilica-GALLERY-02",
@@ -1422,20 +1916,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-5.webp",
-    "path": null,
+    "path": "assets/game/chapels/astral-basilica/window-5.webp",
     "aspectRatio": "672:1414",
     "targetWidth": 672,
     "targetHeight": 1414,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Astral Basilica gallery 02",
-    "approval": "pending",
-    "notes": "Astral Basilica gallery 02",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Astral Basilica restored chapter 5 window.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/astral-basilica/window-5-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/astral-basilica/window-5-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/astral-basilica/window-5.webp"
+    "expectedPath": "assets/game/chapels/astral-basilica/window-5.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-cathedral-of-cascades-COVER",
@@ -1485,20 +1991,36 @@
     "section": "hero",
     "type": "image",
     "filename": "environment-landscape.webp",
-    "path": null,
+    "path": "assets/game/chapels/cathedral-of-cascades/environment-landscape.webp",
     "aspectRatio": "800:450",
     "targetWidth": 800,
     "targetHeight": 450,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Cathedral of Cascades hero",
-    "approval": "pending",
-    "notes": "Cathedral of Cascades hero",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Cathedral of Cascades environment landscape crop.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/environment-landscape-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/environment-landscape-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/environment-landscape-720.webp",
+        "width": 720
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/cathedral-of-cascades/environment-landscape.webp"
+    "expectedPath": "assets/game/chapels/cathedral-of-cascades/environment-landscape.webp",
+    "gallery": false,
+    "kind": "Original chapel environment",
+    "category": "Chapels"
   },
   {
     "id": "CHAPEL-cathedral-of-cascades-GAMEPLAY",
@@ -1507,20 +2029,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "gameplay.webp",
-    "path": null,
+    "path": "assets/game/chapels/cathedral-of-cascades/gameplay.webp",
     "aspectRatio": "720:1440",
     "targetWidth": 720,
     "targetHeight": 1440,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Cathedral of Cascades gameplay",
-    "approval": "pending",
-    "notes": "Cathedral of Cascades gameplay",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Cathedral of Cascades sorting gameplay.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/gameplay-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/gameplay-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/cathedral-of-cascades/gameplay.webp"
+    "expectedPath": "assets/game/chapels/cathedral-of-cascades/gameplay.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot",
+    "category": "Gameplay"
   },
   {
     "id": "CHAPEL-cathedral-of-cascades-MAP",
@@ -1529,20 +2063,31 @@
     "section": "showcase",
     "type": "image",
     "filename": "map.webp",
-    "path": null,
+    "path": "assets/game/chapels/cathedral-of-cascades/map.webp",
     "aspectRatio": "672:1802",
     "targetWidth": 672,
     "targetHeight": 1802,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Cathedral of Cascades map",
-    "approval": "pending",
-    "notes": "Cathedral of Cascades map",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Cathedral of Cascades chapter road.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/map-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/map-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/cathedral-of-cascades/map.webp"
+    "expectedPath": "assets/game/chapels/cathedral-of-cascades/map.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "CHAPEL-cathedral-of-cascades-WINDOW",
@@ -1550,30 +2095,33 @@
     "page": "/chapels/cathedral-of-cascades/",
     "section": "showcase",
     "type": "image",
-    "filename": "window.webp",
-    "path": "assets/chapels/cathedral-of-cascades/window.webp",
-    "aspectRatio": "1080:2160",
-    "targetWidth": 1080,
-    "targetHeight": 2160,
-    "status": "approved",
-    "source": "Previously published studio promotional media",
-    "alt": "Cathedral of Cascades window",
+    "filename": "window-1.webp",
+    "path": "assets/game/chapels/cathedral-of-cascades/window-1.webp",
+    "aspectRatio": "672:1112",
+    "targetWidth": 672,
+    "targetHeight": 1112,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Cathedral of Cascades restored chapter 1 window.",
     "approval": "public-approved",
-    "notes": "Cathedral of Cascades window Current-release replacement received for private review; retain this public derivative until owner selection.",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/chapels/cathedral-of-cascades/window-400.webp",
-        "width": 400
+        "path": "assets/game/chapels/cathedral-of-cascades/window-1-360.webp",
+        "width": 360
       },
       {
-        "path": "assets/chapels/cathedral-of-cascades/window-800.webp",
-        "width": 800
+        "path": "assets/game/chapels/cathedral-of-cascades/window-1-600.webp",
+        "width": 600
       }
     ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/cathedral-of-cascades/window.webp"
+    "expectedPath": "assets/game/chapels/cathedral-of-cascades/window-1.webp",
+    "gallery": true,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-cathedral-of-cascades-GALLERY-01",
@@ -1582,20 +2130,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-3.webp",
-    "path": null,
+    "path": "assets/game/chapels/cathedral-of-cascades/window-3.webp",
     "aspectRatio": "672:1414",
     "targetWidth": 672,
     "targetHeight": 1414,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Cathedral of Cascades gallery 01",
-    "approval": "pending",
-    "notes": "Cathedral of Cascades gallery 01",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Cathedral of Cascades restored chapter 3 window.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/window-3-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/window-3-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/cathedral-of-cascades/window-3.webp"
+    "expectedPath": "assets/game/chapels/cathedral-of-cascades/window-3.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "CHAPEL-cathedral-of-cascades-GALLERY-02",
@@ -1604,20 +2164,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-5.webp",
-    "path": null,
+    "path": "assets/game/chapels/cathedral-of-cascades/window-5.webp",
     "aspectRatio": "672:1414",
     "targetWidth": 672,
     "targetHeight": 1414,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Cathedral of Cascades gallery 02",
-    "approval": "pending",
-    "notes": "Cathedral of Cascades gallery 02",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Cathedral of Cascades restored chapter 5 window.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/window-5-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/window-5-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/cathedral-of-cascades/window-5.webp"
+    "expectedPath": "assets/game/chapels/cathedral-of-cascades/window-5.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot",
+    "category": "Stained glass"
   },
   {
     "id": "HOME-01",
@@ -1626,20 +2198,38 @@
     "section": "hero",
     "type": "image",
     "filename": "home-01.webp",
-    "path": null,
+    "path": "assets/game/home/home-01.webp",
     "aspectRatio": "1920:1080",
     "targetWidth": 1920,
     "targetHeight": 1080,
-    "status": "owner-composition-delivered",
-    "source": "Owner composition received for visual review; public approval pending",
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
     "alt": "Candlelit gothic chapel emerging from deep warm shadows, with quiet space for the headline.",
-    "approval": "pending",
-    "notes": "File is deliberately excluded from public source until final approval.",
-    "variants": [],
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/home/home-01-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/home/home-01-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/game/home/home-01-768.webp",
+        "width": 768
+      },
+      {
+        "path": "assets/game/home/home-01-1280.webp",
+        "width": 1280
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/home/home-01.webp"
+    "expectedPath": "assets/game/home/home-01.webp",
+    "gallery": false
   },
   {
     "id": "HOME-17",
@@ -1648,20 +2238,34 @@
     "section": "hero",
     "type": "image",
     "filename": "home-17.webp",
-    "path": null,
+    "path": "assets/game/home/home-17.webp",
     "aspectRatio": "1080:1920",
     "targetWidth": 1080,
     "targetHeight": 1920,
-    "status": "owner-composition-delivered",
-    "source": "Owner composition received for visual review; public approval pending",
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
     "alt": "Portrait view of a candlelit gothic chapel and its reflection, with dark space above for the headline.",
-    "approval": "pending",
-    "notes": "File is deliberately excluded from public source until final approval.",
-    "variants": [],
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/home/home-17-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/home/home-17-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/game/home/home-17-768.webp",
+        "width": 768
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/home/home-17.webp"
+    "expectedPath": "assets/game/home/home-17.webp",
+    "gallery": false
   },
   {
     "id": "HOME-14",
@@ -1670,20 +2274,38 @@
     "section": "showcase",
     "type": "image",
     "filename": "home-14.webp",
-    "path": null,
+    "path": "assets/game/home/home-14.webp",
     "aspectRatio": "1800:1200",
     "targetWidth": 1800,
     "targetHeight": 1200,
-    "status": "owner-composition-delivered",
-    "source": "Owner composition received for visual review; public approval pending",
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
     "alt": "Amber and sapphire gemstones in original ornamental settings, presented on a dark display.",
-    "approval": "pending",
-    "notes": "File is deliberately excluded from public source until final approval.",
-    "variants": [],
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/home/home-14-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/home/home-14-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/game/home/home-14-768.webp",
+        "width": 768
+      },
+      {
+        "path": "assets/game/home/home-14-1280.webp",
+        "width": 1280
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/home/home-14.webp"
+    "expectedPath": "assets/game/home/home-14.webp",
+    "gallery": false
   },
   {
     "id": "HOME-16",
@@ -1692,20 +2314,38 @@
     "section": "showcase",
     "type": "image",
     "filename": "home-16.webp",
-    "path": null,
+    "path": "assets/game/home/home-16.webp",
     "aspectRatio": "1920:1080",
     "targetWidth": 1920,
     "targetHeight": 1080,
-    "status": "owner-composition-delivered",
-    "source": "Owner composition received for visual review; public approval pending",
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
     "alt": "Luminous opalescent cathedral arches framing the final invitation to explore the chapels.",
-    "approval": "pending",
-    "notes": "File is deliberately excluded from public source until final approval.",
-    "variants": [],
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/home/home-16-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/home/home-16-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/game/home/home-16-768.webp",
+        "width": 768
+      },
+      {
+        "path": "assets/game/home/home-16-1280.webp",
+        "width": 1280
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/home/home-16.webp"
+    "expectedPath": "assets/game/home/home-16.webp",
+    "gallery": false
   },
   {
     "id": "SOCIAL-01",
@@ -1714,20 +2354,34 @@
     "section": "showcase",
     "type": "image",
     "filename": "social-01.webp",
-    "path": null,
+    "path": "assets/game/social/social-01.webp",
     "aspectRatio": "1200:630",
     "targetWidth": 1200,
     "targetHeight": 630,
-    "status": "owner-composition-delivered",
-    "source": "Owner composition received for visual review; public approval pending",
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
     "alt": "Cursed Gem Windows title with luminous stained glass and opal gemstone designs.",
-    "approval": "pending",
-    "notes": "File is deliberately excluded from public source until final approval.",
-    "variants": [],
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/social/social-01-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/social/social-01-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/game/social/social-01-768.webp",
+        "width": 768
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/social/social-01.webp"
+    "expectedPath": "assets/game/social/social-01.webp",
+    "gallery": false
   },
   {
     "id": "PRESS-01",
@@ -1736,20 +2390,38 @@
     "section": "showcase",
     "type": "image",
     "filename": "press-01.webp",
-    "path": null,
+    "path": "assets/game/press/press-01.webp",
     "aspectRatio": "2400:1350",
     "targetWidth": 2400,
     "targetHeight": 1350,
-    "status": "owner-composition-delivered",
-    "source": "Owner composition received for visual review; public approval pending",
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
     "alt": "Emerald stained-glass window, ornamental settings and gemstones from Cursed Gem Windows.",
-    "approval": "pending",
-    "notes": "File is deliberately excluded from public source until final approval.",
-    "variants": [],
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/press/press-01-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/press/press-01-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/game/press/press-01-768.webp",
+        "width": 768
+      },
+      {
+        "path": "assets/game/press/press-01-1280.webp",
+        "width": 1280
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/press/press-01.webp"
+    "expectedPath": "assets/game/press/press-01.webp",
+    "gallery": false
   },
   {
     "id": "GAME-01",
@@ -1758,20 +2430,22 @@
     "section": "showcase",
     "type": "video",
     "filename": "sorting.mp4",
-    "path": null,
+    "path": "assets/game/videos/sorting.mp4",
     "aspectRatio": "1:2",
     "targetWidth": 360,
     "targetHeight": 720,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Jewel sorting demonstration",
-    "approval": "pending",
-    "notes": "Jewel sorting demonstration",
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Tap two gems to swap; arrange each strand from light to dark.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [],
     "externalUrl": null,
-    "captions": null,
-    "poster": null,
-    "expectedPath": "assets/videos/sorting.mp4"
+    "captions": "assets/game/videos/sorting.vtt",
+    "poster": "assets/game/videos/sorting.webp",
+    "expectedPath": "assets/game/videos/sorting.mp4",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "GAME-02",
@@ -1780,20 +2454,31 @@
     "section": "showcase",
     "type": "image",
     "filename": "gameplay.webp",
-    "path": null,
+    "path": "assets/game/chapels/candlelit-abbey/gameplay.webp",
     "aspectRatio": "720:1440",
     "targetWidth": 720,
     "targetHeight": 1440,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Peaceful mode",
-    "approval": "pending",
-    "notes": "Peaceful mode",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Candlelit Abbey sorting gameplay.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/candlelit-abbey/gameplay-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/candlelit-abbey/gameplay-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/candlelit-abbey/gameplay.webp"
+    "expectedPath": "assets/game/chapels/candlelit-abbey/gameplay.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "GAME-03",
@@ -1802,20 +2487,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "six-strand-challenge.webp",
-    "path": null,
+    "path": "assets/game/gameplay/six-strand-challenge.webp",
     "aspectRatio": "720:1440",
     "targetWidth": 720,
     "targetHeight": 1440,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Six-strand Challenge mode",
-    "approval": "pending",
-    "notes": "Six-strand Challenge mode",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Six-strand Challenge in Astral Basilica.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/gameplay/six-strand-challenge-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/gameplay/six-strand-challenge-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/gameplay/six-strand-challenge.webp"
+    "expectedPath": "assets/game/gameplay/six-strand-challenge.webp",
+    "gallery": true,
+    "kind": "Actual game screenshot",
+    "category": "Gameplay"
   },
   {
     "id": "GAME-04",
@@ -1824,20 +2521,31 @@
     "section": "showcase",
     "type": "image",
     "filename": "restoration-stage-0.webp",
-    "path": null,
+    "path": "assets/game/gameplay/restoration-stage-0.webp",
     "aspectRatio": "656:780",
     "targetWidth": 656,
     "targetHeight": 780,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Window illumination",
-    "approval": "pending",
-    "notes": "Window illumination",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Actual Abbey window restoration at 0 of six milestones.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/gameplay/restoration-stage-0-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/gameplay/restoration-stage-0-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/gameplay/restoration-stage-0.webp"
+    "expectedPath": "assets/game/gameplay/restoration-stage-0.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "GAME-05",
@@ -1846,20 +2554,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "light.webp",
-    "path": null,
+    "path": "assets/game/rituals/light.webp",
     "aspectRatio": "720:1440",
     "targetWidth": 720,
     "targetHeight": 1440,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Connect the Light",
-    "approval": "pending",
-    "notes": "Connect the Light",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Actual Astral Basilica light gate ritual.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/rituals/light-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/rituals/light-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/rituals/light.webp"
+    "expectedPath": "assets/game/rituals/light.webp",
+    "gallery": true,
+    "kind": "Actual game screenshot",
+    "category": "Gameplay"
   },
   {
     "id": "GAME-06",
@@ -1868,20 +2588,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "memory.webp",
-    "path": null,
+    "path": "assets/game/rituals/memory.webp",
     "aspectRatio": "720:1440",
     "targetWidth": 720,
     "targetHeight": 1440,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Gemstone Echoes",
-    "approval": "pending",
-    "notes": "Gemstone Echoes",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Actual Astral Basilica memory gate ritual.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/rituals/memory-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/rituals/memory-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/rituals/memory.webp"
+    "expectedPath": "assets/game/rituals/memory.webp",
+    "gallery": true,
+    "kind": "Actual game screenshot",
+    "category": "Gameplay"
   },
   {
     "id": "GAME-07",
@@ -1890,20 +2622,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "lantern.webp",
-    "path": null,
+    "path": "assets/game/rituals/lantern.webp",
     "aspectRatio": "720:1440",
     "targetWidth": 720,
     "targetHeight": 1440,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Lantern Weave",
-    "approval": "pending",
-    "notes": "Lantern Weave",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Actual Astral Basilica lantern gate ritual.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/rituals/lantern-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/rituals/lantern-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/rituals/lantern.webp"
+    "expectedPath": "assets/game/rituals/lantern.webp",
+    "gallery": true,
+    "kind": "Actual game screenshot",
+    "category": "Gameplay"
   },
   {
     "id": "GAME-08",
@@ -1912,20 +2656,31 @@
     "section": "showcase",
     "type": "image",
     "filename": "completed.webp",
-    "path": null,
+    "path": "assets/game/rituals/completed.webp",
     "aspectRatio": "720:1440",
     "targetWidth": 720,
     "targetHeight": 1440,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Ritual completion",
-    "approval": "pending",
-    "notes": "Ritual completion",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Completed Gemstone Echoes visual sequence.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/rituals/completed-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/rituals/completed-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/rituals/completed.webp"
+    "expectedPath": "assets/game/rituals/completed.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "GRAND-01",
@@ -1936,20 +2691,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "abbey-before.webp",
-    "path": null,
+    "path": "assets/game/grand/abbey-before.webp",
     "aspectRatio": "720:1080",
     "targetWidth": 720,
     "targetHeight": 1080,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Candlelit Abbey unrestored",
-    "approval": "pending",
-    "notes": "Candlelit Abbey unrestored",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Candlelit Abbey unrestored.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/grand/abbey-before-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/grand/abbey-before-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/grand/abbey-before.webp"
+    "expectedPath": "assets/game/grand/abbey-before.webp",
+    "gallery": true,
+    "kind": "Restoration artwork",
+    "category": "Grand Restorations"
   },
   {
     "id": "GRAND-02",
@@ -1960,20 +2727,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "abbey-after.webp",
-    "path": null,
+    "path": "assets/game/grand/abbey-after.webp",
     "aspectRatio": "720:1080",
     "targetWidth": 720,
     "targetHeight": 1080,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Candlelit Abbey restored",
-    "approval": "pending",
-    "notes": "Candlelit Abbey restored",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Candlelit Abbey fully restored, 43 pieces.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/grand/abbey-after-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/grand/abbey-after-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/grand/abbey-after.webp"
+    "expectedPath": "assets/game/grand/abbey-after.webp",
+    "gallery": true,
+    "kind": "Restoration artwork",
+    "category": "Grand Restorations"
   },
   {
     "id": "GRAND-03",
@@ -1982,20 +2761,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "moonlit-before.webp",
-    "path": null,
+    "path": "assets/game/grand/moonlit-before.webp",
     "aspectRatio": "720:1080",
     "targetWidth": 720,
     "targetHeight": 1080,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Moonlit Cathedral unrestored",
-    "approval": "pending",
-    "notes": "Moonlit Cathedral unrestored",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Moonlit Cathedral unrestored.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/grand/moonlit-before-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/grand/moonlit-before-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/grand/moonlit-before.webp"
+    "expectedPath": "assets/game/grand/moonlit-before.webp",
+    "gallery": true,
+    "kind": "Restoration artwork",
+    "category": "Grand Restorations"
   },
   {
     "id": "GRAND-04",
@@ -2004,20 +2795,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "moonlit-after.webp",
-    "path": null,
+    "path": "assets/game/grand/moonlit-after.webp",
     "aspectRatio": "720:1080",
     "targetWidth": 720,
     "targetHeight": 1080,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Moonlit Cathedral restored",
-    "approval": "pending",
-    "notes": "Moonlit Cathedral restored",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Moonlit Cathedral fully restored, 41 pieces.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/grand/moonlit-after-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/grand/moonlit-after-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/grand/moonlit-after.webp"
+    "expectedPath": "assets/game/grand/moonlit-after.webp",
+    "gallery": true,
+    "kind": "Restoration artwork",
+    "category": "Grand Restorations"
   },
   {
     "id": "GRAND-05",
@@ -2026,20 +2829,23 @@
     "section": "showcase",
     "type": "video",
     "filename": "grand-placement.mp4",
-    "path": null,
+    "path": "assets/game/videos/grand-placement.mp4",
     "aspectRatio": "1:2",
     "targetWidth": 360,
     "targetHeight": 720,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Restoration piece placement",
-    "approval": "pending",
-    "notes": "Restoration piece placement",
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Place the final earned Moonlit Grand Restoration piece.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [],
     "externalUrl": null,
-    "captions": null,
-    "poster": null,
-    "expectedPath": "assets/videos/grand-placement.mp4"
+    "captions": "assets/game/videos/grand-placement.vtt",
+    "poster": "assets/game/videos/grand-placement.webp",
+    "expectedPath": "assets/game/videos/grand-placement.mp4",
+    "gallery": false,
+    "kind": "Restoration artwork",
+    "category": "Grand Restorations"
   },
   {
     "id": "GRAND-06",
@@ -2048,20 +2854,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "abbey-after.webp",
-    "path": null,
+    "path": "assets/game/grand/abbey-after.webp",
     "aspectRatio": "720:1080",
     "targetWidth": 720,
     "targetHeight": 1080,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Abbey approved artwork derivative",
-    "approval": "pending",
-    "notes": "Abbey approved artwork derivative",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Candlelit Abbey fully restored, 43 pieces.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/grand/abbey-after-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/grand/abbey-after-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/grand/abbey-after.webp"
+    "expectedPath": "assets/game/grand/abbey-after.webp",
+    "gallery": false,
+    "kind": "Restoration artwork",
+    "category": "Grand Restorations"
   },
   {
     "id": "GRAND-07",
@@ -2070,20 +2888,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "moonlit-after.webp",
-    "path": null,
+    "path": "assets/game/grand/moonlit-after.webp",
     "aspectRatio": "720:1080",
     "targetWidth": 720,
     "targetHeight": 1080,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Moonlit approved artwork derivative",
-    "approval": "pending",
-    "notes": "Moonlit approved artwork derivative",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Moonlit Cathedral fully restored, 41 pieces.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/grand/moonlit-after-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/grand/moonlit-after-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/grand/moonlit-after.webp"
+    "expectedPath": "assets/game/grand/moonlit-after.webp",
+    "gallery": false,
+    "kind": "Restoration artwork",
+    "category": "Grand Restorations"
   },
   {
     "id": "GRAND-08",
@@ -2114,20 +2944,28 @@
     "section": "showcase",
     "type": "image",
     "filename": "abbey-detail.webp",
-    "path": null,
+    "path": "assets/game/grand/abbey-detail.webp",
     "aspectRatio": "480:520",
     "targetWidth": 480,
     "targetHeight": 520,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Abbey detail crops",
-    "approval": "pending",
-    "notes": "Abbey detail crops",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Candlelit Abbey restored glass detail.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/grand/abbey-detail-360.webp",
+        "width": 360
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/grand/abbey-detail.webp"
+    "expectedPath": "assets/game/grand/abbey-detail.webp",
+    "gallery": false,
+    "kind": "Restoration artwork",
+    "category": "Grand Restorations"
   },
   {
     "id": "GRAND-10",
@@ -2136,20 +2974,28 @@
     "section": "showcase",
     "type": "image",
     "filename": "moonlit-detail.webp",
-    "path": null,
+    "path": "assets/game/grand/moonlit-detail.webp",
     "aspectRatio": "480:520",
     "targetWidth": 480,
     "targetHeight": 520,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Moonlit detail crops",
-    "approval": "pending",
-    "notes": "Moonlit detail crops",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Moonlit Cathedral restored glass detail.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/grand/moonlit-detail-360.webp",
+        "width": 360
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/grand/moonlit-detail.webp"
+    "expectedPath": "assets/game/grand/moonlit-detail.webp",
+    "gallery": false,
+    "kind": "Restoration artwork",
+    "category": "Grand Restorations"
   },
   {
     "id": "CUSTOM-01",
@@ -2158,20 +3004,27 @@
     "section": "showcase",
     "type": "image",
     "filename": "abbey-free-gem.webp",
-    "path": null,
+    "path": "assets/game/customization/abbey-free-gem.webp",
     "aspectRatio": "487:512",
     "targetWidth": 487,
     "targetHeight": 512,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Gemstone samples",
-    "approval": "pending",
-    "notes": "Gemstone samples",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Candlelit Abbey free gem.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/customization/abbey-free-gem-360.webp",
+        "width": 360
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/customization/abbey-free-gem.webp"
+    "expectedPath": "assets/game/customization/abbey-free-gem.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "CUSTOM-02",
@@ -2180,20 +3033,27 @@
     "section": "showcase",
     "type": "image",
     "filename": "abbey-free-frame.webp",
-    "path": null,
+    "path": "assets/game/customization/abbey-free-frame.webp",
     "aspectRatio": "512:503",
     "targetWidth": 512,
     "targetHeight": 503,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Frame samples",
-    "approval": "pending",
-    "notes": "Frame samples",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Candlelit Abbey free frame.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/customization/abbey-free-frame-360.webp",
+        "width": 360
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/customization/abbey-free-frame.webp"
+    "expectedPath": "assets/game/customization/abbey-free-frame.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "CUSTOM-03",
@@ -2202,20 +3062,27 @@
     "section": "showcase",
     "type": "image",
     "filename": "palette-preview.webp",
-    "path": null,
+    "path": "assets/game/customization/palette-preview.webp",
     "aspectRatio": "572:172",
     "targetWidth": 572,
     "targetHeight": 172,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Palette previews",
-    "approval": "pending",
-    "notes": "Palette previews",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Actual palette shade ramps.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/customization/palette-preview-360.webp",
+        "width": 360
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/customization/palette-preview.webp"
+    "expectedPath": "assets/game/customization/palette-preview.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "CUSTOM-04",
@@ -2224,20 +3091,27 @@
     "section": "showcase",
     "type": "image",
     "filename": "opal-preview.webp",
-    "path": null,
+    "path": "assets/game/customization/opal-preview.webp",
     "aspectRatio": "572:362",
     "targetWidth": 572,
     "targetHeight": 362,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Opal finishes",
-    "approval": "pending",
-    "notes": "Opal finishes",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Actual Opal finish preview.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/customization/opal-preview-360.webp",
+        "width": 360
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/customization/opal-preview.webp"
+    "expectedPath": "assets/game/customization/opal-preview.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "CUSTOM-05",
@@ -2246,20 +3120,32 @@
     "section": "showcase",
     "type": "image",
     "filename": "interface.webp",
-    "path": null,
+    "path": "assets/game/customization/interface.webp",
     "aspectRatio": "720:1440",
     "targetWidth": 720,
     "targetHeight": 1440,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Customization interface",
-    "approval": "pending",
-    "notes": "Customization interface",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Actual Moonlit gem and frame customization interface.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/customization/interface-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/customization/interface-600.webp",
+        "width": 600
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/customization/interface.webp"
+    "expectedPath": "assets/game/customization/interface.webp",
+    "gallery": true,
+    "kind": "Actual game screenshot",
+    "category": "Customization"
   },
   {
     "id": "CUSTOM-06",
@@ -2268,20 +3154,22 @@
     "section": "showcase",
     "type": "video",
     "filename": "customization.mp4",
-    "path": null,
+    "path": "assets/game/videos/customization.mp4",
     "aspectRatio": "1:2",
     "targetWidth": 360,
     "targetHeight": 720,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Animated gemstone preview",
-    "approval": "pending",
-    "notes": "Animated gemstone preview",
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Preview original gems, frames, Opal finish and palettes.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [],
     "externalUrl": null,
-    "captions": null,
-    "poster": null,
-    "expectedPath": "assets/videos/customization.mp4"
+    "captions": "assets/game/videos/customization.vtt",
+    "poster": "assets/game/videos/customization.webp",
+    "expectedPath": "assets/game/videos/customization.mp4",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "CUSTOM-07",
@@ -2338,20 +3226,22 @@
     "section": "showcase",
     "type": "video",
     "filename": "sorting.mp4",
-    "path": null,
+    "path": "assets/game/videos/sorting.mp4",
     "aspectRatio": "1:2",
     "targetWidth": 360,
     "targetHeight": 720,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Homepage gameplay loop",
-    "approval": "pending",
-    "notes": "Homepage gameplay loop",
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Tap two gems to swap; arrange each strand from light to dark.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [],
     "externalUrl": null,
-    "captions": null,
-    "poster": null,
-    "expectedPath": "assets/videos/sorting.mp4"
+    "captions": "assets/game/videos/sorting.vtt",
+    "poster": "assets/game/videos/sorting.webp",
+    "expectedPath": "assets/game/videos/sorting.mp4",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "VID-03",
@@ -2360,20 +3250,22 @@
     "section": "showcase",
     "type": "video",
     "filename": "sorting.mp4",
-    "path": null,
+    "path": "assets/game/videos/sorting.mp4",
     "aspectRatio": "1:2",
     "targetWidth": 360,
     "targetHeight": 720,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Sorting demonstration",
-    "approval": "pending",
-    "notes": "Sorting demonstration",
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Tap two gems to swap; arrange each strand from light to dark.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [],
     "externalUrl": null,
-    "captions": null,
-    "poster": null,
-    "expectedPath": "assets/videos/sorting.mp4"
+    "captions": "assets/game/videos/sorting.vtt",
+    "poster": "assets/game/videos/sorting.webp",
+    "expectedPath": "assets/game/videos/sorting.mp4",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "VID-04",
@@ -2382,20 +3274,22 @@
     "section": "showcase",
     "type": "video",
     "filename": "illumination.mp4",
-    "path": null,
+    "path": "assets/game/videos/illumination.mp4",
     "aspectRatio": "1:2",
     "targetWidth": 360,
     "targetHeight": 720,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Window illumination",
-    "approval": "pending",
-    "notes": "Window illumination",
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "A completed Moonlit window fills with light.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [],
     "externalUrl": null,
-    "captions": null,
-    "poster": null,
-    "expectedPath": "assets/videos/illumination.mp4"
+    "captions": "assets/game/videos/illumination.vtt",
+    "poster": "assets/game/videos/illumination.webp",
+    "expectedPath": "assets/game/videos/illumination.mp4",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "VID-05",
@@ -2404,20 +3298,22 @@
     "section": "showcase",
     "type": "video",
     "filename": "grand-placement.mp4",
-    "path": null,
+    "path": "assets/game/videos/grand-placement.mp4",
     "aspectRatio": "1:2",
     "targetWidth": 360,
     "targetHeight": 720,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Restoration placement",
-    "approval": "pending",
-    "notes": "Restoration placement",
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Place the final earned Moonlit Grand Restoration piece.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [],
     "externalUrl": null,
-    "captions": null,
-    "poster": null,
-    "expectedPath": "assets/videos/grand-placement.mp4"
+    "captions": "assets/game/videos/grand-placement.vtt",
+    "poster": "assets/game/videos/grand-placement.webp",
+    "expectedPath": "assets/game/videos/grand-placement.mp4",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "VID-06",
@@ -2426,20 +3322,22 @@
     "section": "showcase",
     "type": "video",
     "filename": "light.mp4",
-    "path": null,
+    "path": "assets/game/videos/light.mp4",
     "aspectRatio": "1:2",
     "targetWidth": 360,
     "targetHeight": 720,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Connect the Light capture",
-    "approval": "pending",
-    "notes": "Connect the Light capture",
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Turn glass channels to connect the light.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [],
     "externalUrl": null,
-    "captions": null,
-    "poster": null,
-    "expectedPath": "assets/videos/light.mp4"
+    "captions": "assets/game/videos/light.vtt",
+    "poster": "assets/game/videos/light.webp",
+    "expectedPath": "assets/game/videos/light.mp4",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "VID-07",
@@ -2448,20 +3346,22 @@
     "section": "showcase",
     "type": "video",
     "filename": "memory.mp4",
-    "path": null,
+    "path": "assets/game/videos/memory.mp4",
     "aspectRatio": "1:2",
     "targetWidth": 360,
     "targetHeight": 720,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Gemstone Echoes capture",
-    "approval": "pending",
-    "notes": "Gemstone Echoes capture",
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Study the gemstone pattern, then enter the sequence.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [],
     "externalUrl": null,
-    "captions": null,
-    "poster": null,
-    "expectedPath": "assets/videos/memory.mp4"
+    "captions": "assets/game/videos/memory.vtt",
+    "poster": "assets/game/videos/memory.webp",
+    "expectedPath": "assets/game/videos/memory.mp4",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "VID-08",
@@ -2470,20 +3370,22 @@
     "section": "showcase",
     "type": "video",
     "filename": "lantern.mp4",
-    "path": null,
+    "path": "assets/game/videos/lantern.mp4",
     "aspectRatio": "1:2",
     "targetWidth": 360,
     "targetHeight": 720,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Lantern Weave capture",
-    "approval": "pending",
-    "notes": "Lantern Weave capture",
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Tap the lanterns to weave the light.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [],
     "externalUrl": null,
-    "captions": null,
-    "poster": null,
-    "expectedPath": "assets/videos/lantern.mp4"
+    "captions": "assets/game/videos/lantern.vtt",
+    "poster": "assets/game/videos/lantern.webp",
+    "expectedPath": "assets/game/videos/lantern.mp4",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "VID-09",
@@ -2492,20 +3394,22 @@
     "section": "showcase",
     "type": "video",
     "filename": "customization.mp4",
-    "path": null,
+    "path": "assets/game/videos/customization.mp4",
     "aspectRatio": "1:2",
     "targetWidth": 360,
     "targetHeight": 720,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Customization demonstration",
-    "approval": "pending",
-    "notes": "Customization demonstration",
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Preview original gems, frames, Opal finish and palettes.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [],
     "externalUrl": null,
-    "captions": null,
-    "poster": null,
-    "expectedPath": "assets/videos/customization.mp4"
+    "captions": "assets/game/videos/customization.vtt",
+    "poster": "assets/game/videos/customization.webp",
+    "expectedPath": "assets/game/videos/customization.mp4",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "VID-10",
@@ -2514,20 +3418,22 @@
     "section": "showcase",
     "type": "video",
     "filename": "vertical-teaser.mp4",
-    "path": null,
+    "path": "assets/game/videos/vertical-teaser.mp4",
     "aspectRatio": "9:16",
     "targetWidth": 360,
     "targetHeight": 640,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Vertical social teaser",
-    "approval": "pending",
-    "notes": "Vertical social teaser",
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Eighteen-second gameplay, illumination and restoration teaser.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [],
     "externalUrl": null,
     "captions": null,
-    "poster": null,
-    "expectedPath": "assets/videos/vertical-teaser.mp4"
+    "poster": "assets/game/videos/vertical-teaser.webp",
+    "expectedPath": "assets/game/videos/vertical-teaser.mp4",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "BRAND-01",
@@ -2536,20 +3442,22 @@
     "section": "showcase",
     "type": "image",
     "filename": "game-wordmark.svg",
-    "path": null,
+    "path": "assets/game/branding/game-wordmark.svg",
     "aspectRatio": "1000:300",
     "targetWidth": 1000,
     "targetHeight": 300,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Game wordmark",
-    "approval": "pending",
-    "notes": "Game wordmark",
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Reproducible Cursed Gem Windows title treatment.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/branding/game-wordmark.svg"
+    "expectedPath": "assets/game/branding/game-wordmark.svg",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "BRAND-02",
@@ -2579,26 +3487,28 @@
     "page": "/",
     "section": "showcase",
     "type": "image",
-    "filename": "brand-03.webp",
-    "path": "assets/branding/app-icon.png",
-    "aspectRatio": "1:1",
+    "filename": "app-icon-512.png",
+    "path": "assets/game/branding/app-icon-512.png",
+    "aspectRatio": "512:512",
     "targetWidth": 512,
     "targetHeight": 512,
-    "status": "approved",
-    "source": "Previously published official studio app icon",
-    "alt": "App icon",
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Official game icon.",
     "approval": "public-approved",
-    "notes": "App icon Current-release replacement received for private review; retain this public derivative until owner selection.",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/branding/app-icon-400.webp",
-        "width": 400
+        "path": "assets/game/branding/app-icon-512-360.webp",
+        "width": 360
       }
     ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/branding/app-icon.png"
+    "expectedPath": "assets/game/branding/app-icon-512.png",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "BRAND-04",
@@ -2607,20 +3517,22 @@
     "section": "showcase",
     "type": "image",
     "filename": "moonlit-divider.svg",
-    "path": null,
+    "path": "assets/game/branding/moonlit-divider.svg",
     "aspectRatio": "240:40",
     "targetWidth": 240,
     "targetHeight": 40,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Decorative ornaments",
-    "approval": "pending",
-    "notes": "Decorative ornaments",
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Moonlit Cathedral ornamental divider.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/branding/moonlit-divider.svg"
+    "expectedPath": "assets/game/branding/moonlit-divider.svg",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "BRAND-05",
@@ -2629,20 +3541,27 @@
     "section": "showcase",
     "type": "image",
     "filename": "abbey-free-frame.webp",
-    "path": null,
+    "path": "assets/game/customization/abbey-free-frame.webp",
     "aspectRatio": "512:503",
     "targetWidth": 512,
     "targetHeight": 503,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Decorative borders",
-    "approval": "pending",
-    "notes": "Decorative borders",
-    "variants": [],
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Candlelit Abbey free frame.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/customization/abbey-free-frame-360.webp",
+        "width": 360
+      }
+    ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/customization/abbey-free-frame.webp"
+    "expectedPath": "assets/game/customization/abbey-free-frame.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "BRAND-06",
@@ -2651,20 +3570,22 @@
     "section": "showcase",
     "type": "image",
     "filename": "vp-wordmark.svg",
-    "path": null,
+    "path": "assets/game/branding/vp-wordmark.svg",
     "aspectRatio": "393.890625:112",
     "targetWidth": 394,
     "targetHeight": 112,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Studio wordmark",
-    "approval": "pending",
-    "notes": "Studio wordmark",
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Approved script and pixel Velvet & Pixel wordmark.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/branding/vp-wordmark.svg"
+    "expectedPath": "assets/game/branding/vp-wordmark.svg",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "BRAND-07",
@@ -2673,20 +3594,22 @@
     "section": "showcase",
     "type": "image",
     "filename": "favicon-32.png",
-    "path": null,
+    "path": "assets/game/branding/favicon-32.png",
     "aspectRatio": "32:32",
     "targetWidth": 32,
     "targetHeight": 32,
-    "status": "delivered-for-review",
-    "source": "Game website media handoff; public selection pending",
-    "alt": "Favicon variants",
-    "approval": "pending",
-    "notes": "Favicon variants",
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Game favicon, 32 pixels.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/branding/favicon-32.png"
+    "expectedPath": "assets/game/branding/favicon-32.png",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   },
   {
     "id": "PUBLIC-CUSTOM",
@@ -2815,5 +3738,600 @@
     "captions": null,
     "poster": null,
     "expectedPath": "assets/gameplay/window-collection.webp"
+  },
+  {
+    "id": "BRAND-07-16",
+    "aliases": [],
+    "page": "/gallery/",
+    "section": "BRAND-07-16",
+    "type": "image",
+    "filename": "favicon-16.png",
+    "path": "assets/game/branding/favicon-16.png",
+    "aspectRatio": "16:16",
+    "targetWidth": 16,
+    "targetHeight": 16,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Game favicon, 16 pixels.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null,
+    "expectedPath": "assets/game/branding/favicon-16.png",
+    "gallery": false,
+    "kind": "Actual game screenshot"
+  },
+  {
+    "id": "BRAND-07-180",
+    "aliases": [],
+    "page": "/gallery/",
+    "section": "BRAND-07-180",
+    "type": "image",
+    "filename": "favicon-180.png",
+    "path": "assets/game/branding/favicon-180.png",
+    "aspectRatio": "180:180",
+    "targetWidth": 180,
+    "targetHeight": 180,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Game favicon, 180 pixels.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null,
+    "expectedPath": "assets/game/branding/favicon-180.png",
+    "gallery": false,
+    "kind": "Actual game screenshot"
+  },
+  {
+    "id": "BRAND-04-abbey",
+    "aliases": [],
+    "page": "/gallery/",
+    "section": "BRAND-04-abbey",
+    "type": "image",
+    "filename": "abbey-divider.svg",
+    "path": "assets/game/branding/abbey-divider.svg",
+    "aspectRatio": "240:40",
+    "targetWidth": 240,
+    "targetHeight": 40,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Candlelit Abbey ornamental divider.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null,
+    "expectedPath": "assets/game/branding/abbey-divider.svg",
+    "gallery": false,
+    "kind": "Actual game screenshot"
+  },
+  {
+    "id": "COMPONENT-abbey-free-frame",
+    "aliases": [],
+    "page": "/gallery/",
+    "section": "COMPONENT-abbey-free-frame",
+    "type": "image",
+    "filename": "abbey-free-frame.webp",
+    "path": "assets/game/customization/abbey-free-frame.webp",
+    "aspectRatio": "512:503",
+    "targetWidth": 512,
+    "targetHeight": 503,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Candlelit Abbey free frame.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/customization/abbey-free-frame-360.webp",
+        "width": 360
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null,
+    "expectedPath": "assets/game/customization/abbey-free-frame.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
+  },
+  {
+    "id": "COMPONENT-abbey-free-gem",
+    "aliases": [],
+    "page": "/gallery/",
+    "section": "COMPONENT-abbey-free-gem",
+    "type": "image",
+    "filename": "abbey-free-gem.webp",
+    "path": "assets/game/customization/abbey-free-gem.webp",
+    "aspectRatio": "487:512",
+    "targetWidth": 487,
+    "targetHeight": 512,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Candlelit Abbey free gem.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/customization/abbey-free-gem-360.webp",
+        "width": 360
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null,
+    "expectedPath": "assets/game/customization/abbey-free-gem.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
+  },
+  {
+    "id": "COMPONENT-abbey-ornate-frame",
+    "aliases": [],
+    "page": "/gallery/",
+    "section": "COMPONENT-abbey-ornate-frame",
+    "type": "image",
+    "filename": "abbey-ornate-frame.webp",
+    "path": "assets/game/customization/abbey-ornate-frame.webp",
+    "aspectRatio": "512:512",
+    "targetWidth": 512,
+    "targetHeight": 512,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Candlelit Abbey ornate frame.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/customization/abbey-ornate-frame-360.webp",
+        "width": 360
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null,
+    "expectedPath": "assets/game/customization/abbey-ornate-frame.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
+  },
+  {
+    "id": "COMPONENT-abbey-ornate-gem",
+    "aliases": [],
+    "page": "/gallery/",
+    "section": "COMPONENT-abbey-ornate-gem",
+    "type": "image",
+    "filename": "abbey-ornate-gem.webp",
+    "path": "assets/game/customization/abbey-ornate-gem.webp",
+    "aspectRatio": "512:512",
+    "targetWidth": 512,
+    "targetHeight": 512,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Candlelit Abbey ornate gem.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/customization/abbey-ornate-gem-360.webp",
+        "width": 360
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null,
+    "expectedPath": "assets/game/customization/abbey-ornate-gem.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
+  },
+  {
+    "id": "COMPONENT-moonlit-free-frame",
+    "aliases": [],
+    "page": "/gallery/",
+    "section": "COMPONENT-moonlit-free-frame",
+    "type": "image",
+    "filename": "moonlit-free-frame.webp",
+    "path": "assets/game/customization/moonlit-free-frame.webp",
+    "aspectRatio": "512:512",
+    "targetWidth": 512,
+    "targetHeight": 512,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Moonlit Cathedral free frame.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/customization/moonlit-free-frame-360.webp",
+        "width": 360
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null,
+    "expectedPath": "assets/game/customization/moonlit-free-frame.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
+  },
+  {
+    "id": "COMPONENT-moonlit-free-gem",
+    "aliases": [],
+    "page": "/gallery/",
+    "section": "COMPONENT-moonlit-free-gem",
+    "type": "image",
+    "filename": "moonlit-free-gem.webp",
+    "path": "assets/game/customization/moonlit-free-gem.webp",
+    "aspectRatio": "512:488",
+    "targetWidth": 512,
+    "targetHeight": 488,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Moonlit Cathedral free gem.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/customization/moonlit-free-gem-360.webp",
+        "width": 360
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null,
+    "expectedPath": "assets/game/customization/moonlit-free-gem.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
+  },
+  {
+    "id": "COMPONENT-moonlit-ornate-frame",
+    "aliases": [],
+    "page": "/gallery/",
+    "section": "COMPONENT-moonlit-ornate-frame",
+    "type": "image",
+    "filename": "moonlit-ornate-frame.webp",
+    "path": "assets/game/customization/moonlit-ornate-frame.webp",
+    "aspectRatio": "512:512",
+    "targetWidth": 512,
+    "targetHeight": 512,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Moonlit Cathedral ornate frame.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/customization/moonlit-ornate-frame-360.webp",
+        "width": 360
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null,
+    "expectedPath": "assets/game/customization/moonlit-ornate-frame.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
+  },
+  {
+    "id": "COMPONENT-moonlit-ornate-gem",
+    "aliases": [],
+    "page": "/gallery/",
+    "section": "COMPONENT-moonlit-ornate-gem",
+    "type": "image",
+    "filename": "moonlit-ornate-gem.webp",
+    "path": "assets/game/customization/moonlit-ornate-gem.webp",
+    "aspectRatio": "508:512",
+    "targetWidth": 508,
+    "targetHeight": 512,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Moonlit Cathedral ornate gem.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/customization/moonlit-ornate-gem-360.webp",
+        "width": 360
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null,
+    "expectedPath": "assets/game/customization/moonlit-ornate-gem.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
+  },
+  {
+    "id": "GAME-04-STAGE-2",
+    "aliases": [],
+    "page": "/gallery/",
+    "section": "GAME-04-STAGE-2",
+    "type": "image",
+    "filename": "restoration-stage-2.webp",
+    "path": "assets/game/gameplay/restoration-stage-2.webp",
+    "aspectRatio": "656:780",
+    "targetWidth": 656,
+    "targetHeight": 780,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Actual Abbey window restoration at 2 of six milestones.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/gameplay/restoration-stage-2-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/gameplay/restoration-stage-2-600.webp",
+        "width": 600
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null,
+    "expectedPath": "assets/game/gameplay/restoration-stage-2.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
+  },
+  {
+    "id": "GAME-04-STAGE-5",
+    "aliases": [],
+    "page": "/gallery/",
+    "section": "GAME-04-STAGE-5",
+    "type": "image",
+    "filename": "restoration-stage-5.webp",
+    "path": "assets/game/gameplay/restoration-stage-5.webp",
+    "aspectRatio": "656:780",
+    "targetWidth": 656,
+    "targetHeight": 780,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Actual Abbey window restoration at 5 of six milestones.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/gameplay/restoration-stage-5-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/gameplay/restoration-stage-5-600.webp",
+        "width": 600
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null,
+    "expectedPath": "assets/game/gameplay/restoration-stage-5.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
+  },
+  {
+    "id": "GAME-04-STAGE-6",
+    "aliases": [],
+    "page": "/gallery/",
+    "section": "GAME-04-STAGE-6",
+    "type": "image",
+    "filename": "restoration-stage-6.webp",
+    "path": "assets/game/gameplay/restoration-stage-6.webp",
+    "aspectRatio": "656:780",
+    "targetWidth": 656,
+    "targetHeight": 780,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Actual Abbey window restoration at 6 of six milestones.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [
+      {
+        "path": "assets/game/gameplay/restoration-stage-6-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/gameplay/restoration-stage-6-600.webp",
+        "width": 600
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null,
+    "expectedPath": "assets/game/gameplay/restoration-stage-6.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
+  },
+  {
+    "id": "VID-02-POSTER",
+    "aliases": [],
+    "page": "/gallery/",
+    "section": "VID-02-POSTER",
+    "type": "image",
+    "filename": "sorting.webp",
+    "path": "assets/game/videos/sorting.webp",
+    "aspectRatio": "360:720",
+    "targetWidth": 360,
+    "targetHeight": 720,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Tap two gems to swap; arrange each strand from light to dark. Poster.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null,
+    "expectedPath": "assets/game/videos/sorting.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
+  },
+  {
+    "id": "VID-04-POSTER",
+    "aliases": [],
+    "page": "/gallery/",
+    "section": "VID-04-POSTER",
+    "type": "image",
+    "filename": "illumination.webp",
+    "path": "assets/game/videos/illumination.webp",
+    "aspectRatio": "360:720",
+    "targetWidth": 360,
+    "targetHeight": 720,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "A completed Moonlit window fills with light. Poster.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null,
+    "expectedPath": "assets/game/videos/illumination.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
+  },
+  {
+    "id": "VID-05-POSTER",
+    "aliases": [],
+    "page": "/gallery/",
+    "section": "VID-05-POSTER",
+    "type": "image",
+    "filename": "grand-placement.webp",
+    "path": "assets/game/videos/grand-placement.webp",
+    "aspectRatio": "360:720",
+    "targetWidth": 360,
+    "targetHeight": 720,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Place the final earned Moonlit Grand Restoration piece. Poster.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null,
+    "expectedPath": "assets/game/videos/grand-placement.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
+  },
+  {
+    "id": "VID-06-POSTER",
+    "aliases": [],
+    "page": "/gallery/",
+    "section": "VID-06-POSTER",
+    "type": "image",
+    "filename": "light.webp",
+    "path": "assets/game/videos/light.webp",
+    "aspectRatio": "360:720",
+    "targetWidth": 360,
+    "targetHeight": 720,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Turn glass channels to connect the light. Poster.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null,
+    "expectedPath": "assets/game/videos/light.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
+  },
+  {
+    "id": "VID-07-POSTER",
+    "aliases": [],
+    "page": "/gallery/",
+    "section": "VID-07-POSTER",
+    "type": "image",
+    "filename": "memory.webp",
+    "path": "assets/game/videos/memory.webp",
+    "aspectRatio": "360:720",
+    "targetWidth": 360,
+    "targetHeight": 720,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Study the gemstone pattern, then enter the sequence. Poster.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null,
+    "expectedPath": "assets/game/videos/memory.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
+  },
+  {
+    "id": "VID-08-POSTER",
+    "aliases": [],
+    "page": "/gallery/",
+    "section": "VID-08-POSTER",
+    "type": "image",
+    "filename": "lantern.webp",
+    "path": "assets/game/videos/lantern.webp",
+    "aspectRatio": "360:720",
+    "targetWidth": 360,
+    "targetHeight": 720,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Tap the lanterns to weave the light. Poster.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null,
+    "expectedPath": "assets/game/videos/lantern.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
+  },
+  {
+    "id": "VID-09-POSTER",
+    "aliases": [],
+    "page": "/gallery/",
+    "section": "VID-09-POSTER",
+    "type": "image",
+    "filename": "customization.webp",
+    "path": "assets/game/videos/customization.webp",
+    "aspectRatio": "360:720",
+    "targetWidth": 360,
+    "targetHeight": 720,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Preview original gems, frames, Opal finish and palettes. Poster.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null,
+    "expectedPath": "assets/game/videos/customization.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
+  },
+  {
+    "id": "VID-10-POSTER",
+    "aliases": [],
+    "page": "/gallery/",
+    "section": "VID-10-POSTER",
+    "type": "image",
+    "filename": "vertical-teaser.webp",
+    "path": "assets/game/videos/vertical-teaser.webp",
+    "aspectRatio": "360:640",
+    "targetWidth": 360,
+    "targetHeight": 640,
+    "status": "approved-for-publication",
+    "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
+    "alt": "Vertical teaser poster.",
+    "approval": "public-approved",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "variants": [],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null,
+    "expectedPath": "assets/game/videos/vertical-teaser.webp",
+    "gallery": false,
+    "kind": "Actual game screenshot"
   }
 ]

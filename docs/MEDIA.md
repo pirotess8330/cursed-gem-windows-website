@@ -49,3 +49,7 @@ The delivered preview JSON labels its bounds as gem then frame, but alpha inspec
 ### Resolution and presentation
 
 720×1080 transparent restoration pairs preserve identical contain geometry; comparisons use matching responsive widths and a separate-image alternative. Short clips are 360px portrait and are not cinematic hero substitutes. Five 376px environment crops are unsuitable for wide desktop presentation: individual chapel heroes fall back to the existing large matched promotional showcase rather than upscaling them. Six owner compositions remain unchanged placeholders. The raw historical GRAND-08 reference is withheld. Additional current windows are curated in the gallery, with all supplied representative chapter windows available on the relevant chapel pages.
+
+## December 2 public selection approved
+
+120 selected records / 287 original and responsive files are promoted under public/assets/game with sanitized metadata. Public manifest has 134 approved records and three withheld/reference records. Retained font licenses are in public/licenses/game-fonts. Limited public customization data contains eight selected components, not the full premium catalog or raw authoring contract. Current selection requires no further owner media approval.

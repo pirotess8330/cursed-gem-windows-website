@@ -97,3 +97,7 @@ Final 0.3.1 checks: 40-file Astro check with zero diagnostics; existing 32 respo
 ## Final pre-launch audit (December 2)
 
 Review/production and extended SEO audits pass (2,098/1,061 references including srcsets/fragments, 21 sitemap URLs). 404 canonical corrected. Existing 32 responsive/a11y checks and interactive suite pass. Full real-media QA: 201 decoded image instances, eight unique native videos played, no errors; empty closed lightbox image is intentionally not decoded. Production excludes review files/placeholders/private references; launch guard denies unauthorized launch. Mobile LCP 1.13–2.54s and CLS ≤0.075; desktop LCP 1.00–4.21s, CLS ≤0.003 in local throttled sample. Final promoted-media hosted performance remains pending. Detailed scope/limitations: LAUNCH_READINESS.md.
+
+## Authorized real-media production candidate
+
+December 2: 40-file Astro check, 24-page production build, 976 standard / 1,579 extended local references, 21 sitemap URLs and approved social metadata pass. All 32 production responsive/a11y checks and interactive checks pass. Full production media: 201 image decodes and eight native video playback checks, no errors. Review-only files and private provenance remain excluded. Launch guard still denies deployment while policy/Pages gates remain false. No live deployment or post-launch HTTP test is claimed.
