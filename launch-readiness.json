@@ -10,5 +10,15 @@
     "productionCandidateValidated": true,
     "pagesConfigurationVerified": true
   },
-  "note": "All launch-critical gates verified December 2: owner authorizes launch/media; Pages uses workflow; live game policy HTTP200 includes source-verified optional Firebase Authentication/Firestore and deletion-request disclosures (studio commit 6f3f98d, deployment run 46816152064). Game listing remains in review; preserve pre-release messaging/no download CTA. Ready for authorized production dispatch."
+  "note": "Published and live-verified December 2. All critical gates resolved. Android game remains in review; retain pre-release messaging/no Play CTA.",
+  "publication": {
+    "status": "published",
+    "url": "https://pirotess8330.github.io/cursed-gem-windows-website/",
+    "sourceCommit": "5253b4fc1ba77b1c77b487df9435eb74b4310242",
+    "workflowRun": 46816472884,
+    "artifactId": 15573354607,
+    "artifactSha256": "e5f19f23737f7d49ce1f621cff0d8669a06c2652b3806a9e167cfff367457d91",
+    "verifiedContentRoutes": 21,
+    "verifiedAssetReferences": 298
+  }
 }

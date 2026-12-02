@@ -1,5 +1,12 @@
 # Deployment and launch checklist
 
+## Verified public website release — December 2, 2026
+
+Live: https://pirotess8330.github.io/cursed-gem-windows-website/ . Production workflow 46816472884 succeeded from source 5253b4fc1ba77b1c77b487df9435eb74b4310242 (website 0.3.1). GitHub Pages artifact 15573354607, 61,884,242 bytes, SHA-256 e5f19f23737f7d49ce1f621cff0d8669a06c2652b3806a9e167cfff367457d91. Owner approval, selected-media redistribution, policy verification and Pages configuration gates are resolved.
+
+Live verification: HTTP200 for all 21 sitemap content routes and 298 media/script references; production sitemap/robots/social metadata correct; 32 public-browser route/viewport checks and interactive regression suite pass with no overflow, broken images, axe violations or browser errors. No private review assets/placeholders/source references exposed. The linked corrected game policy returned HTTP200. Android game remains in Google Play review, so no download CTA or published-game claim is present. Parent studio cross-links/portfolio are being published under existing owner authorization. Actual game-store availability and field Core Web Vitals remain separate future checks. Prior blocker/preparation entries below are historical.
+
+
 **Owner authorized conditional public launch December 2, 2026. Policy and Pages-permission/setup gates remain open; no Pages deployment has been performed.**
 
 Confirmed project repository: `pirotess8330/cursed-gem-windows-website`. Confirmed eventual project base: `/cursed-gem-windows-website/`. The default Astro site origin is `https://pirotess8330.github.io`. All navigation/media paths use the base helper. Parent studio is a separate external link.
