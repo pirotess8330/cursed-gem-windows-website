@@ -134,3 +134,37 @@ document
       .forEach((select) => select.addEventListener("change", update));
     update();
   });
+
+// Hidden without JavaScript; passive, frame-coalesced scroll updates.
+const returnTop = document.querySelector<HTMLButtonElement>(".return-top");
+if (returnTop) {
+  let scheduled = false;
+  const updateReturnTop = () => {
+    returnTop.hidden = window.scrollY < Math.max(320, window.innerHeight * 0.7);
+    scheduled = false;
+  };
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (!scheduled) {
+        scheduled = true;
+        window.requestAnimationFrame(updateReturnTop);
+      }
+    },
+    { passive: true },
+  );
+  window.addEventListener("resize", updateReturnTop);
+  window.addEventListener("pageshow", updateReturnTop);
+  returnTop.addEventListener("click", () => {
+    document
+      .querySelector<HTMLElement>("#main")
+      ?.focus({ preventScroll: true });
+    window.scrollTo({
+      top: 0,
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+        ? "instant"
+        : "smooth",
+    });
+  });
+  updateReturnTop();
+}

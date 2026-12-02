@@ -6,7 +6,7 @@ Confirmed project repository: `pirotess8330/cursed-gem-windows-website`. Confirm
 
 Validation runs on main pushes and pull requests with concurrency cancellation, npm cache, read-only permissions and an eight-minute timeout. It builds/checks both review and production modes without deploying or uploading routine artifacts.
 
-The `Owner-approved production launch` workflow is manual only. It requires a true owner input, main branch, committed `launch-approval.json` approval, all six owner creative media approved, and the `github-pages` environment. It cannot deploy on an ordinary push. Keep approval false until the owner reviews the final site. Configure environment required reviewers if available for this repository/account.
+The `Owner-approved production launch` workflow is manual only. It requires a true owner input, main branch, committed `launch-approval.json` approval, all six owner creative media approved, all checks in `launch-readiness.json`, explicit authorization in both approval records, and the `github-pages` environment. It cannot deploy on an ordinary push. Keep approval false until the owner reviews the final site. Configure environment required reviewers if available for this repository/account.
 
 ## Owner launch checklist
 
@@ -26,3 +26,5 @@ The `Owner-approved production launch` workflow is manual only. It requires a tr
 ## Custom domain migration
 
 Set `SITE_URL` to the HTTPS domain origin and `BASE_PATH=/` in build configuration, add the owner's approved domain in Pages and DNS, add a CNAME only after approval, rebuild metadata/sitemap, and validate all links. Do not reuse the project base under a root custom domain. No DNS or repository settings were changed in this implementation.
+
+December 2 audit: visual design accepted, publication not authorized. Pages has_pages=false; Actions permissions UNVERIFIED (integration HTTP 403). See LAUNCH_READINESS.md for media promotion, policy and final artifact gates. GitHub project robots is not domain-root robots; submit the sitemap directly after launch.

@@ -37,6 +37,25 @@ for (const file of html) {
   assert(desc && !descriptions.has(desc), `${file} unique description`);
   descriptions.add(desc);
   assert(s.includes('rel="canonical"'), `${file} canonical`);
+  const relative = path.relative("dist", file).split(path.sep).join("/");
+  const route = relative.endsWith("index.html")
+    ? relative.slice(0, -10)
+    : relative;
+  const expectedCanonical = new URL(
+    base + route,
+    process.env.SITE_URL || "https://pirotess8330.github.io",
+  ).href;
+  assert(
+    s.includes(`rel="canonical" href="${expectedCanonical}"`),
+    `${file} canonical route mismatch`,
+  );
+  for (const match of s.matchAll(
+    /<script type="application\/ld\+json">([\s\S]*?)<\/script>/g,
+  ))
+    assert(
+      JSON.parse(match[1])["@context"] === "https://schema.org",
+      `${file} structured data`,
+    );
   assert(
     !/drive\.google\.com|docs\.google\.com|AIza|-----BEGIN .*PRIVATE KEY/.test(
       s,

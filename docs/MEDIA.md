@@ -1,5 +1,14 @@
 # Media integration
 
+## December 2, 2026 — Integrated owner-composition review (0.3.0)
+
+All six owner compositions are delivered and integrated in the owner-only review build: HOME-01, HOME-17, HOME-14, HOME-16, SOCIAL-01 and PRESS-01. Dimensions match the creative contract. Originals are unchanged; responsive derivatives, a single responsive hero picture, warm matching canvas and CSS fades provide the presentation. Mobile uses dedicated portrait art. Closing artwork has a contrast scrim; gemstone composition is contained without cropping. Social metadata and the press download use the supplied files in private review only.
+
+New media and private manifests remain ignored under `.internal/`; no new unapproved media is committed to this public repository. Production builds exclude the private media route. GitHub Pages launch remains disabled. The existing review host is owner-only and noindex; final public approval is pending.
+
+Remaining review items: the linked historical whole-game trailer predates current UI; GRAND-08 is an intentionally withheld historical reference. No additional owner compositions are missing. Some chapel environment derivatives are only 376×212, so large backgrounds have limited sharpness. Do not substitute invented artwork. Roadmap records version 2.52/build 85 while the media delivery identifies build 91; reconcile the game release record before launch. Public release, compatibility, final purchase recovery instructions and privacy sign-off remain UNVERIFIED. No game availability or pricing is invented.
+
+
 `src/data/media-manifest.json` is the centralized contract. Each record has stable ID, aliases, page, section, type, filename, relative path, aspect ratio, target dimensions, status, source, alt text, approval and notes. Additional fields: responsive variants (`path`, `width`), optional external URL, poster and captions. Paths are relative to `public/`, without the deployment base. Never put a private source URL or token here.
 
 `Media.astro` resolves aliases, renders approved images with responsive srcsets/dimensions/lazy loading or native video with controls/no preload, and reserves labeled development slots otherwise. Production hides unresolved slots. Priority hero loading is explicit. No source path means no broken image request. Aliases share one file and one approval; do not duplicate the trailer or restoration images for homepage aliases.

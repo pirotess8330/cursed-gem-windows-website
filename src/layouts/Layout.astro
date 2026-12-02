@@ -10,11 +10,12 @@ interface Props {
   accent?: string;
 }
 const { title, description, noindex = false, accent = "#cdb17c" } = Astro.props;
-const social = manifest.find(
-  (m) => m.id === "SOCIAL-01" && m.path && m.approval === "public-approved",
-);
+const social = manifest.find((m) => m.id === "SOCIAL-01" && canDisplay(m));
 const favicon = manifest.find((m) => m.id === "BRAND-07" && canDisplay(m));
-const canonical = new URL(Astro.url.pathname, Astro.site);
+const canonical = new URL(
+  Astro.url.pathname.endsWith("/404/") ? url("404.html") : Astro.url.pathname,
+  Astro.site,
+);
 const navigation = [
   ["", "Home"],
   ["gameplay/", "Gameplay"],
@@ -50,6 +51,11 @@ const navigation = [
         <meta
           property="og:image"
           content={new URL(url(social.path), Astro.site)}
+        />
+        <meta property="og:image:width" content={String(social.targetWidth)} />
+        <meta
+          property="og:image:height"
+          content={String(social.targetHeight)}
         />
         <meta property="og:image:alt" content={social.alt} />
         <meta
@@ -133,7 +139,7 @@ const navigation = [
         </nav>
       </details>
     </header>
-    <main id="main">
+    <main id="main" tabindex="-1">
       <slot />
     </main>
     <footer>
@@ -168,6 +174,9 @@ const navigation = [
         <span>Coming to Android.</span>
       </p>
     </footer>
+    <button class="return-top" type="button" aria-label="Return to top" hidden>
+      <span aria-hidden="true">↑</span>
+    </button>
     <script>
       import "../scripts/interactions";
     </script>

@@ -1,7 +1,9 @@
 [
   {
     "id": "CHAPEL-candlelit-abbey-COVER",
-    "aliases": ["HOME-03"],
+    "aliases": [
+      "HOME-03"
+    ],
     "page": "/chapels/candlelit-abbey/",
     "section": "showcase",
     "type": "image",
@@ -172,7 +174,9 @@
   },
   {
     "id": "CHAPEL-moonlit-cathedral-COVER",
-    "aliases": ["HOME-04"],
+    "aliases": [
+      "HOME-04"
+    ],
     "page": "/chapels/moonlit-cathedral/",
     "section": "showcase",
     "type": "image",
@@ -348,7 +352,9 @@
   },
   {
     "id": "CHAPEL-overgrown-chapel-COVER",
-    "aliases": ["HOME-05"],
+    "aliases": [
+      "HOME-05"
+    ],
     "page": "/chapels/overgrown-chapel/",
     "section": "showcase",
     "type": "image",
@@ -519,7 +525,9 @@
   },
   {
     "id": "CHAPEL-blooming-cloister-COVER",
-    "aliases": ["HOME-06"],
+    "aliases": [
+      "HOME-06"
+    ],
     "page": "/chapels/blooming-cloister/",
     "section": "showcase",
     "type": "image",
@@ -695,7 +703,9 @@
   },
   {
     "id": "CHAPEL-crimson-vespers-COVER",
-    "aliases": ["HOME-07"],
+    "aliases": [
+      "HOME-07"
+    ],
     "page": "/chapels/crimson-vespers/",
     "section": "showcase",
     "type": "image",
@@ -879,7 +889,9 @@
   },
   {
     "id": "CHAPEL-obsidian-organum-COVER",
-    "aliases": ["HOME-08"],
+    "aliases": [
+      "HOME-08"
+    ],
     "page": "/chapels/obsidian-organum/",
     "section": "showcase",
     "type": "image",
@@ -1063,7 +1075,9 @@
   },
   {
     "id": "CHAPEL-emerald-abyss-COVER",
-    "aliases": ["HOME-09"],
+    "aliases": [
+      "HOME-09"
+    ],
     "page": "/chapels/emerald-abyss/",
     "section": "showcase",
     "type": "image",
@@ -1243,7 +1257,9 @@
   },
   {
     "id": "CHAPEL-astral-basilica-COVER",
-    "aliases": ["HOME-10"],
+    "aliases": [
+      "HOME-10"
+    ],
     "page": "/chapels/astral-basilica/",
     "section": "showcase",
     "type": "image",
@@ -1423,7 +1439,9 @@
   },
   {
     "id": "CHAPEL-cathedral-of-cascades-COVER",
-    "aliases": ["HOME-11"],
+    "aliases": [
+      "HOME-11"
+    ],
     "page": "/chapels/cathedral-of-cascades/",
     "section": "showcase",
     "type": "image",
@@ -1609,14 +1627,14 @@
     "type": "image",
     "filename": "home-01.webp",
     "path": null,
-    "aspectRatio": "16:9",
+    "aspectRatio": "1920:1080",
     "targetWidth": 1920,
     "targetHeight": 1080,
-    "status": "owner-creative",
-    "source": "Game media handoff pending",
-    "alt": "Text-free cinematic desktop hero",
+    "status": "owner-composition-delivered",
+    "source": "Owner composition received for visual review; public approval pending",
+    "alt": "Candlelit gothic chapel emerging from deep warm shadows, with quiet space for the headline.",
     "approval": "pending",
-    "notes": "Text-free cinematic desktop hero",
+    "notes": "File is deliberately excluded from public source until final approval.",
     "variants": [],
     "externalUrl": null,
     "captions": null,
@@ -1631,14 +1649,14 @@
     "type": "image",
     "filename": "home-17.webp",
     "path": null,
-    "aspectRatio": "9:16",
+    "aspectRatio": "1080:1920",
     "targetWidth": 1080,
     "targetHeight": 1920,
-    "status": "owner-creative",
-    "source": "Game media handoff pending",
-    "alt": "Text-free cinematic mobile hero",
+    "status": "owner-composition-delivered",
+    "source": "Owner composition received for visual review; public approval pending",
+    "alt": "Portrait view of a candlelit gothic chapel and its reflection, with dark space above for the headline.",
     "approval": "pending",
-    "notes": "Text-free cinematic mobile hero",
+    "notes": "File is deliberately excluded from public source until final approval.",
     "variants": [],
     "externalUrl": null,
     "captions": null,
@@ -1653,14 +1671,14 @@
     "type": "image",
     "filename": "home-14.webp",
     "path": null,
-    "aspectRatio": "3:2",
+    "aspectRatio": "1800:1200",
     "targetWidth": 1800,
     "targetHeight": 1200,
-    "status": "owner-creative",
-    "source": "Game media handoff pending",
-    "alt": "Luxury gemstone showcase",
+    "status": "owner-composition-delivered",
+    "source": "Owner composition received for visual review; public approval pending",
+    "alt": "Amber and sapphire gemstones in original ornamental settings, presented on a dark display.",
     "approval": "pending",
-    "notes": "Luxury gemstone showcase",
+    "notes": "File is deliberately excluded from public source until final approval.",
     "variants": [],
     "externalUrl": null,
     "captions": null,
@@ -1675,14 +1693,14 @@
     "type": "image",
     "filename": "home-16.webp",
     "path": null,
-    "aspectRatio": "16:9",
+    "aspectRatio": "1920:1080",
     "targetWidth": 1920,
     "targetHeight": 1080,
-    "status": "owner-creative",
-    "source": "Game media handoff pending",
-    "alt": "Dramatic closing chapel composition",
+    "status": "owner-composition-delivered",
+    "source": "Owner composition received for visual review; public approval pending",
+    "alt": "Luminous opalescent cathedral arches framing the final invitation to explore the chapels.",
     "approval": "pending",
-    "notes": "Dramatic closing chapel composition",
+    "notes": "File is deliberately excluded from public source until final approval.",
     "variants": [],
     "externalUrl": null,
     "captions": null,
@@ -1697,14 +1715,14 @@
     "type": "image",
     "filename": "social-01.webp",
     "path": null,
-    "aspectRatio": "40:21",
+    "aspectRatio": "1200:630",
     "targetWidth": 1200,
     "targetHeight": 630,
-    "status": "owner-creative",
-    "source": "Game media handoff pending",
-    "alt": "Official social sharing composition",
+    "status": "owner-composition-delivered",
+    "source": "Owner composition received for visual review; public approval pending",
+    "alt": "Cursed Gem Windows title with luminous stained glass and opal gemstone designs.",
     "approval": "pending",
-    "notes": "Official social sharing composition",
+    "notes": "File is deliberately excluded from public source until final approval.",
     "variants": [],
     "externalUrl": null,
     "captions": null,
@@ -1719,14 +1737,14 @@
     "type": "image",
     "filename": "press-01.webp",
     "path": null,
-    "aspectRatio": "16:9",
+    "aspectRatio": "2400:1350",
     "targetWidth": 2400,
     "targetHeight": 1350,
-    "status": "owner-creative",
-    "source": "Game media handoff pending",
-    "alt": "Official approved game key art",
+    "status": "owner-composition-delivered",
+    "source": "Owner composition received for visual review; public approval pending",
+    "alt": "Emerald stained-glass window, ornamental settings and gemstones from Cursed Gem Windows.",
     "approval": "pending",
-    "notes": "Official approved game key art",
+    "notes": "File is deliberately excluded from public source until final approval.",
     "variants": [],
     "externalUrl": null,
     "captions": null,
@@ -1911,7 +1929,9 @@
   },
   {
     "id": "GRAND-01",
-    "aliases": ["HOME-12"],
+    "aliases": [
+      "HOME-12"
+    ],
     "page": "/grand-restorations/",
     "section": "showcase",
     "type": "image",
@@ -1933,7 +1953,9 @@
   },
   {
     "id": "GRAND-02",
-    "aliases": ["HOME-13"],
+    "aliases": [
+      "HOME-13"
+    ],
     "page": "/grand-restorations/",
     "section": "showcase",
     "type": "image",
@@ -2285,7 +2307,9 @@
   },
   {
     "id": "VID-01",
-    "aliases": ["HOME-15"],
+    "aliases": [
+      "HOME-15"
+    ],
     "page": "/gallery/",
     "section": "showcase",
     "type": "video",
@@ -2307,7 +2331,9 @@
   },
   {
     "id": "VID-02",
-    "aliases": ["HOME-02"],
+    "aliases": [
+      "HOME-02"
+    ],
     "page": "/gallery/",
     "section": "showcase",
     "type": "video",

@@ -1,4 +1,5 @@
 ---
+import HeroArt from "../components/HeroArt.astro";
 import Layout from "../layouts/Layout.astro";
 import Media from "../components/Media.astro";
 import ChapelGrid from "../components/ChapelGrid.astro";
@@ -12,11 +13,8 @@ import { url } from "../data/site";
   description="Discover Cursed Gem Windows, an upcoming Android jewel sorting puzzle game with luminous stained glass, nine fantasy chapels and Grand Restorations."
 >
   <section class="hero">
-    <div class="hero-art desktop-art">
-      <Media id="HOME-01" priority />
-    </div>
-    <div class="hero-art mobile-art">
-      <Media id="HOME-17" priority />
+    <div class="hero-art">
+      <HeroArt />
     </div>
     <div class="hero-copy">
       <p class="eyebrow">A stained-glass puzzle journey · Coming to Android</p>
@@ -121,11 +119,11 @@ import { url } from "../data/site";
         Explore customization ↗
       </a>
     </div>
-    <Media id="HOME-14" />
+    <Media id="HOME-14" sizes="(max-width: 760px) calc(100vw - 40px), 600px" />
   </section>
   <Trailer />
   <section class="closing section">
-    <Media id="HOME-16" />
+    <Media id="HOME-16" sizes="100vw" />
     <div class="wrap">
       <p class="eyebrow">Your first light awaits</p>
       <h2>

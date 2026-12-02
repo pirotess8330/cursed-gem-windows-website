@@ -81,3 +81,19 @@ Same 100ms / 200KB/s / 4× CPU laboratory method as the foundation test, with th
 | customization/            |  1440 |        904ms | 0.0023 |                  710,887 |
 
 Review mobile LCP samples are approximately 0.9–1.8 seconds. The large desktop Obsidian showcase remains the slowest image at approximately 4.1 seconds under the artificial slow network, improved from the earlier 5.7s foundation measurement; additional responsive artwork delivery/launch measurement remains a tracked limitation. The expanded desktop gallery also loads more artwork than the foundation sample. Native clips defer video bytes until play, provide supplied posters/captions and are not upscaled into cinematic hero assets.
+
+## December 2 integrated creative review
+
+Version 0.3.0: Astro check passes for 40 files with zero diagnostics. Review build and static validation pass: 24 HTML pages and 1,153 local references. Browser checks cover 32 page/viewport combinations at 320/390/768/1440px with no overflow, broken loaded images or axe violations. All 16 gem/frame combinations, restoration keyboard/touch fixtures, real restoration keyboard control, gallery filtering/dialog focus return, native delivered video playback, mobile navigation and nine chapel pages without JavaScript pass. Automated checks do not certify WCAG conformance. Manual viewport review additionally covers the homepage at 1024 and 1920px, portrait hero and closing CTA.
+
+Production build/validation also pass: 24 pages, 729 local references, zero private `review-media` output. Throttled local performance sample (100 ms latency, 200 KB/s): mobile LCP 1.03–2.50s and desktop 0.94–4.17s across five routes; CLS at most 0.014. Desktop chapel LCP remains a performance improvement opportunity. These are local lab samples, not field Core Web Vitals or a performance certification.
+
+## 0.3.1 mobile polish (December 2)
+
+Focused browser QA: six viewports from 320 to 1440px; mobile hero is 542–612px high depending on line wrapping. Trailer anchor unchanged. Return-to-top verified for keyboard Enter, focus transfer, 52px target, safe-edge offsets, scroll threshold, reduced-motion immediate return and normal smooth return. Hidden during gallery dialogs and mobile navigation. Manual screenshots confirm portrait composition and next-section visibility. Existing media is unchanged.
+
+Final 0.3.1 checks: 40-file Astro check with zero diagnostics; existing 32 responsive browser checks pass without overflow, broken loaded images, axe violations or browser errors. Interactive regression suite passes. Production build/test passes: 24 HTML pages, 729 local references, no private media output.
+
+## Final pre-launch audit (December 2)
+
+Review/production and extended SEO audits pass (2,098/1,061 references including srcsets/fragments, 21 sitemap URLs). 404 canonical corrected. Existing 32 responsive/a11y checks and interactive suite pass. Full real-media QA: 201 decoded image instances, eight unique native videos played, no errors; empty closed lightbox image is intentionally not decoded. Production excludes review files/placeholders/private references; launch guard denies unauthorized launch. Mobile LCP 1.13–2.54s and CLS ≤0.075; desktop LCP 1.00–4.21s, CLS ≤0.003 in local throttled sample. Final promoted-media hosted performance remains pending. Detailed scope/limitations: LAUNCH_READINESS.md.

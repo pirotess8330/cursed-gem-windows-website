@@ -1,5 +1,32 @@
 # Website project handoff
 
+## December 2, 2026 — Final pre-launch audit (0.3.1)
+
+Owner has accepted the visual design, mobile hero and return-to-top control. Engineering validation passes; public launch is not authorized and MVP launch acceptance is not implied. Full evidence and remaining decisions: [launch readiness](LAUNCH_READINESS.md). No design changes: corrected only the 404 canonical path and strengthened the manual launch guard. Stack and portfolio scope are unchanged from the records below. Current source game code is 93, while prior roadmap/media/signing checkpoints reference 85/91/92; actual signed release and policy confirmation remain UNVERIFIED. No game or parent-studio code changed.
+
+Review/production builds, static/SEO checks and 32 responsive/a11y checks pass. Full media QA decodes 201 image instances and plays eight videos. All public media selection approvals still require explicit confirmation; production safely excludes pending review media, so final real-media production validation remains blocked. The public game listing returned 404 in the US check; retain pre-launch copy. Linked policy loads but needs current-release account/SDK review. Pages is not enabled; Actions permission verification was denied to the integration. No public deploy, workflow dispatch or settings change occurred. Next milestone: close media/content gates, validate promoted production artifact, then obtain explicit public launch authorization. Private audit evidence and source references remain ignored. Earlier entries below are historical.
+
+
+## December 2, 2026 — Mobile polish candidate (0.3.1)
+
+Phase: private visual review candidate; owner accepts the design direction, final launch approval remains pending. Targeted changes only: mobile hero removes the 840px minimum and reduces 350px bottom padding to 125px. At 390×844 the hero is approximately 612px high and the next section begins at y=730. Dedicated portrait artwork, content and trailer anchor are preserved; tablet and desktop hero rules are unchanged.
+
+A shared 52px antique-gold return-to-top control appears beyond max(320px, 70% viewport height). It respects safe-area insets, hides at the top and during gallery dialogs/mobile menus, provides visible keyboard focus and moves focus to main before returning. Smooth scrolling becomes immediate with reduced motion. Footer bottom clearance reserves room for the control. No dependencies or media changed; technical stack remains Astro 7.4.5, TypeScript 5.9.3, static HTML/CSS and small progressive-enhancement JavaScript, with Playwright 1.62.1 and axe 4.14 for QA. No accounts, backend or tracking added.
+
+Focused browser checks pass at 320×812, 390×844, 430×932, 768×1024, 1024×768 and 1440×1000: no overflow, touch target/offset checks, hidden-at-top behavior, Enter activation, focus handoff, reduced-motion and normal smooth scrolling, trailer anchor behavior, mobile menu and gallery-dialog exclusion. Full QA results are recorded in docs/TESTING.md. Build output is a static private review artifact, not an Android release. Public Pages launch remains disabled; new media stays outside public Git. Source is an uncommitted local continuation of 474cb94 plus prior review changes; exact private snapshot provenance is retained in ignored preview records. No public tag or release is claimed.
+
+Portfolio summary: a standalone atmospheric puzzle-game marketing site with responsive original-art presentation, accessible restoration comparisons, a filterable gallery and a small layered gemstone preview. This milestone improves mobile pacing and long-page navigation. Public acceptance and existing game-content verification limitations remain pending; next milestone is owner visual review and explicit launch approval. Earlier milestone records below are historical.
+
+
+## December 2, 2026 — Integrated owner-composition review (0.3.0)
+
+All six owner compositions are delivered and integrated in the owner-only review build: HOME-01, HOME-17, HOME-14, HOME-16, SOCIAL-01 and PRESS-01. Dimensions match the creative contract. Originals are unchanged; responsive derivatives, a single responsive hero picture, warm matching canvas and CSS fades provide the presentation. Mobile uses dedicated portrait art. Closing artwork has a contrast scrim; gemstone composition is contained without cropping. Social metadata and the press download use the supplied files in private review only.
+
+New media and private manifests remain ignored under `.internal/`; no new unapproved media is committed to this public repository. Production builds exclude the private media route. GitHub Pages launch remains disabled. The existing review host is owner-only and noindex; final public approval is pending.
+
+Remaining review items: the linked historical whole-game trailer predates current UI; GRAND-08 is an intentionally withheld historical reference. No additional owner compositions are missing. Some chapel environment derivatives are only 376×212, so large backgrounds have limited sharpness. Do not substitute invented artwork. Roadmap records version 2.52/build 85 while the media delivery identifies build 91; reconcile the game release record before launch. Public release, compatibility, final purchase recovery instructions and privacy sign-off remain UNVERIFIED. No game availability or pricing is invented.
+
+
 Status: 0.2.0 owner media review candidate, November 29, 2026 UTC. Owner acceptance and public launch are pending. Use Git history for exact source commit; this document travels with that source. No production deployment exists.
 
 ## Technical stack

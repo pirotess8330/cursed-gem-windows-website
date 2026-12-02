@@ -1,0 +1,14 @@
+{
+  "lastReviewed": "2026-12-02",
+  "websiteVersion": "0.3.1",
+  "ownerVisualApproval": true,
+  "publicDeploymentAuthorized": false,
+  "checks": {
+    "mediaRedistributionApproved": false,
+    "releaseContentAndPolicyVerified": false,
+    "approvedProductionMediaIntegrated": false,
+    "productionCandidateValidated": false,
+    "pagesConfigurationVerified": false
+  },
+  "note": "Visual acceptance is recorded. Public media selection, current game policy/release verification and final production artifact review remain open. A pre-launch website does not require a public app listing; never show a download link until that listing is verified public."
+}

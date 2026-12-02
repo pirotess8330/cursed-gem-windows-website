@@ -1278,3 +1278,152 @@ legend {
   width: 240px;
   object-fit: contain;
 }
+/* A single continuous warm canvas; original compositions remain untouched. */
+.hero {
+  background: #0c0908;
+  min-height: clamp(700px, 56.25vw, 1080px);
+}
+.hero-picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.hero-picture img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  mask-image: linear-gradient(90deg, transparent 20%, #0003 42%, #000 68%);
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent 20%,
+    #0003 42%,
+    #000 68%
+  );
+}
+.hero:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    0deg,
+    #0c0908c9 0%,
+    transparent 17%,
+    transparent 88%,
+    #0c09082b 100%
+  );
+}
+.hero-copy,
+.hero-foot {
+  z-index: 1;
+}
+.hero-copy > p:not(.eyebrow) {
+  color: #e5ded2;
+  text-shadow: 0 2px 15px #0008;
+}
+.closing:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse at 50% 52%,
+    #060a0fe6 10%,
+    #060a0fbd 40%,
+    #060a0f4d 75%
+  );
+}
+.closing .wrap {
+  z-index: 1;
+}
+.closing .wrap p {
+  color: #f0ece4;
+}
+@media (max-width: 760px) {
+  .hero {
+    min-height: 0;
+  }
+  .hero-picture img {
+    object-position: center bottom;
+    mask-image: linear-gradient(180deg, transparent 0%, #000b 24%, #000 52%);
+    -webkit-mask-image: linear-gradient(
+      180deg,
+      transparent 0%,
+      #000b 24%,
+      #000 52%
+    );
+  }
+  .hero-copy {
+    padding-top: 55px;
+    padding-bottom: 125px;
+  }
+  .hero-copy h1 {
+    font-size: clamp(3.7rem, 13vw, 6rem);
+  }
+  .hero-copy .eyebrow {
+    color: #e1c795;
+  }
+  .hero-copy .text-link {
+    color: #ead5ab;
+    text-shadow: 0 2px 8px #000;
+  }
+  .hero:after {
+    background: linear-gradient(
+      180deg,
+      #0c09081a 0%,
+      #0c09083b 42%,
+      transparent 65%,
+      #0c0908bf 100%
+    );
+  }
+  .closing:after {
+    background: linear-gradient(
+      90deg,
+      #060a0f9c,
+      #060a0fd9 22%,
+      #060a0fd9 78%,
+      #060a0f9c
+    );
+  }
+}
+
+/* Small ornamental utility; safe-area offsets keep it clear of mobile chrome. */
+.return-top {
+  position: fixed;
+  z-index: 20;
+  right: calc(20px + env(safe-area-inset-right, 0px));
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 1px solid #cdb17c;
+  border-radius: 50% 50% 5px 5px;
+  background: #0b0e12e6;
+  color: #e1c795;
+  box-shadow:
+    inset 0 0 0 4px #0b0e12,
+    inset 0 0 0 5px #cdb17c55,
+    0 3px 16px #0005;
+  cursor: pointer;
+  font-size: 26px;
+  line-height: 1;
+}
+.return-top:hover {
+  background: #27241df2;
+}
+.return-top:focus-visible {
+  outline: 3px solid #f4e1b5;
+  outline-offset: 4px;
+}
+.return-top[hidden],
+body:has(dialog[open]) .return-top,
+body:has(.mobile-nav[open]) .return-top {
+  display: none;
+}
+footer {
+  padding-bottom: calc(90px + env(safe-area-inset-bottom, 0px));
+}
