@@ -1427,3 +1427,10 @@ body:has(.mobile-nav[open]) .return-top {
 footer {
   padding-bottom: calc(90px + env(safe-area-inset-bottom, 0px));
 }
+
+/* A prominent download action on every page, clear of the return-to-top control. */
+.download-strip { position: sticky; top: 0; z-index: 9; display: flex; align-items: center; justify-content: center; gap: 20px; background: #0b0e12f5; border-bottom: 1px solid var(--line); padding: 2px 20px; }
+.download-strip span { color: var(--accent); font-size: .85rem; }
+.download-strip .play-badge { width: 170px; }
+html { scroll-padding-top: 100px; }
+@media(max-width: 400px) { .download-strip { gap: 8px; padding-inline: 12px; } .download-strip span { font-size: .73rem; } .download-strip .play-badge { width: 150px; } }

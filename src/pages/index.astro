@@ -1,4 +1,5 @@
 ---
+import PlayBadge from "../components/PlayBadge.astro";
 import HeroArt from "../components/HeroArt.astro";
 import Layout from "../layouts/Layout.astro";
 import Media from "../components/Media.astro";
@@ -10,14 +11,14 @@ import { url } from "../data/site";
 
 <Layout
   title="Restore what was lost"
-  description="Discover Cursed Gem Windows, an upcoming Android jewel sorting puzzle game with luminous stained glass, nine fantasy chapels and Grand Restorations."
+  description="Discover Cursed Gem Windows, an Android jewel sorting puzzle game with luminous stained glass, nine fantasy chapels and Grand Restorations."
 >
   <section class="hero">
     <div class="hero-art">
       <HeroArt />
     </div>
     <div class="hero-copy">
-      <p class="eyebrow">A stained-glass puzzle journey · Coming to Android</p>
+      <p class="eyebrow">A stained-glass puzzle journey · Available on Google Play</p>
       <h1>
         Restore what
         <br />
@@ -28,6 +29,7 @@ import { url } from "../data/site";
         <br />A window waiting for its light.
       </p>
       <div class="actions">
+        <PlayBadge />
         <a class="button" href={url("gameplay/")}>
           Discover the game <span aria-hidden="true">↗</span>
         </a>
@@ -134,8 +136,9 @@ import { url } from "../data/site";
       <p>
         Start with four complete free chapels, each with 30 levels.
         <br />
-        Cursed Gem Windows is not yet publicly released.
+        Available now on Google Play for Android.
       </p>
+      <PlayBadge />
       <a class="button" href={url("chapels/")}>
         Find your chapel ↗
       </a>

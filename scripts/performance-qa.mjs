@@ -44,7 +44,7 @@ for (const width of process.env.QA_WIDTHS
     });
     await page.goto(
       (process.env.QA_ORIGIN || "http://localhost:4321") +
-        (process.env.BASE_PATH || "/cursed-gem-windows-website/") +
+        (process.env.BASE_PATH || "/") +
         route,
     );
     await page.evaluate(() => document.fonts.ready);

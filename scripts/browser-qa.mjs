@@ -4,7 +4,7 @@ import fs from "node:fs";
 import assert from "node:assert/strict";
 const siteBase =
   (process.env.QA_ORIGIN || "http://localhost:4321") +
-  (process.env.BASE_PATH || "/cursed-gem-windows-website/");
+  (process.env.BASE_PATH || "/");
 (async () => {
   const browser = await chromium.launch({
     ...(process.env.CHROMIUM_PATH

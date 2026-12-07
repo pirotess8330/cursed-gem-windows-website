@@ -40,7 +40,7 @@ const breadcrumb = {
 
 <Layout
   title={c.name + " chapel"}
-  description={`${c.description} Explore ${c.name} in Cursed Gem Windows, an upcoming stained-glass jewel sorting game for Android.`}
+  description={`${c.description} Explore ${c.name} in Cursed Gem Windows, a stained-glass jewel sorting game for Android.`}
   accent={c.accent}
 >
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumb)} />
@@ -111,6 +111,6 @@ const breadcrumb = {
       <a href={url(`chapels/${previous.slug}/`)}>← {previous.name}</a>
       <a href={url(`chapels/${next.slug}/`)}>{next.name} →</a>
     </nav>
-    <p class="prelaunch">Coming to Android. Not yet publicly released.</p>
+    <p class="prelaunch">Available on Google Play for Android.</p>
   </section>
 </Layout>

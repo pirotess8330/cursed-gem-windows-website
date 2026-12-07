@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import assert from "node:assert/strict";
-const base = process.env.BASE_PATH || "/cursed-gem-windows-website/";
+const base = process.env.BASE_PATH || "/";
 const production = process.env.SITE_MODE === "production";
 const walk = (p) =>
   fs
@@ -54,7 +54,7 @@ for (const file of html) {
     : relative;
   const expectedCanonical = new URL(
     base + route,
-    process.env.SITE_URL || "https://pirotess8330.github.io",
+    process.env.SITE_URL || "https://cursedgemwindows.velvetandpixel.com",
   ).href;
   assert(
     s.includes(`rel="canonical" href="${expectedCanonical}"`),
@@ -86,10 +86,7 @@ for (const file of html) {
     assert(fs.existsSync(target), `${file}: missing ${value}`);
     checked++;
   }
-  assert(
-    !s.includes("play.google.com/store"),
-    `${file} premature download link`,
-  );
+  assert(s.includes("https://play.google.com/store/apps/details?id=com.velvetandpixel.cursedgemwindows"), `${file} verified Play download action`);
 }
 const manifest = JSON.parse(fs.readFileSync("src/data/media-manifest.json"));
 const ids = new Set();

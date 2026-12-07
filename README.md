@@ -1,6 +1,6 @@
 # Cursed Gem Windows — official website
 
-Owner approved design, selected promotional media distribution and conditional public launch December 2, 2026. Official website is published and verified: https://pirotess8330.github.io/cursed-gem-windows-website/ (December 2, 2026). Android game remains in Google Play review. See [final launch readiness](docs/LAUNCH_READINESS.md) for verified checks, media/policy blockers and deployment decisions.
+Owner approved design, selected promotional media distribution and conditional public launch December 2, 2026. Official website: https://cursedgemwindows.velvetandpixel.com/ . Android availability was confirmed by the owner and anonymous Google Play listing on December 7, 2026: https://play.google.com/store/apps/details?id=com.velvetandpixel.cursedgemwindows . Current release update adds prominent official download badges and root-domain SEO. Older review milestones below are historical. See [final launch readiness](docs/LAUNCH_READINESS.md) for verified checks, media/policy blockers and deployment decisions.
 
 ## December 2, 2026 — Integrated owner-composition review (0.3.0)
 

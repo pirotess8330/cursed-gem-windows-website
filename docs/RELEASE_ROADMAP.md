@@ -109,3 +109,9 @@ The 0.1.0 entry above is the preserved foundation history. Current source proven
 ## 2026-12-03 — Website screenshot review package
 
 Documentation/media handoff only. Baseline21live pages captured at1440px and390px,including native full-page views,all implemented sections and representative expanded/interactive states. Deployed baseline b5757656074df861fe93946a5e29650f55b21d03; no new website build/deployment or design change. VP Drive package is retained under the existing website development location. Independent design review is the next step; no proposed redesign is implemented or represented as approved.
+
+## December 7, 2026 — Public Android release update
+
+Owner confirmed the game is available. Anonymous en-US/US Google Play listing returned HTTP200 and title “Cursed Gem Windows: Color Sort”. Central release.json records the verified package URL/date; no invented release date, pricing or ratings. Official full-color badge reused from canonical studio media: persistent sticky download strip on every page, homepage hero and closing section. Updated release wording across chapel pages, press, news, support, FAQ and content. Parent studio and VideoGame install/download links are current.
+
+GitHub Pages API confirms custom domain cursedgemwindows.velvetandpixel.com and enforced HTTPS. Corrected source default origin/base, canonical/sitemap/robots/social links to that configured root domain; retained environment overrides for review/project builds. Local review+production builds/tests passed, Astro check0 diagnostics. Existing browser suite passes320/390/768/1440 with axe/interactions/no runtime errors; separate badge checks on game/studio home/product pages verify correct Play href, loaded image and no overflow. Existing design/artwork unchanged. Production deployment/live acceptance will be recorded after the owner-authorized workflow completes.

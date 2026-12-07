@@ -1,5 +1,5 @@
 {
-  "lastReviewed": "2026-12-02",
+  "lastReviewed": "2026-12-07",
   "websiteVersion": "0.3.1",
   "ownerVisualApproval": true,
   "publicDeploymentAuthorized": true,
@@ -10,7 +10,7 @@
     "productionCandidateValidated": true,
     "pagesConfigurationVerified": true
   },
-  "note": "Published and live-verified December 2. All critical gates resolved. Android game remains in review; retain pre-release messaging/no Play CTA.",
+  "note": "Historical initial website publication below. Android release confirmed December7; current root-domain release update validated locally and awaiting deployment/live verification.",
   "publication": {
     "status": "published",
     "url": "https://pirotess8330.github.io/cursed-gem-windows-website/",
@@ -20,5 +20,11 @@
     "artifactSha256": "e5f19f23737f7d49ce1f621cff0d8669a06c2652b3806a9e167cfff367457d91",
     "verifiedContentRoutes": 21,
     "verifiedAssetReferences": 298
+  },
+  "androidRelease": {
+    "status": "released",
+    "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.velvetandpixel.cursedgemwindows",
+    "verifiedAt": "2026-12-07",
+    "verification": "Owner confirmed availability; anonymous US Google Play listing returned HTTP200 with the correct product title."
   }
 }
