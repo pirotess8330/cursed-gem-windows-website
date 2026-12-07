@@ -10,7 +10,7 @@
     "productionCandidateValidated": true,
     "pagesConfigurationVerified": true
   },
-  "note": "Historical initial website publication below. Android release confirmed December7; current root-domain release update validated locally and awaiting deployment/live verification.",
+  "note": "December7 Android release update is deployed and live-verified on the configured custom domain. The original publication record is retained as history.",
   "publication": {
     "status": "published",
     "url": "https://pirotess8330.github.io/cursed-gem-windows-website/",
@@ -26,5 +26,16 @@
     "googlePlayUrl": "https://play.google.com/store/apps/details?id=com.velvetandpixel.cursedgemwindows",
     "verifiedAt": "2026-12-07",
     "verification": "Owner confirmed availability; anonymous US Google Play listing returned HTTP200 with the correct product title."
+  },
+  "releaseDeployment": {
+    "sourceCommit": "4e6be22ce0e4c4df3ff1d18a444ad785886f984a",
+    "workflowRun": 47911412943,
+    "artifactId": 16101825348,
+    "artifactSha256": "7d28376ce7bf67a9c3d661a0ee1ffedb49c816cee457b90bca93c4fc582a59f2",
+    "artifactBytes": 61884067,
+    "url": "https://cursedgemwindows.velvetandpixel.com/",
+    "status": "published-and-live-verified",
+    "verifiedAt": "2026-12-07",
+    "verifiedContentRoutes": 21
   }
 }
