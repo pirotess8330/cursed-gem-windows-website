@@ -2,6 +2,13 @@ name: Owner-approved production launch
 on:
   workflow_dispatch:
     inputs:
+      production_origin:
+        description: "Verified production origin (use legacy origin until DNS migration is ready)"
+        type: choice
+        options:
+          - https://gothicgemwindows.velvetandpixel.com
+          - https://cursedgemwindows.velvetandpixel.com
+        default: https://gothicgemwindows.velvetandpixel.com
       owner_approved:
         description: "Owner has explicitly approved this production launch"
         type: boolean
@@ -20,6 +27,7 @@ jobs:
     env:
       ASTRO_TELEMETRY_DISABLED: "1"
       SITE_MODE: production
+      SITE_URL: ${{ inputs.production_origin }}
     steps:
       - uses: actions/checkout@v4
       - run: node scripts/launch-check.mjs

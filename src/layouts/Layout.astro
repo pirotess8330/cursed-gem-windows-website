@@ -12,7 +12,8 @@ interface Props {
   accent?: string;
 }
 const { title, description, noindex = false, accent = "#cdb17c" } = Astro.props;
-const social = manifest.find((m) => m.id === "SOCIAL-01" && canDisplay(m));
+// Use approved title-free artwork until renamed sharing composition is delivered.
+const social = manifest.find((m) => m.id === "HOME-01" && canDisplay(m));
 const trailer = manifest.find((m) => m.id === "VID-01")!;
 const trailerPoster = manifest.find(
   (m) => m.id === "CHAPEL-obsidian-organum-COVER",
@@ -37,7 +38,7 @@ const navigation = [
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>{title} | Cursed Gem Windows</title>
+    <title>{title} | Gothic Gem Windows: Color Sort</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     <meta
@@ -45,7 +46,7 @@ const navigation = [
       content={review || noindex ? "noindex, nofollow" : "index, follow"}
     />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content={title + " | Cursed Gem Windows"} />
+    <meta property="og:title" content={title + " | Gothic Gem Windows: Color Sort"} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta
@@ -87,7 +88,7 @@ const navigation = [
       set:html={JSON.stringify({
         "@context": "https://schema.org",
         "@type": "WebSite",
-        name: "Cursed Gem Windows",
+        name: "Gothic Gem Windows",
         url: new URL(url(), Astro.site).href,
         description,
       })}
@@ -97,7 +98,8 @@ const navigation = [
       set:html={JSON.stringify({
         "@context": "https://schema.org",
         "@type": "VideoGame",
-        name: "Cursed Gem Windows",
+        name: "Gothic Gem Windows: Color Sort",
+        alternateName: ["Gothic Gem Windows", "Cursed Gem Windows"],
         operatingSystem: "Android",
         downloadUrl: release.googlePlayUrl,
         installUrl: release.googlePlayUrl,
@@ -107,7 +109,7 @@ const navigation = [
           "@type": "VideoObject",
           name: trailer.videoTitle,
           description:
-            "The official whole-game trailer for Cursed Gem Windows.",
+            "The official whole-game trailer for Gothic Gem Windows.",
           url: trailer.externalUrl,
           embedUrl: trailer.embedUrl,
           duration: trailer.duration,
@@ -136,7 +138,7 @@ const navigation = [
       </div>
     )}
     <header class="site-header">
-      <a class="wordmark" href={url()} aria-label="Cursed Gem Windows home">
+      <a class="wordmark" href={url()} aria-label="Gothic Gem Windows home">
         <Wordmark />
       </a>
       <nav class="desktop-nav" aria-label="Primary">
@@ -177,7 +179,7 @@ const navigation = [
             <Wordmark studio />
           </a>
         </p>
-        <p>Restore what was lost.</p>
+        <p>Find your light.</p>
       </div>
       <nav aria-label="Footer">
         {[
@@ -193,6 +195,7 @@ const navigation = [
         <a href={parent}>Velvet &amp; Pixel ↗</a>
         <a href={`mailto:${contact}`}>Contact the studio ↗</a>
       </nav>
+      <p class="copyright">Some gameplay captures and trailer footage show the former title, Cursed Gem Windows.</p>
       <p class="copyright">
         © {new Date().getUTCFullYear()} Velvet &amp; Pixel.{" "}
         <span>Available on Google Play for Android.</span>

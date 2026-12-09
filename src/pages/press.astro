@@ -11,19 +11,21 @@ const currentInterface = canDisplay(manifest.find((m) => m.id === "CUSTOM-05"));
 
 <Layout
   title="Press resources"
-  description="Approved Cursed Gem Windows descriptions, public artwork and media contact for press and creators."
+  description="Approved Gothic Gem Windows descriptions, public artwork and media contact for press and creators."
   noindex={false}
 >
   <Intro
     title="A little world, ready to be discovered."
     eyebrow="Press resources"
-    description="Approved Cursed Gem Windows descriptions, public artwork and media contact for press and creators."
+    description="Approved Gothic Gem Windows descriptions, public artwork and media contact for press and creators."
   />
   <div class="wrap prose section">
     <section>
       <h2>At a glance</h2>
+      <p>Previously known as Cursed Gem Windows. The Google Play package and your existing installation are unchanged.</p>
+      <a class="text-link" href={url("press/fact-sheet.txt")} download="gothic-gem-windows-fact-sheet.txt">Download the game fact sheet</a>
       <p>
-        Cursed Gem Windows is an Android puzzle game by Velvet & Pixel.
+        Gothic Gem Windows: Color Sort is an Android puzzle game by Velvet & Pixel.
         It combines light-to-dark jewel sorting, stained-glass restoration, nine
         fantasy chapels, gate mini-games and visual customization. It is available on Google Play for Android. See the store and in-game purchase screens for current pricing.
       </p>
@@ -31,7 +33,7 @@ const currentInterface = canDisplay(manifest.find((m) => m.id === "CUSTOM-05"));
     <section>
       <h2>Short description</h2>
       <p>
-        Restore what was lost. Sort luminous jewels and discover intricate
+        Find your light. Sort luminous jewels and discover intricate
         stained-glass windows in an atmospheric gothic fantasy puzzle game.
       </p>
     </section>
@@ -85,10 +87,12 @@ const currentInterface = canDisplay(manifest.find((m) => m.id === "CUSTOM-05"));
     </div>
     <Media id="BRAND-01" />
     {wordmark?.path && (
-      <a class="text-link" href={url(wordmark.path)} download>
+      <a class="text-link" href={url(wordmark.path)} download="gothic-gem-windows-wordmark.svg">
         Download game wordmark ↓
       </a>
     )}
+    <h2>Earlier branding artwork</h2>
+    <p>Historical promotional key art, published under the former game title.</p>
     <Media id="PRESS-01" sizes="(max-width: 1000px) 100vw, 900px" />
     {manifest.find((m) => m.id === "PRESS-01" && canDisplay(m))?.path && (
       <a
@@ -96,7 +100,7 @@ const currentInterface = canDisplay(manifest.find((m) => m.id === "CUSTOM-05"));
         href={url(manifest.find((m) => m.id === "PRESS-01")!.path!)}
         download
       >
-        Download official key art ↓
+        Download earlier-title key art ↓
       </a>
     )}
     <Media id="VID-01" />

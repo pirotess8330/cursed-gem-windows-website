@@ -1,4 +1,4 @@
-# Cursed Gem Windows — official website
+# Gothic Gem Windows — official website
 
 Owner approved design, selected promotional media distribution and conditional public launch December 2, 2026. Official website: https://cursedgemwindows.velvetandpixel.com/ . Android availability was confirmed by the owner and anonymous Google Play listing on December 7, 2026: https://play.google.com/store/apps/details?id=com.velvetandpixel.cursedgemwindows . Current release update adds prominent official download badges and root-domain SEO. Older review milestones below are historical. See [final launch readiness](docs/LAUNCH_READINESS.md) for verified checks, media/policy blockers and deployment decisions.
 
@@ -11,7 +11,7 @@ New media and private manifests remain ignored under `.internal/`; no new unappr
 Remaining review items: the linked historical whole-game trailer predates current UI; GRAND-08 is an intentionally withheld historical reference. No additional owner compositions are missing. Some chapel environment derivatives are only 376×212, so large backgrounds have limited sharpness. Do not substitute invented artwork. Roadmap records version 2.52/build 85 while the media delivery identifies build 91; reconcile the game release record before launch. Public release, compatibility, final purchase recovery instructions and privacy sign-off remain UNVERIFIED. No game availability or pricing is invented.
 
 
-Standalone, static-first game website for Velvet & Pixel. **Review scaffold, not publicly launched.** Production launch requires explicit owner approval and six approved creative compositions. The private game and parent studio website are outside this repository's editing scope.
+Standalone, static-first game website for Velvet & Pixel. Historical review-scaffold instructions below are superseded by the current release and migration records. The private game and parent studio website are outside this repository's editing scope.
 
 ## Run
 

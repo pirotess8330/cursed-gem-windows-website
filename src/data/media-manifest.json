@@ -2360,9 +2360,9 @@
     "targetHeight": 630,
     "status": "approved-for-publication",
     "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
-    "alt": "Cursed Gem Windows title with luminous stained glass and opal gemstone designs.",
+    "alt": "Gothic Gem Windows title with luminous stained glass and opal gemstone designs.",
     "approval": "public-approved",
-    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded. Earlier-title artwork retained; renamed marketing composition pending.",
     "variants": [
       {
         "path": "assets/game/social/social-01-360.webp",
@@ -2396,9 +2396,9 @@
     "targetHeight": 1350,
     "status": "approved-for-publication",
     "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
-    "alt": "Emerald stained-glass window, ornamental settings and gemstones from Cursed Gem Windows.",
+    "alt": "Emerald stained-glass window, ornamental settings and gemstones from Gothic Gem Windows.",
     "approval": "public-approved",
-    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded. Earlier-title artwork retained; renamed marketing composition pending.",
     "variants": [
       {
         "path": "assets/game/press/press-01-360.webp",
@@ -3217,7 +3217,7 @@
     "poster": null,
     "expectedPath": "assets/videos/vid-01.webp",
     "embedUrl": "https://www.youtube-nocookie.com/embed/mCbLhHf5xJU",
-    "videoTitle": "Cursed Gem Windows: Color Sort | Official Game Trailer \u2013 Find Your Light",
+    "videoTitle": "Gothic Gem Windows: Color Sort | Official Game Trailer – Find Your Light",
     "duration": "PT1M10S"
   },
   {
@@ -3445,15 +3445,15 @@
     "section": "showcase",
     "type": "image",
     "filename": "game-wordmark.svg",
-    "path": "assets/game/branding/game-wordmark.svg",
+    "path": "assets/game/branding/game-wordmark-v2.svg",
     "aspectRatio": "1000:300",
     "targetWidth": 1000,
     "targetHeight": 300,
     "status": "approved-for-publication",
     "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
-    "alt": "Reproducible Cursed Gem Windows title treatment.",
+    "alt": "Reproducible Gothic Gem Windows title treatment.",
     "approval": "public-approved",
-    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
+    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded. Text-only rename of existing approved vector; historical game-wordmark.svg retained.",
     "variants": [],
     "externalUrl": null,
     "captions": null,

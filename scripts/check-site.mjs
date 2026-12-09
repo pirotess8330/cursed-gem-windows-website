@@ -54,7 +54,7 @@ for (const file of html) {
     : relative;
   const expectedCanonical = new URL(
     base + route,
-    process.env.SITE_URL || "https://cursedgemwindows.velvetandpixel.com",
+    process.env.SITE_URL || "https://gothicgemwindows.velvetandpixel.com",
   ).href;
   assert(
     s.includes(`rel="canonical" href="${expectedCanonical}"`),

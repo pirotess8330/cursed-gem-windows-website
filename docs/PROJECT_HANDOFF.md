@@ -125,3 +125,12 @@ GitHub Pages API confirms custom domain cursedgemwindows.velvetandpixel.com and 
 ### December 7 — deployment and live acceptance
 
 Game source4e6be22ce0e4c4df3ff1d18a444ad785886f984a deployed successfully in owner-approved run47911412943; independent validation47911413592 passed. Pages artifact16101825348,61884067bytes,SHA2567d28376ce7bf67a9c3d661a0ee1ffedb49c816cee457b90bca93c4fc582a59f2. Live https://cursedgemwindows.velvetandpixel.com/ and all21 sitemap routes return200, correct root-domain canonical and verified package download links. Sitemap/robots pass; three homepage badge links confirmed. Studio source3b492dbfc3076f31d56e818c63b10d3fd87578f7 deployed successfully in run47911438242; artifact16101146243,90514819bytes,SHA25685a869050a89082c0537b93ddd70048f2329dc9170338a733ceda71c3a81b6b3. Studio homepage/catalog/product page and generated released product manifest verified anonymously; canonical PNG badge bytes verified. No email sent, other app release gates unchanged.
+
+
+## December 9, 2026 — approved Gothic Gem Windows identity
+
+Public identity: Gothic Gem Windows: Color Sort; Find your light. Existing layout, artwork and functionality retained. Package com.velvetandpixel.cursedgemwindows, repository name and internal IDs remain stable. New versioned wordmark preserves the existing embedded Cinzel font; historical artwork remains downloadable and explicitly labeled. Current social preview uses authentic title-free chapel art pending renamed marketing compositions.
+
+Target: https://gothicgemwindows.velvetandpixel.com/. DNS is not yet present. Continue serving https://cursedgemwindows.velvetandpixel.com/ until new DNS, GitHub Pages custom domain and HTTPS are verified. See DOMAIN_MIGRATION.md for activation and redirects. This task authorizes the rebrand publication; it does not change the game package or unrelated products.
+
+Validation: Astro check zero diagnostics; review and both production-origin builds/static checks pass (24 HTML pages, 977 local references, 137 media records / 150 IDs). Browser evidence is retained outside the public repository under /workspace/artifacts/gothic-rebrand/. Official Play URL unchanged. Renamed cinematic banner, social image and press key art await marketing delivery.
