@@ -134,3 +134,10 @@ Public identity: Gothic Gem Windows: Color Sort; Find your light. Existing layou
 Target: https://gothicgemwindows.velvetandpixel.com/. DNS is not yet present. Continue serving https://cursedgemwindows.velvetandpixel.com/ until new DNS, GitHub Pages custom domain and HTTPS are verified. See DOMAIN_MIGRATION.md for activation and redirects. This task authorizes the rebrand publication; it does not change the game package or unrelated products.
 
 Validation: Astro check zero diagnostics; review and both production-origin builds/static checks pass (24 HTML pages, 977 local references, 137 media records / 150 IDs). Browser evidence is retained outside the public repository under /workspace/artifacts/gothic-rebrand/. Official Play URL unchanged. Renamed cinematic banner, social image and press key art await marketing delivery.
+
+
+## December 9 — new Gothic domain activated
+
+Owner added DNS and changed GitHub Pages custom domain to gothicgemwindows.velvetandpixel.com. Certificate approved; direct HTTPS200 verified. New-origin launch48245506501 succeeded from website sourcebec28f2. Canonical origin is now https://gothicgemwindows.velvetandpixel.com/ with existing routes and unchanged Play package. Old GitHub project redirects and old custom hostname require verification after DNS/cache rollout.
+
+Central VP Worker redirect is enabled in prepared configuration: old hostname forwards301 to fixed new origin, preserving path/query. Its old-host DNS records must be proxied through Cloudflare; new-host DNS must remain DNS only. GitHub Enforce HTTPS was false at activation and needs the owner checkbox. These are settings completion items, not missing artwork or game-release gates. Marketing renamed cinematic banner/social/press key art remains pending; historical public image bytes/URLs are retained. No app/package, pricing, email sending or other game identity changes. Submit new /sitemap.xml in Search Console after migration; submission has not been executed here.

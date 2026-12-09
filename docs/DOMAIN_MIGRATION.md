@@ -17,3 +17,10 @@ Status: new hostname DNS absent; target is not yet live.
 Stable media IDs and historical public paths remain unchanged. New wordmark is game-wordmark-v2.svg; exact existing typography, only approved name changed. Interim social art is title-free HOME-01. Marketing must supply renamed cinematic banner (existing source 1672×941), social composition (1200×630) and press key art (2400×1350), using approved artwork. Publish these under versioned filenames and keep previous bytes accessible. Historical gameplay captures/trailer may show the former title; disclosures identify that accurately.
 
 Google Play remains https://play.google.com/store/apps/details?id=com.velvetandpixel.cursedgemwindows. No application ID, price or release claim changed.
+
+
+## December 9 — new Gothic domain activated
+
+Owner added DNS and changed GitHub Pages custom domain to gothicgemwindows.velvetandpixel.com. Certificate approved; direct HTTPS200 verified. New-origin launch48245506501 succeeded from website sourcebec28f2. Canonical origin is now https://gothicgemwindows.velvetandpixel.com/ with existing routes and unchanged Play package. Old GitHub project redirects and old custom hostname require verification after DNS/cache rollout.
+
+Central VP Worker redirect is enabled in prepared configuration: old hostname forwards301 to fixed new origin, preserving path/query. Its old-host DNS records must be proxied through Cloudflare; new-host DNS must remain DNS only. GitHub Enforce HTTPS was false at activation and needs the owner checkbox. These are settings completion items, not missing artwork or game-release gates. Marketing renamed cinematic banner/social/press key art remains pending; historical public image bytes/URLs are retained. No app/package, pricing, email sending or other game identity changes. Submit new /sitemap.xml in Search Console after migration; submission has not been executed here.
