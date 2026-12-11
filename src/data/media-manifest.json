@@ -8,7 +8,7 @@
     "section": "showcase",
     "type": "image",
     "filename": "cover.webp",
-    "path": "assets/chapels/candlelit-abbey/cover.webp",
+    "path": "assets/chapels/candlelit-abbey/cover-ggw-v2.webp",
     "aspectRatio": "1672:940",
     "targetWidth": 1672,
     "targetHeight": 940,
@@ -19,26 +19,26 @@
     "notes": "Candlelit Abbey official chapel showcase",
     "variants": [
       {
-        "path": "assets/chapels/candlelit-abbey/cover-400.webp",
+        "path": "assets/chapels/candlelit-abbey/cover-400-ggw-v2.webp",
         "width": 400
       },
       {
-        "path": "assets/chapels/candlelit-abbey/cover-800.webp",
+        "path": "assets/chapels/candlelit-abbey/cover-800-ggw-v2.webp",
         "width": 800
       },
       {
-        "path": "assets/chapels/candlelit-abbey/cover-1200.webp",
+        "path": "assets/chapels/candlelit-abbey/cover-1200-ggw-v2.webp",
         "width": 1200
       },
       {
-        "path": "assets/chapels/candlelit-abbey/cover-1280.webp",
+        "path": "assets/chapels/candlelit-abbey/cover-1280-ggw-v2.webp",
         "width": 1280
       }
     ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/candlelit-abbey/cover.webp"
+    "expectedPath": "assets/chapels/candlelit-abbey/cover-ggw-v2.webp"
   },
   {
     "id": "CHAPEL-candlelit-abbey-HERO",
@@ -256,7 +256,7 @@
     "section": "showcase",
     "type": "image",
     "filename": "cover.webp",
-    "path": "assets/chapels/moonlit-cathedral/cover.webp",
+    "path": "assets/chapels/moonlit-cathedral/cover-ggw-v2.webp",
     "aspectRatio": "1672:940",
     "targetWidth": 1672,
     "targetHeight": 940,
@@ -267,11 +267,11 @@
     "notes": "Moonlit Cathedral official chapel showcase",
     "variants": [
       {
-        "path": "assets/chapels/moonlit-cathedral/cover-400.webp",
+        "path": "assets/chapels/moonlit-cathedral/cover-400-ggw-v2.webp",
         "width": 400
       },
       {
-        "path": "assets/chapels/moonlit-cathedral/cover-800.webp",
+        "path": "assets/chapels/moonlit-cathedral/cover-800-ggw-v2.webp",
         "width": 800
       },
       {
@@ -279,14 +279,14 @@
         "width": 1200
       },
       {
-        "path": "assets/chapels/moonlit-cathedral/cover-1280.webp",
+        "path": "assets/chapels/moonlit-cathedral/cover-1280-ggw-v2.webp",
         "width": 1280
       }
     ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/moonlit-cathedral/cover.webp"
+    "expectedPath": "assets/chapels/moonlit-cathedral/cover-ggw-v2.webp"
   },
   {
     "id": "CHAPEL-moonlit-cathedral-HERO",
@@ -496,7 +496,7 @@
     "section": "showcase",
     "type": "image",
     "filename": "cover.webp",
-    "path": "assets/chapels/overgrown-chapel/cover.webp",
+    "path": "assets/chapels/overgrown-chapel/cover-ggw-v2.webp",
     "aspectRatio": "1672:941",
     "targetWidth": 1672,
     "targetHeight": 941,
@@ -511,22 +511,22 @@
         "width": 400
       },
       {
-        "path": "assets/chapels/overgrown-chapel/cover-800.webp",
+        "path": "assets/chapels/overgrown-chapel/cover-800-ggw-v2.webp",
         "width": 800
       },
       {
-        "path": "assets/chapels/overgrown-chapel/cover-1200.webp",
+        "path": "assets/chapels/overgrown-chapel/cover-1200-ggw-v2.webp",
         "width": 1200
       },
       {
-        "path": "assets/chapels/overgrown-chapel/cover-1280.webp",
+        "path": "assets/chapels/overgrown-chapel/cover-1280-ggw-v2.webp",
         "width": 1280
       }
     ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/overgrown-chapel/cover.webp"
+    "expectedPath": "assets/chapels/overgrown-chapel/cover-ggw-v2.webp"
   },
   {
     "id": "CHAPEL-overgrown-chapel-HERO",
@@ -736,7 +736,7 @@
     "section": "showcase",
     "type": "image",
     "filename": "cover.webp",
-    "path": "assets/chapels/blooming-cloister/cover.webp",
+    "path": "assets/chapels/blooming-cloister/cover-ggw-v2.webp",
     "aspectRatio": "1672:940",
     "targetWidth": 1672,
     "targetHeight": 940,
@@ -747,26 +747,26 @@
     "notes": "Blooming Cloister official chapel showcase",
     "variants": [
       {
-        "path": "assets/chapels/blooming-cloister/cover-400.webp",
+        "path": "assets/chapels/blooming-cloister/cover-400-ggw-v2.webp",
         "width": 400
       },
       {
-        "path": "assets/chapels/blooming-cloister/cover-800.webp",
+        "path": "assets/chapels/blooming-cloister/cover-800-ggw-v2.webp",
         "width": 800
       },
       {
-        "path": "assets/chapels/blooming-cloister/cover-1200.webp",
+        "path": "assets/chapels/blooming-cloister/cover-1200-ggw-v2.webp",
         "width": 1200
       },
       {
-        "path": "assets/chapels/blooming-cloister/cover-1280.webp",
+        "path": "assets/chapels/blooming-cloister/cover-1280-ggw-v2.webp",
         "width": 1280
       }
     ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/blooming-cloister/cover.webp"
+    "expectedPath": "assets/chapels/blooming-cloister/cover-ggw-v2.webp"
   },
   {
     "id": "CHAPEL-blooming-cloister-HERO",
@@ -976,7 +976,7 @@
     "section": "showcase",
     "type": "image",
     "filename": "cover.webp",
-    "path": "assets/chapels/crimson-vespers/cover.webp",
+    "path": "assets/chapels/crimson-vespers/cover-ggw-v2.webp",
     "aspectRatio": "1672:940",
     "targetWidth": 1672,
     "targetHeight": 940,
@@ -987,26 +987,26 @@
     "notes": "Crimson Vespers official chapel showcase",
     "variants": [
       {
-        "path": "assets/chapels/crimson-vespers/cover-400.webp",
+        "path": "assets/chapels/crimson-vespers/cover-400-ggw-v2.webp",
         "width": 400
       },
       {
-        "path": "assets/chapels/crimson-vespers/cover-800.webp",
+        "path": "assets/chapels/crimson-vespers/cover-800-ggw-v2.webp",
         "width": 800
       },
       {
-        "path": "assets/chapels/crimson-vespers/cover-1200.webp",
+        "path": "assets/chapels/crimson-vespers/cover-1200-ggw-v2.webp",
         "width": 1200
       },
       {
-        "path": "assets/chapels/crimson-vespers/cover-1280.webp",
+        "path": "assets/chapels/crimson-vespers/cover-1280-ggw-v2.webp",
         "width": 1280
       }
     ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/crimson-vespers/cover.webp"
+    "expectedPath": "assets/chapels/crimson-vespers/cover-ggw-v2.webp"
   },
   {
     "id": "CHAPEL-crimson-vespers-HERO",
@@ -1216,7 +1216,7 @@
     "section": "showcase",
     "type": "image",
     "filename": "cover.webp",
-    "path": "assets/chapels/obsidian-organum/cover.webp",
+    "path": "assets/chapels/obsidian-organum/cover-ggw-v2.webp",
     "aspectRatio": "1672:940",
     "targetWidth": 1672,
     "targetHeight": 940,
@@ -1227,26 +1227,26 @@
     "notes": "Obsidian Organum official chapel showcase",
     "variants": [
       {
-        "path": "assets/chapels/obsidian-organum/cover-400.webp",
+        "path": "assets/chapels/obsidian-organum/cover-400-ggw-v2.webp",
         "width": 400
       },
       {
-        "path": "assets/chapels/obsidian-organum/cover-800.webp",
+        "path": "assets/chapels/obsidian-organum/cover-800-ggw-v2.webp",
         "width": 800
       },
       {
-        "path": "assets/chapels/obsidian-organum/cover-1200.webp",
+        "path": "assets/chapels/obsidian-organum/cover-1200-ggw-v2.webp",
         "width": 1200
       },
       {
-        "path": "assets/chapels/obsidian-organum/cover-1280.webp",
+        "path": "assets/chapels/obsidian-organum/cover-1280-ggw-v2.webp",
         "width": 1280
       }
     ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/obsidian-organum/cover.webp"
+    "expectedPath": "assets/chapels/obsidian-organum/cover-ggw-v2.webp"
   },
   {
     "id": "CHAPEL-obsidian-organum-HERO",
@@ -1456,7 +1456,7 @@
     "section": "showcase",
     "type": "image",
     "filename": "cover.webp",
-    "path": "assets/chapels/emerald-abyss/cover.webp",
+    "path": "assets/chapels/emerald-abyss/cover-ggw-v2.webp",
     "aspectRatio": "1672:940",
     "targetWidth": 1672,
     "targetHeight": 940,
@@ -1467,26 +1467,26 @@
     "notes": "Emerald Abyss official chapel showcase",
     "variants": [
       {
-        "path": "assets/chapels/emerald-abyss/cover-400.webp",
+        "path": "assets/chapels/emerald-abyss/cover-400-ggw-v2.webp",
         "width": 400
       },
       {
-        "path": "assets/chapels/emerald-abyss/cover-800.webp",
+        "path": "assets/chapels/emerald-abyss/cover-800-ggw-v2.webp",
         "width": 800
       },
       {
-        "path": "assets/chapels/emerald-abyss/cover-1200.webp",
+        "path": "assets/chapels/emerald-abyss/cover-1200-ggw-v2.webp",
         "width": 1200
       },
       {
-        "path": "assets/chapels/emerald-abyss/cover-1280.webp",
+        "path": "assets/chapels/emerald-abyss/cover-1280-ggw-v2.webp",
         "width": 1280
       }
     ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/emerald-abyss/cover.webp"
+    "expectedPath": "assets/chapels/emerald-abyss/cover-ggw-v2.webp"
   },
   {
     "id": "CHAPEL-emerald-abyss-HERO",
@@ -1704,7 +1704,7 @@
     "section": "showcase",
     "type": "image",
     "filename": "cover.webp",
-    "path": "assets/chapels/astral-basilica/cover.webp",
+    "path": "assets/chapels/astral-basilica/cover-ggw-v2.webp",
     "aspectRatio": "1672:940",
     "targetWidth": 1672,
     "targetHeight": 940,
@@ -1715,26 +1715,26 @@
     "notes": "Astral Basilica official chapel showcase",
     "variants": [
       {
-        "path": "assets/chapels/astral-basilica/cover-400.webp",
+        "path": "assets/chapels/astral-basilica/cover-400-ggw-v2.webp",
         "width": 400
       },
       {
-        "path": "assets/chapels/astral-basilica/cover-800.webp",
+        "path": "assets/chapels/astral-basilica/cover-800-ggw-v2.webp",
         "width": 800
       },
       {
-        "path": "assets/chapels/astral-basilica/cover-1200.webp",
+        "path": "assets/chapels/astral-basilica/cover-1200-ggw-v2.webp",
         "width": 1200
       },
       {
-        "path": "assets/chapels/astral-basilica/cover-1280.webp",
+        "path": "assets/chapels/astral-basilica/cover-1280-ggw-v2.webp",
         "width": 1280
       }
     ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/astral-basilica/cover.webp"
+    "expectedPath": "assets/chapels/astral-basilica/cover-ggw-v2.webp"
   },
   {
     "id": "CHAPEL-astral-basilica-HERO",
@@ -1952,7 +1952,7 @@
     "section": "showcase",
     "type": "image",
     "filename": "cover.webp",
-    "path": "assets/chapels/cathedral-of-cascades/cover.webp",
+    "path": "assets/chapels/cathedral-of-cascades/cover-ggw-v2.webp",
     "aspectRatio": "1672:940",
     "targetWidth": 1672,
     "targetHeight": 940,
@@ -1963,26 +1963,26 @@
     "notes": "Cathedral of Cascades official chapel showcase",
     "variants": [
       {
-        "path": "assets/chapels/cathedral-of-cascades/cover-400.webp",
+        "path": "assets/chapels/cathedral-of-cascades/cover-400-ggw-v2.webp",
         "width": 400
       },
       {
-        "path": "assets/chapels/cathedral-of-cascades/cover-800.webp",
+        "path": "assets/chapels/cathedral-of-cascades/cover-800-ggw-v2.webp",
         "width": 800
       },
       {
-        "path": "assets/chapels/cathedral-of-cascades/cover-1200.webp",
+        "path": "assets/chapels/cathedral-of-cascades/cover-1200-ggw-v2.webp",
         "width": 1200
       },
       {
-        "path": "assets/chapels/cathedral-of-cascades/cover-1280.webp",
+        "path": "assets/chapels/cathedral-of-cascades/cover-1280-ggw-v2.webp",
         "width": 1280
       }
     ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/cathedral-of-cascades/cover.webp"
+    "expectedPath": "assets/chapels/cathedral-of-cascades/cover-ggw-v2.webp"
   },
   {
     "id": "CHAPEL-cathedral-of-cascades-HERO",
@@ -2354,7 +2354,7 @@
     "section": "showcase",
     "type": "image",
     "filename": "social-01.webp",
-    "path": "assets/game/social/social-01.webp",
+    "path": "assets/game/social/social-01-ggw-v2.webp",
     "aspectRatio": "1200:630",
     "targetWidth": 1200,
     "targetHeight": 630,
@@ -2362,25 +2362,25 @@
     "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
     "alt": "Gothic Gem Windows title with luminous stained glass and opal gemstone designs.",
     "approval": "public-approved",
-    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded. Earlier-title artwork retained; renamed marketing composition pending.",
+    "notes": "Approved Gothic Gem Windows social composition; localized brand replacement.",
     "variants": [
       {
-        "path": "assets/game/social/social-01-360.webp",
+        "path": "assets/game/social/social-01-360-ggw-v2.webp",
         "width": 360
       },
       {
-        "path": "assets/game/social/social-01-600.webp",
+        "path": "assets/game/social/social-01-600-ggw-v2.webp",
         "width": 600
       },
       {
-        "path": "assets/game/social/social-01-768.webp",
+        "path": "assets/game/social/social-01-768-ggw-v2.webp",
         "width": 768
       }
     ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/game/social/social-01.webp",
+    "expectedPath": "assets/game/social/social-01-ggw-v2.webp",
     "gallery": false
   },
   {
@@ -2398,7 +2398,7 @@
     "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
     "alt": "Emerald stained-glass window, ornamental settings and gemstones from Gothic Gem Windows.",
     "approval": "public-approved",
-    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded. Earlier-title artwork retained; renamed marketing composition pending.",
+    "notes": "Approved title-free Emerald Abyss key art, retained unchanged.",
     "variants": [
       {
         "path": "assets/game/press/press-01-360.webp",
@@ -3445,7 +3445,7 @@
     "section": "showcase",
     "type": "image",
     "filename": "game-wordmark.svg",
-    "path": "assets/game/branding/game-wordmark-v2.svg",
+    "path": "assets/game/branding/game-wordmark-ggw-v2.svg",
     "aspectRatio": "1000:300",
     "targetWidth": 1000,
     "targetHeight": 300,
@@ -3453,12 +3453,12 @@
     "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
     "alt": "Reproducible Gothic Gem Windows title treatment.",
     "approval": "public-approved",
-    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded. Text-only rename of existing approved vector; historical game-wordmark.svg retained.",
+    "notes": "Official approved Gothic Gem Windows wordmark; existing font and proportions retained.",
     "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/game/branding/game-wordmark.svg",
+    "expectedPath": "assets/game/branding/game-wordmark-ggw-v2.svg",
     "gallery": false,
     "kind": "Actual game screenshot"
   },
@@ -3714,7 +3714,7 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-collection.webp",
-    "path": "assets/gameplay/window-collection.webp",
+    "path": "assets/gameplay/window-collection-ggw-v2.webp",
     "aspectRatio": "1266:2532",
     "targetWidth": 1266,
     "targetHeight": 2532,
@@ -3725,22 +3725,22 @@
     "notes": "Collectible stained-glass window collection screenshot",
     "variants": [
       {
-        "path": "assets/gameplay/window-collection-400.webp",
+        "path": "assets/gameplay/window-collection-400-ggw-v2.webp",
         "width": 400
       },
       {
-        "path": "assets/gameplay/window-collection-800.webp",
+        "path": "assets/gameplay/window-collection-800-ggw-v2.webp",
         "width": 800
       },
       {
-        "path": "assets/gameplay/window-collection-1200.webp",
+        "path": "assets/gameplay/window-collection-1200-ggw-v2.webp",
         "width": 1200
       }
     ],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/gameplay/window-collection.webp"
+    "expectedPath": "assets/gameplay/window-collection-ggw-v2.webp"
   },
   {
     "id": "BRAND-07-16",

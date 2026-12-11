@@ -91,8 +91,9 @@ const currentInterface = canDisplay(manifest.find((m) => m.id === "CUSTOM-05"));
         Download game wordmark ↓
       </a>
     )}
-    <h2>Earlier branding artwork</h2>
-    <p>Historical promotional key art, published under the former game title.</p>
+    <p><a class="text-link" href={url("assets/game/press/fact-sheet-ggw-v2.pdf")} download="gothic-gem-windows-fact-sheet.pdf">Download the Gothic Gem Windows press fact sheet (PDF) ↓</a></p>
+    <h2>Promotional key art</h2>
+    <p>Approved title-free Emerald Abyss artwork.</p>
     <Media id="PRESS-01" sizes="(max-width: 1000px) 100vw, 900px" />
     {manifest.find((m) => m.id === "PRESS-01" && canDisplay(m))?.path && (
       <a
@@ -100,7 +101,7 @@ const currentInterface = canDisplay(manifest.find((m) => m.id === "CUSTOM-05"));
         href={url(manifest.find((m) => m.id === "PRESS-01")!.path!)}
         download
       >
-        Download earlier-title key art ↓
+        Download promotional key art ↓
       </a>
     )}
     <Media id="VID-01" />
