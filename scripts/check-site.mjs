@@ -119,7 +119,7 @@ console.log(
 const trailer = manifest.find((m) => m.id === "VID-01");
 assert.equal(
   trailer.externalUrl,
-  "https://www.youtube.com/watch?v=mCbLhHf5xJU",
+  "https://www.youtube.com/watch?v=VG_yh284hEc",
 );
 for (const route of ["index.html", "press/index.html"]) {
   const s = fs.readFileSync(path.join("dist", route), "utf8");

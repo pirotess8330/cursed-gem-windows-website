@@ -3207,18 +3207,17 @@
     "targetWidth": 1600,
     "targetHeight": 900,
     "status": "approved-link",
-    "source": "Owner-supplied new official whole-game trailer, December 2, 2026.",
+    "source": "Owner-selected official Gothic Gem Windows YouTube trailer, December12,2026.",
     "alt": "Official whole-game trailer",
     "approval": "public-approved",
-    "notes": "Current official YouTube trailer selected by the owner; watch-link presentation retained. No local MP4 or caption file supplied.",
+    "notes": "Owner supplied renamed official YouTube upload December12; watch-link presentation retained. Local MP4 is not required for this linked trailer.",
     "variants": [],
-    "externalUrl": "https://www.youtube.com/watch?v=mCbLhHf5xJU",
+    "externalUrl": "https://www.youtube.com/watch?v=VG_yh284hEc",
     "captions": null,
     "poster": null,
     "expectedPath": "assets/videos/vid-01.webp",
-    "embedUrl": "https://www.youtube-nocookie.com/embed/mCbLhHf5xJU",
-    "videoTitle": "Gothic Gem Windows: Color Sort | Official Game Trailer – Find Your Light",
-    "duration": "PT1M10S"
+    "embedUrl": "https://www.youtube-nocookie.com/embed/VG_yh284hEc",
+    "videoTitle": "Gothic Gem Windows: Color Sort | Official Gameplay Trailer"
   },
   {
     "id": "VID-02",
