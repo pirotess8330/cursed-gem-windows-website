@@ -3,19 +3,22 @@ import { chapels, chapelStyle } from "../data/chapels";
 import manifest from "../data/media";
 import Media from "./Media.astro";
 import { url } from "../data/site";
-const first=chapels[1];
+import {chapelArtDirection} from "../data/art-direction";
+const first=chapels[0];
+const art=(slug:string)=>chapelArtDirection[slug];
+const asset=(slug:string)=>manifest.find(m=>m.id===(art(slug)?.glass||`CHAPEL-${slug}-WINDOW`))!;
 const environmentSrc = (slug:string) => {const m=manifest.find(m=>m.id===`CHAPEL-${slug}-HERO`)!;return url(m.variants.find(v=>v.width===480)?.path || m.path!);};
-const windowAsset = (slug:string) => manifest.find(m=>m.id===`CHAPEL-${slug}-WINDOW`)!;
+const windowAsset = asset;
 const windowSrc = (slug:string) => {const m=windowAsset(slug);return url(m.variants.find(v=>v.width===m.targetWidth)?.path || m.path!);};
 const windowSources = (slug:string) => windowAsset(slug).variants.map(v=>`${url(v.path)} ${v.width}w`).join(", ");
 ---
-<div class="chapel-journey" data-chapel-journey style={chapelStyle(first)}>
+<div class="chapel-journey artful-journey" data-composition={art(first.slug)?.composition||"legacy"} data-chapel-journey style={chapelStyle(first)}>
   <div class="chapel-selector" role="group" aria-label="Preview a chapel world">
-    {chapels.map((c,i) => <button type="button" aria-pressed={c.slug===first.slug ? 'true' : 'false'} data-chapel-choice data-name={c.name} data-description={c.description} data-path={url(`chapels/${c.slug}/`)} data-environment={environmentSrc(c.slug)} data-window={windowSrc(c.slug)} data-window-sources={windowSources(c.slug)} data-window-width={manifest.find(m=>m.id===`CHAPEL-${c.slug}-WINDOW`)!.targetWidth} data-window-height={manifest.find(m=>m.id===`CHAPEL-${c.slug}-WINDOW`)!.targetHeight} data-theme={chapelStyle(c)} data-access={c.access==='free' ? 'Included · 30 levels free' : 'Premium · 6 introductory levels free'}><span>{String(i+1).padStart(2,'0')}</span>{c.name}</button>)}
+    {chapels.map((c,i) => <button type="button" aria-pressed={c.slug===first.slug ? 'true' : 'false'} data-chapel-choice data-window-sizes={c.slug==='overgrown-chapel'?'(max-width:760px) 420px, 830px':art(c.slug)?'(max-width:760px) 250px, 420px':'(max-width:760px) 170px, 320px'} data-composition={art(c.slug)?.composition||"legacy"} data-caption={art(c.slug)?.caption||`${c.name} stained-glass artwork`} data-foreground={art(c.slug)?.foreground ? url(manifest.find(m=>m.id===art(c.slug).foreground)!.variants.find(v=>v.width===600)?.path||manifest.find(m=>m.id===art(c.slug).foreground)!.path!) : ""} data-origin={art(c.slug)?.origin||"50% 50%"} data-name={c.name} data-description={c.description} data-path={url(`chapels/${c.slug}/`)} data-environment={environmentSrc(c.slug)} data-window={windowSrc(c.slug)} data-window-sources={windowSources(c.slug)} data-window-width={asset(c.slug).targetWidth} data-window-height={asset(c.slug).targetHeight} data-theme={chapelStyle(c)} data-access={c.access==='free' ? 'Included · 30 levels free' : 'Premium · 6 introductory levels free'}><span>{String(i+1).padStart(2,'0')}</span>{c.name}</button>)}
   </div>
-  <div class="journey-stage">
+  <div class="journey-stage"><div class="journey-light" aria-hidden="true"></div><img class="journey-foreground" data-journey-foreground hidden alt="" width="512" height="512"/>
     <img class="journey-environment" data-journey-environment src={environmentSrc(first.slug)} width="800" height="450" alt="" loading="lazy" />
-    <div class="journey-window"><Media id={`CHAPEL-${first.slug}-WINDOW`} sizes="(max-width:760px) 170px, 320px" /></div>
-    <div class="journey-copy" aria-live="polite"><p class="access-label" data-journey-access>Included · 30 levels free</p><h3 data-journey-title>{first.name}</h3><p data-journey-description>{first.description}</p><a class="text-link" data-journey-link href={url(`chapels/${first.slug}/`)}>Enter this chapel <span class="link-arrow" aria-hidden="true"></span></a></div>
+    <div class="journey-window"><Media id={asset(first.slug).id} sizes="(max-width:760px) 250px, 420px" /></div>
+    <div class="journey-copy" aria-live="polite"><p class="access-label" data-journey-access>Included · 30 levels free</p><h3 data-journey-title>{first.name}</h3><p data-journey-description>{first.description}</p><a class="text-link" data-journey-link href={url(`chapels/${first.slug}/`)}>Enter this chapel <span class="link-arrow" aria-hidden="true"></span></a></div><p class="journey-art-caption" data-journey-caption>{art(first.slug)?.caption}</p>
   </div>
 </div>

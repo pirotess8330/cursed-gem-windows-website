@@ -1,0 +1,25 @@
+---
+import Media from './Media.astro';
+import {previewChoices} from '../data/media';
+import manifest from '../data/media';
+import {previewPlacement,previewStyle} from '../lib/preview-layout';
+import {url} from '../data/site';
+const {direction='a'}=Astro.props;
+const g=previewChoices.gemstones[3],f=previewChoices.frames[3];
+const gem=manifest.find(m=>m.id===g.mediaId)!,frame=manifest.find(m=>m.id===f.mediaId)!;
+const boxes=previewPlacement(g,f);
+const architecture=manifest.find(m=>m.id==="HOME-16")!;
+const atmosphericSources=architecture.variants.filter(v=>v.width<=1280);
+---
+<div class:list={['cinematic-scene',`scene-${direction}`]} aria-hidden="true">
+ {direction==='a'?<>
+  <div class="scene-architecture"><figure class="media"><img src={url(atmosphericSources.at(-1)!.path)} srcset={atmosphericSources.map(v=>`${url(v.path)} ${v.width}w`).join(", ")} sizes="100vw" width={architecture.targetWidth} height={architecture.targetHeight} alt="" fetchpriority="high" decoding="async"/></figure></div>
+  <div class="scene-light"></div>
+  <div class="scene-glass"><Media id="GRAND-04" priority sizes="(max-width:760px) 250px, 430px"/></div>
+  <div class="scene-threshold"><Media id="COMPONENT-moonlit-ornate-frame" sizes="(max-width:760px) 250px, 460px"/></div>
+ </>:<>
+  <div class="scene-stained-detail"><Media id="GRAND-02" priority sizes="(max-width:760px) 300px, 600px"/></div>
+  <div class="scene-light"></div>
+  <div class="scene-jewel"><img src={url(gem.variants.find(v=>v.width===600)?.path||gem.variants.find(v=>v.width===gem.targetWidth)?.path||gem.path!)} srcset={gem.variants.map(v=>`${url(v.path)} ${v.width}w`).join(", ")} sizes="(max-width:760px) 80vw, 620px" width={gem.targetWidth} height={gem.targetHeight} style={previewStyle(boxes.gem)} alt="" fetchpriority="high"/><img src={url(frame.variants.find(v=>v.width===600)?.path||frame.variants.find(v=>v.width===frame.targetWidth)?.path||frame.path!)} srcset={frame.variants.map(v=>`${url(v.path)} ${v.width}w`).join(", ")} sizes="(max-width:760px) 110vw, 830px" width={frame.targetWidth} height={frame.targetHeight} style={previewStyle(boxes.frame)} alt="" fetchpriority="high"/></div>
+ </>}
+</div>

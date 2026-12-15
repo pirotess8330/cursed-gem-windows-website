@@ -1,6 +1,8 @@
 ---
 import PlayBadge from "../components/PlayBadge.astro";
-import HeroArt from "../components/HeroArt.astro";
+import HeroScene from "../components/HeroScene.astro";
+import "../styles/art-direction.css";
+const heroDirection=import.meta.env.HERO_REVIEW_DIRECTION === "b" ? "b" : "a";
 import Layout from "../layouts/Layout.astro";
 import Media from "../components/Media.astro";
 import ChapelJourney from "../components/ChapelJourney.astro";
@@ -11,8 +13,8 @@ import Ornament from "../components/Ornament.astro";
 import { url } from "../data/site";
 ---
 <Layout title="Find your light" description="Discover Gothic Gem Windows, an Android jewel sorting puzzle game with luminous stained glass, nine fantasy chapels and Grand Restorations.">
-  <section class="hero" data-ambient>
-    <div class="hero-art"><HeroArt /></div>
+  <section class="hero cinematic-hero" data-ambient data-art-direction={heroDirection}>
+    <div class="hero-art"><HeroScene direction={heroDirection} /></div>
     <div class="hero-copy"><p class="eyebrow">A stained-glass puzzle journey</p><h1>Find your <em>light.</em></h1><p class="hero-poem">A quiet chapel. A strand of jewels.<br/>A window waiting for its light.</p><p class="hero-purpose">Sort luminous gemstones. Restore extraordinary stained glass. Discover nine beautiful chapel worlds.</p><div class="actions"><PlayBadge /><a class="text-link" href="#discover">Step inside <span aria-hidden="true">↓</span></a></div></div>
     <div class="hero-foot" aria-hidden="true"><span>Jewel sorting</span><span>Stained glass</span><span>Quiet wonder</span></div>
   </section>
@@ -22,7 +24,7 @@ import { url } from "../data/site";
   </div></section>
   <section class="wrap section worlds-section" id="worlds"><div class="section-heading"><div><p class="eyebrow">Find your sanctuary</p><h2>Nine chapels.<br/><em>Nine worlds.</em></h2></div><p>Four complete free chapels. Five premium worlds, each with six introductory levels available free.</p></div><ChapelJourney /><a class="text-link all-worlds-link" href={url('chapels/')}>Explore all nine chapels <span class="link-arrow" aria-hidden="true"></span></a></section>
   <section class="restoration-section section" data-ambient><div class="wrap restoration-story"><div class="story-copy"><p class="eyebrow">Piece by luminous piece</p><h2>Restore something <em>grand.</em></h2><p class="lede">A larger work of stained glass, waiting for your light.</p><p>Complete puzzles. Earn pieces. Bring a remarkable window together.</p><Ornament /><p class="fineprint">Candlelit Abbey's Grand Restoration is included. A separate Moonlit Cathedral Grand Restoration is optional premium content.</p><a class="text-link" href={url('grand-restorations/')}>Discover Grand Restorations <span class="link-arrow" aria-hidden="true"></span></a></div><Comparison /></div></section>
-  <section class="wrap section jewel-story"><div class="section-heading"><div><p class="eyebrow">An eye for the exquisite</p><h2>A jewel <em>of your own.</em></h2></div><p>Original gemstones. Ornamental settings. Colors that feel like you.</p></div><LookPreview compact /><a class="text-link" href={url('customization/')}>Explore gemstones, palettes &amp; finishes <span class="link-arrow" aria-hidden="true"></span></a></section>
+  <section class="wrap section jewel-story"><div class="section-heading"><div><p class="eyebrow">An eye for the exquisite</p><h2>A jewel <em>of your own.</em></h2></div><p>Original gemstones. Ornamental settings. Colors that feel like you.</p></div><LookPreview compact artistic /><a class="text-link" href={url('customization/')}>Explore gemstones, palettes &amp; finishes <span class="link-arrow" aria-hidden="true"></span></a></section>
   <section class="ritual-story section"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">At the gates</p><h2>A moment of <em>discovery.</em></h2></div><p>Connect the light, recall a gemstone sequence and weave lantern light. Three gate mini-games add variety to your journey.</p></div><div class="ritual-preview-grid">{['Connect the Light','Gemstone Echoes','Lantern Weave'].map((name,i)=><a href={url('gameplay/')}><Media id={`GAME-0${i+5}`} sizes="(max-width:760px) 30vw, 260px"/><h3>{name}</h3></a>)}</div></div></section>
   <Trailer />
   <section class="closing section"><Media id="HOME-16" sizes="100vw"/><div class="wrap"><p class="eyebrow">Your first light awaits</p><h2>Which chapel<br/><em>calls to you?</em></h2><p>Begin with four complete free chapels.<br/>Available on Google Play for Android.</p><div class="actions"><PlayBadge /><a class="text-link" href={url('chapels/')}>Find your chapel <span class="link-arrow" aria-hidden="true"></span></a></div></div></section>

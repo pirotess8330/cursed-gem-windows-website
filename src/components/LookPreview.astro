@@ -10,7 +10,8 @@ interface Choice {
   crop?: number[];
   bounds?: number[];
 }
-const { compact = false } = Astro.props;
+const { compact = false, artistic = false } = Astro.props;
+const ControlShell=artistic ? "details" : "div";
 const approved = (items: Choice[]) =>
   items
     .map((c) => ({
@@ -24,7 +25,7 @@ const ready = gemstones.length > 0 && frames.length > 0;
 const placement = ready ? previewPlacement(gemstones[0], frames[0]) : null;
 ---
 
-<section class:list={["preview", { "preview-compact": compact }]} data-customization>
+<section class:list={["preview", { "preview-compact": compact, "atelier-rich": artistic }]} data-customization data-ambient={artistic?true:undefined}>
   <div class="preview-intro">
   <p class="eyebrow">The jewel atelier · Website preview</p>
   <h2>A setting for your imagination.</h2>
@@ -35,7 +36,13 @@ const placement = ready ? previewPlacement(gemstones[0], frames[0]) : null;
   </div>
   {ready ? (
     <>
-      <div class="atelier-controls"><fieldset>
+      <div class="atelier-controls">
+      {artistic && <div class="visual-collections">
+       {[['gemstone',gemstones],['frame',frames]].map(([layer, list])=><fieldset class="visual-choice-group"><legend>{layer==='gemstone'?'Choose a gemstone':'Choose an ornamental setting'}</legend><div class="visual-choices">{(list as typeof gemstones).map((c,i)=><button type="button" data-visual-choice={layer as string} data-choice-index={i} aria-pressed={i===0?'true':'false'} aria-label={`${layer==='gemstone'?'Gemstone':'Frame'}: ${c.label}`}><img src={url(c.media!.variants.find(v=>v.width===180)?.path||c.media!.path!)} alt="" width="72" height="72" loading="lazy"/><span>{c.label}</span></button>)}</div></fieldset>)}
+       <p class="atelier-selection" data-atelier-selection aria-live="polite">Abbey free gemstone · Abbey free frame</p>
+      </div>}
+      {artistic && <p class="atelier-whisper">Sixteen original combinations.<br/>Find the one that catches your light.</p>}
+      <ControlShell class="atelier-text-controls">{artistic && <summary>Use text selection controls</summary>}<fieldset>
         <legend>Choose a look</legend>
         <label>
           Gemstone
@@ -67,7 +74,7 @@ const placement = ready ? previewPlacement(gemstones[0], frames[0]) : null;
             ))}
           </select>
         </label>
-      </fieldset><p class="fineprint">A limited promotional combination of approved game components. Some looks are optional purchases. This preview does not change your game.</p></div>
+      </fieldset></ControlShell><p class="fineprint">A limited promotional combination of approved game components. Some looks are optional purchases. This preview does not change your game.</p></div>
       <div class="look-display"><div class="look-layers" data-preview-output role="img" aria-label="Selected gemstone and ornamental setting">
         <img
           data-layer="gemstone"

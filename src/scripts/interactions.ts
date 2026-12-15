@@ -129,10 +129,20 @@ document
       );
       gemImage.style.cssText = previewStyle(layout.gem);
       frameImage.style.cssText = previewStyle(layout.frame);
+      root.querySelectorAll<HTMLButtonElement>('[data-visual-choice]').forEach(b=>{
+        const select=root.querySelector<HTMLSelectElement>(`select[data-layer="${b.dataset.visualChoice}"]`);
+        b.setAttribute('aria-pressed',String(select?.selectedIndex===Number(b.dataset.choiceIndex)));
+      });
+      const label=root.querySelector('[data-atelier-selection]');
+      if(label)label.textContent=`${gem.textContent?.trim()} gemstone · ${frame.textContent?.trim()} frame`;
     };
     root
       .querySelectorAll("select[data-layer]")
       .forEach((select) => select.addEventListener("change", update));
+    root.querySelectorAll<HTMLButtonElement>('[data-visual-choice]').forEach(b=>b.addEventListener('click',()=>{
+      const select=root.querySelector<HTMLSelectElement>(`select[data-layer="${b.dataset.visualChoice}"]`);
+      if(select){select.selectedIndex=Number(b.dataset.choiceIndex);select.dispatchEvent(new Event('change',{bubbles:true}));}
+    }));
     update();
   });
 
@@ -224,11 +234,15 @@ if (dock) {
 document.querySelectorAll<HTMLElement>("[data-chapel-journey]").forEach(root=>{
   root.querySelectorAll<HTMLButtonElement>("[data-chapel-choice]").forEach(button=>button.addEventListener("click",()=>{
     const data=button.dataset;
-    root.style.cssText=data.theme||"";
+    root.style.cssText=(data.theme||"")+`;--light-origin:${data.origin||'50% 50%'}`;
+    root.dataset.composition=data.composition||'legacy';
+    const foreground=root.querySelector<HTMLImageElement>('[data-journey-foreground]');
+    if(foreground){foreground.hidden=!data.foreground;if(data.foreground)foreground.src=data.foreground;}
+    const artCaption=root.querySelector('[data-journey-caption]');if(artCaption)artCaption.textContent=data.caption||'';
     root.querySelectorAll("[data-chapel-choice]").forEach(b=>b.setAttribute("aria-pressed",String(b===button)));
     const image=root.querySelector<HTMLImageElement>(".journey-window img");
     const environment=root.querySelector<HTMLImageElement>("[data-journey-environment]");
-    if(image&&data.window){if(data.windowSources){image.srcset=data.windowSources;}else{image.removeAttribute("srcset");}image.src=data.window;image.alt=`${data.name} restored chapter 1 window.`;image.width=Number(data.windowWidth);image.height=Number(data.windowHeight);}
+    if(image&&data.window){if(data.windowSizes)image.sizes=data.windowSizes;if(data.windowSources){image.srcset=data.windowSources;}else{image.removeAttribute("srcset");}image.src=data.window;image.alt=data.caption||`${data.name} restored chapter 1 window.`;image.width=Number(data.windowWidth);image.height=Number(data.windowHeight);}
     if(environment&&data.environment)environment.src=data.environment;
     const title=root.querySelector("[data-journey-title]"),description=root.querySelector("[data-journey-description]"),access=root.querySelector("[data-journey-access]"),link=root.querySelector<HTMLAnchorElement>("[data-journey-link]");
     if(title)title.textContent=data.name||"";if(description)description.textContent=data.description||"";if(access)access.textContent=data.access||"";if(link&&data.path)link.href=data.path;
