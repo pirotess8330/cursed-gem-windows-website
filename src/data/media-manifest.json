@@ -4951,5 +4951,359 @@
     "expectedPath": "assets/game/videos/vertical-teaser.webp",
     "gallery": false,
     "kind": "Actual game screenshot"
+  },
+  {
+    "id": "CHAPEL-candlelit-abbey-ROUND-V3",
+    "aliases": [],
+    "page": "chapels",
+    "section": "first round restoration",
+    "type": "image",
+    "filename": "round-production-v3-960.webp",
+    "path": "assets/game/chapels/candlelit-abbey/round-production-v3-960.webp",
+    "aspectRatio": "960:960",
+    "targetWidth": 960,
+    "targetHeight": 960,
+    "status": "provided",
+    "source": "Approved production library v1",
+    "alt": "Candlelit Abbey: The Golden Vigil, the first round restoration window.",
+    "approval": "public-approved",
+    "notes": "Original game crop and alpha; proportional optimized derivative. Historical artwork URLs retained.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/candlelit-abbey/round-production-v3-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/candlelit-abbey/round-production-v3-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/candlelit-abbey/round-production-v3-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/game/chapels/candlelit-abbey/round-production-v3-960.webp",
+        "width": 960
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null
+  },
+  {
+    "id": "CHAPEL-astral-basilica-ROUND-V3",
+    "aliases": [],
+    "page": "chapels",
+    "section": "first round restoration",
+    "type": "image",
+    "filename": "round-production-v3-360.webp",
+    "path": "assets/game/chapels/astral-basilica/round-production-v3-360.webp",
+    "aspectRatio": "360:396",
+    "targetWidth": 360,
+    "targetHeight": 396,
+    "status": "provided",
+    "source": "Approved production library v1",
+    "alt": "Astral Basilica: The Dawn Rose, the first round restoration window.",
+    "approval": "public-approved",
+    "notes": "Original game crop and alpha; proportional optimized derivative. Historical artwork URLs retained.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/astral-basilica/round-production-v3-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/astral-basilica/round-production-v3-360.webp",
+        "width": 360
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null
+  },
+  {
+    "id": "CHAPEL-blooming-cloister-ROUND-V3",
+    "aliases": [],
+    "page": "chapels",
+    "section": "first round restoration",
+    "type": "image",
+    "filename": "round-production-v3-360.webp",
+    "path": "assets/game/chapels/blooming-cloister/round-production-v3-360.webp",
+    "aspectRatio": "360:360",
+    "targetWidth": 360,
+    "targetHeight": 360,
+    "status": "provided",
+    "source": "Approved production library v1",
+    "alt": "Blooming Cloister: The First Blossom, the first round restoration window.",
+    "approval": "public-approved",
+    "notes": "Original game crop and alpha; proportional optimized derivative. Historical artwork URLs retained.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/blooming-cloister/round-production-v3-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/blooming-cloister/round-production-v3-360.webp",
+        "width": 360
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null
+  },
+  {
+    "id": "CHAPEL-cathedral-of-cascades-ROUND-V3",
+    "aliases": [],
+    "page": "chapels",
+    "section": "first round restoration",
+    "type": "image",
+    "filename": "round-production-v3-360.webp",
+    "path": "assets/game/chapels/cathedral-of-cascades/round-production-v3-360.webp",
+    "aspectRatio": "360:396",
+    "targetWidth": 360,
+    "targetHeight": 396,
+    "status": "provided",
+    "source": "Approved production library v1",
+    "alt": "Cathedral of Cascades: The River Rose, the first round restoration window.",
+    "approval": "public-approved",
+    "notes": "Original game crop and alpha; proportional optimized derivative. Historical artwork URLs retained.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/round-production-v3-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/round-production-v3-360.webp",
+        "width": 360
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null
+  },
+  {
+    "id": "CHAPEL-crimson-vespers-ROUND-V3",
+    "aliases": [],
+    "page": "chapels",
+    "section": "first round restoration",
+    "type": "image",
+    "filename": "round-production-v3-360.webp",
+    "path": "assets/game/chapels/crimson-vespers/round-production-v3-360.webp",
+    "aspectRatio": "360:360",
+    "targetWidth": 360,
+    "targetHeight": 360,
+    "status": "provided",
+    "source": "Approved production library v1",
+    "alt": "Crimson Vespers: The Crimson Eclipse, the first round restoration window.",
+    "approval": "public-approved",
+    "notes": "Original game crop and alpha; proportional optimized derivative. Historical artwork URLs retained.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/crimson-vespers/round-production-v3-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/crimson-vespers/round-production-v3-360.webp",
+        "width": 360
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null
+  },
+  {
+    "id": "CHAPEL-emerald-abyss-ROUND-V3",
+    "aliases": [],
+    "page": "chapels",
+    "section": "first round restoration",
+    "type": "image",
+    "filename": "round-production-v3-360.webp",
+    "path": "assets/game/chapels/emerald-abyss/round-production-v3-360.webp",
+    "aspectRatio": "360:396",
+    "targetWidth": 360,
+    "targetHeight": 396,
+    "status": "provided",
+    "source": "Approved production library v1",
+    "alt": "Emerald Abyss: The Heartwood Oculus, the first round restoration window.",
+    "approval": "public-approved",
+    "notes": "Original game crop and alpha; proportional optimized derivative. Historical artwork URLs retained.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/emerald-abyss/round-production-v3-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/emerald-abyss/round-production-v3-360.webp",
+        "width": 360
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null
+  },
+  {
+    "id": "COMPONENT-garden-ornate-frame-V3",
+    "aliases": [],
+    "page": "customization",
+    "section": "Overgrown featured setting",
+    "type": "image",
+    "filename": "garden-ornate-frame-production-v3.webp",
+    "path": "assets/game/customization/garden-ornate-frame-production-v3.webp",
+    "aspectRatio": "1:1",
+    "targetWidth": 512,
+    "targetHeight": 512,
+    "status": "provided",
+    "source": "Approved production library v1",
+    "alt": "Overgrown Chapel ornate frame.",
+    "approval": "public-approved",
+    "notes": "Native untrimmed 512px cell, original alpha and proportions. Optional cosmetic.",
+    "variants": [
+      {
+        "path": "assets/game/customization/garden-ornate-frame-production-v3-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/garden-ornate-frame-production-v3.webp",
+        "width": 512
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null
+  },
+  {
+    "id": "COMPONENT-garden-ornate-gem-V3",
+    "aliases": [],
+    "page": "customization",
+    "section": "Overgrown featured setting",
+    "type": "image",
+    "filename": "garden-ornate-gem-production-v3.webp",
+    "path": "assets/game/customization/garden-ornate-gem-production-v3.webp",
+    "aspectRatio": "1:1",
+    "targetWidth": 512,
+    "targetHeight": 512,
+    "status": "provided",
+    "source": "Approved production library v1",
+    "alt": "Overgrown Chapel ornate gem.",
+    "approval": "public-approved",
+    "notes": "Native untrimmed 512px cell, original alpha and proportions. Optional cosmetic.",
+    "variants": [
+      {
+        "path": "assets/game/customization/garden-ornate-gem-production-v3-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/garden-ornate-gem-production-v3.webp",
+        "width": 512
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null
+  },
+  {
+    "id": "CHAPEL-overgrown-chapel-ROUND-V3",
+    "aliases": [],
+    "page": "chapels",
+    "section": "first round restoration",
+    "type": "image",
+    "filename": "round-production-v3-960.webp",
+    "path": "assets/game/chapels/overgrown-chapel/round-production-v3-960.webp",
+    "aspectRatio": "960:960",
+    "targetWidth": 960,
+    "targetHeight": 960,
+    "status": "provided",
+    "source": "Approved production library v1",
+    "alt": "Overgrown Chapel: The Midnight Garden, the first round restoration window.",
+    "approval": "public-approved",
+    "notes": "Original game crop and alpha; proportional optimized derivative. Historical artwork URLs retained.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/overgrown-chapel/round-production-v3-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/overgrown-chapel/round-production-v3-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/overgrown-chapel/round-production-v3-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/game/chapels/overgrown-chapel/round-production-v3-960.webp",
+        "width": 960
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null
+  },
+  {
+    "id": "CHAPEL-moonlit-cathedral-ROUND-V3",
+    "aliases": [],
+    "page": "chapels",
+    "section": "first round restoration",
+    "type": "image",
+    "filename": "round-production-v3-960.webp",
+    "path": "assets/game/chapels/moonlit-cathedral/round-production-v3-960.webp",
+    "aspectRatio": "960:960",
+    "targetWidth": 960,
+    "targetHeight": 960,
+    "status": "provided",
+    "source": "Approved production library v1",
+    "alt": "Moonlit Cathedral: The Lunar Observatory, the first round restoration window.",
+    "approval": "public-approved",
+    "notes": "Original game crop and alpha; proportional optimized derivative. Historical artwork URLs retained.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/round-production-v3-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/round-production-v3-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/round-production-v3-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/round-production-v3-960.webp",
+        "width": 960
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null
+  },
+  {
+    "id": "CHAPEL-obsidian-organum-ROUND-V3",
+    "aliases": [],
+    "page": "chapels",
+    "section": "first round restoration",
+    "type": "image",
+    "filename": "round-production-v3-360.webp",
+    "path": "assets/game/chapels/obsidian-organum/round-production-v3-360.webp",
+    "aspectRatio": "360:360",
+    "targetWidth": 360,
+    "targetHeight": 360,
+    "status": "provided",
+    "source": "Approved production library v1",
+    "alt": "Obsidian Organum: The Synthetic Choir, the first round restoration window.",
+    "approval": "public-approved",
+    "notes": "Original game crop and alpha; proportional optimized derivative. Historical artwork URLs retained.",
+    "variants": [
+      {
+        "path": "assets/game/chapels/obsidian-organum/round-production-v3-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/obsidian-organum/round-production-v3-360.webp",
+        "width": 360
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null
   }
 ]

@@ -1,0 +1,32 @@
+{
+  "gem": {
+    "mediaId": "COMPONENT-garden-ornate-gem-V3",
+    "crop": [
+      0,
+      0,
+      512,
+      512
+    ],
+    "bounds": [
+      253.5,
+      265.5,
+      305,
+      419
+    ]
+  },
+  "frame": {
+    "mediaId": "COMPONENT-garden-ornate-frame-V3",
+    "crop": [
+      0,
+      0,
+      512,
+      512
+    ],
+    "bounds": [
+      252,
+      250.5,
+      210,
+      267
+    ]
+  }
+}

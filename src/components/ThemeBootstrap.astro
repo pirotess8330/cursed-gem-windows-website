@@ -1,0 +1,16 @@
+---
+import {themes,defaultChapel} from '../data/chapel-themes';
+---
+<script is:inline define:vars={{chapelThemes:themes,defaultChapel}}>
+// Synchronous preference/color resolution before first paint. URLs are a closed registry.
+(() => {
+ const key='ggw.chapel.v1', byId=new Map(chapelThemes.map(t=>[t.id,t]));
+ const available=id=>byId.get(id)?.enabled;
+ const resolve=()=>{let saved=null;try{saved=localStorage.getItem(key)}catch{}const explicit=new URL(location.href).searchParams.get('chapel');return explicit!==null?(available(explicit)?explicit:defaultChapel):(available(saved)?saved:defaultChapel)};
+ const state={id:resolve(),themes:chapelThemes,key,defaultChapel};
+ const color=id=>{const t=byId.get(id),r=document.documentElement;r.dataset.chapel=id;r.dataset.composition=t.composition;if(t.jewel)for(const role of ['gem','frame'])for(let i=0;i<4;i++)r.style.setProperty('--hero-'+role+'-'+['x','y','w','h'][i],(t.jewel[role].box[i]/512*100)+'%');for(const[k,v]of Object.entries(t.palette))r.style.setProperty('--theme-'+k,v);r.style.setProperty('--theme-light-origin',t.light);r.style.setProperty('--theme-page-image','url("'+t.environment.src+'")');document.querySelector('meta[name="theme-color"]')?.setAttribute('content',t.palette.background)};
+ const image=(el,p)=>{if(!el)return;el.hidden=!p;if(!p){el.removeAttribute('src');el.removeAttribute('srcset');return}el.sizes=p.sizes||'100vw';el.width=p.width;el.height=p.height;if(p.style)el.style.cssText=p.style;if(p.srcset)el.srcset=p.srcset;else el.removeAttribute('srcset');el.src=p.src};
+ const mountHero=()=>{const t=byId.get(state.id);for(const role of ['environment','window','foreground','gem','frame'])image(document.querySelector('[data-theme-layer="'+role+'"]'),role==='gem'||role==='frame'?t.jewel?.[role]:t[role]);document.querySelector('.theme-jewel')?.toggleAttribute('hidden',!t.jewel);document.querySelector('.theme-foreground')?.toggleAttribute('hidden',!t.foreground)};
+ color(state.id);window.ggwTheme={state,byId,available,color,image,mountHero};
+})();
+</script>

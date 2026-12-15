@@ -25,7 +25,7 @@ const ready = gemstones.length > 0 && frames.length > 0;
 const placement = ready ? previewPlacement(gemstones[0], frames[0]) : null;
 ---
 
-<section class:list={["preview", { "preview-compact": compact, "atelier-rich": artistic }]} data-customization data-ambient={artistic?true:undefined}>
+<section class:list={["preview", { "preview-compact": compact, "atelier-rich": artistic }]} data-customization data-defer-look={artistic?true:undefined} data-ambient={artistic?true:undefined}>
   <div class="preview-intro">
   <p class="eyebrow">The jewel atelier · Website preview</p>
   <h2>A setting for your imagination.</h2>
@@ -79,8 +79,8 @@ const placement = ready ? previewPlacement(gemstones[0], frames[0]) : null;
         <img
           data-layer="gemstone"
           style={previewStyle(placement!.gem)}
-          src={url(gemstones[0].media!.path!)}
-          srcset={gemstones[0].media!.variants.map(v=>`${url(v.path)} ${v.width}w`).join(", ")} sizes="(max-width:760px) 280px, 340px"
+          src={artistic?undefined:url(gemstones[0].media!.path!)}
+          srcset={artistic?undefined:gemstones[0].media!.variants.map(v=>`${url(v.path)} ${v.width}w`).join(", ")} sizes="(max-width:760px) 280px, 340px"
           alt={gemstones[0].label}
           width={gemstones[0].media!.targetWidth}
           height={gemstones[0].media!.targetHeight}
@@ -88,8 +88,8 @@ const placement = ready ? previewPlacement(gemstones[0], frames[0]) : null;
         <img
           data-layer="frame"
           style={previewStyle(placement!.frame)}
-          src={url(frames[0].media!.path!)}
-          srcset={frames[0].media!.variants.map(v=>`${url(v.path)} ${v.width}w`).join(", ")} sizes="(max-width:760px) 280px, 340px"
+          src={artistic?undefined:url(frames[0].media!.path!)}
+          srcset={artistic?undefined:frames[0].media!.variants.map(v=>`${url(v.path)} ${v.width}w`).join(", ")} sizes="(max-width:760px) 280px, 340px"
           alt={frames[0].label}
           width={frames[0].media!.targetWidth}
           height={frames[0].media!.targetHeight}
@@ -122,4 +122,5 @@ const placement = ready ? previewPlacement(gemstones[0], frames[0]) : null;
       <Media id="CUSTOM-07" />
     </>
   )}
+{artistic && <noscript><style>.atelier-rich>.look-display{display:none}</style><p>Interactive jewel selection requires JavaScript. <a href={url('customization/')}>Explore the original gemstone artwork</a>.</p></noscript>}
 </section>

@@ -1,0 +1,13 @@
+---
+import {themes,defaultChapel} from '../data/chapel-themes';
+const initial=themes.find(t=>t.id===defaultChapel)!;
+---
+<div class="chapel-hero-scene" aria-hidden="true">
+ <div class="theme-environment"><img data-theme-layer="environment" alt="" width="800" height="450" fetchpriority="high"/></div>
+ <div class="theme-round"><img data-theme-layer="window" alt="" width="672" height="1010" fetchpriority="high"/></div>
+ <div class="theme-illumination"></div>
+ <div class="theme-foreground"><img data-theme-layer="foreground" alt="" width="512" height="512"/></div>
+ <div class="theme-jewel"><img data-theme-layer="gem" alt="" width="512" height="512" fetchpriority="high"/><img data-theme-layer="frame" alt="" width="512" height="512" fetchpriority="high"/></div>
+</div>
+<script is:inline>window.ggwTheme?.mountHero();</script>
+<noscript><img class="nojs-hero-window" src={initial.window.src} width="672" height="1010" alt="Moonlit Cathedral's first round restoration window."/></noscript>

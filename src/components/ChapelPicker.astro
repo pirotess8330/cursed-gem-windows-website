@@ -1,0 +1,14 @@
+---
+import {themes,defaultChapel} from '../data/chapel-themes';
+import {url} from '../data/site';
+---
+<div class="chapel-control">
+ <button type="button" class="chapel-trigger" data-open-chapels aria-haspopup="dialog" aria-controls="chapel-picker"><span class="chapel-trigger-jewel" aria-hidden="true"><img data-theme-control-gem alt="" width="32" height="32"/><img data-theme-control-frame alt="" width="32" height="32"/><img data-theme-control-window alt="" width="32" height="32"/></span><span>Choose your chapel<small data-current-chapel>Moonlit Cathedral</small></span><span aria-hidden="true">⌄</span></button>
+ <dialog id="chapel-picker" class="chapel-picker" aria-labelledby="chapel-picker-title">
+  <div class="picker-heading"><div><p class="eyebrow">Nine chapels. Nine worlds.</p><h2 id="chapel-picker-title">Choose your chapel</h2></div><button type="button" data-close-chapels aria-label="Close chapel selection">Close ×</button></div>
+  <p class="picker-note">Choose a website atmosphere. This does not change your game or its progression. Three complete website environments are ready for review.</p>
+  <div class="chapel-options">{themes.map(t=><button type="button" data-global-chapel={t.id} aria-pressed={t.id===defaultChapel?'true':'false'} disabled={!t.enabled} style={`--option-accent:${t.palette.accent}`}><img data-picker-image={t.pickerThumbnail} width={t.window.width} height={t.window.height} alt=""/><span>{t.name}<small>{t.enabled?'Explore this atmosphere':'Website atmosphere in a later phase'}</small></span><span class="selected-mark" aria-hidden="true">◇</span></button>)}</div>
+  <div class="picker-actions"><button type="button" data-reset-chapel>Reset to Moonlit Cathedral</button><button type="button" data-share-chapel>Copy this chapel link</button><p role="status" data-share-status></p></div>
+ </dialog>
+ <noscript><style>.chapel-trigger{display:none!important}.chapel-control{height:auto;padding:10px}</style><form action={url('')} method="get"><label>Chapel reference<select name="chapel">{themes.map(t=><option value={t.id}>{t.name}</option>)}</select></label><button type="submit">Open chapel reference</button><p>Interactive website themes need JavaScript. All nine chapel pages remain available in navigation.</p></form></noscript>
+</div>

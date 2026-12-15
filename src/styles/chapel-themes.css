@@ -1,0 +1,144 @@
+/* V3: one page system, three art-directed environments. Source artwork is never recolored. */
+html[data-chapel] {background:var(--theme-background);color:var(--theme-text);color-scheme:dark;}
+html[data-chapel] body {--ink:var(--theme-background);--paper:var(--theme-text);--muted:var(--theme-muted);--accent:var(--theme-accent)!important;--metal:var(--theme-accent)!important;--chapel-bg:var(--theme-background)!important;--line:color-mix(in srgb,var(--theme-accent) 30%,transparent);color:var(--theme-text);background:linear-gradient(120deg,color-mix(in srgb,var(--theme-accent) 6%,var(--theme-background)),var(--theme-background) 65%);}
+html[data-chapel] :is(.site-header,.site-footer,.mobile-menu-panel,.download-strip,.return-top){background:linear-gradient(145deg,color-mix(in srgb,var(--theme-accent) 10%,var(--theme-background)),var(--theme-background));border-color:var(--line);}
+html[data-chapel] .desktop-nav a[aria-current],html[data-chapel] .mobile-nav summary,html[data-chapel] .footer-links a{color:var(--theme-accent);}
+html[data-chapel] .button {background:linear-gradient(125deg,color-mix(in srgb,var(--theme-accent) 85%,white),var(--theme-accent));color:var(--theme-ink);border-color:var(--theme-accent);}
+html[data-chapel] :is(.atmosphere-sapphire,.restoration-section,.ritual-story,.jewel-story,.gallery-grid article,.atelier-rich.preview){background:linear-gradient(145deg,color-mix(in srgb,var(--theme-accent) 8%,var(--theme-background)),var(--theme-background) 75%);}
+html[data-chapel] :is(h1 em,h2 em,.eyebrow,.text-link,.comparison label,.download-title){color:var(--theme-accent);}
+html[data-chapel] :is(p,.lede,.fineprint,.section-heading>p){color:var(--theme-text);}
+html[data-chapel] .comparison-images{border-color:var(--theme-accent);}
+html[data-chapel] .gallery-grid article{border-color:var(--line);}
+html[data-chapel] .atelier-rich :is(.visual-choice-group legend,.atelier-whisper){color:var(--theme-accent);}
+.chapel-control {position:relative;z-index:35;height:0;}
+.chapel-trigger{position:absolute;right:var(--gutter);top:14px;display:flex;align-items:center;gap:12px;min-height:52px;padding:8px 16px;color:var(--theme-text);background:color-mix(in srgb,var(--theme-background) 93%,transparent);border:1px solid var(--theme-accent);box-shadow:inset 0 0 0 3px var(--theme-background),0 6px 20px #0005;border-radius:2px 15px 2px 15px!important;font-size:13px;line-height:1.3;text-align:left;}
+.chapel-trigger small{display:block;font-size:10px;color:var(--theme-accent);margin-top:2px;}
+.chapel-trigger-jewel{font-size:27px;color:var(--theme-accent);}
+.chapel-picker{width:min(960px,calc(100vw - 28px));max-height:calc(100dvh - 30px);padding:24px;overflow:auto;background:linear-gradient(130deg,color-mix(in srgb,var(--theme-accent) 13%,var(--theme-background)),var(--theme-background) 65%);color:var(--theme-text);border:1px solid var(--theme-accent);box-shadow:0 20px 100px #000b;overscroll-behavior:contain;}
+.chapel-picker::backdrop{background:#05040ce8;backdrop-filter:blur(6px);}
+.picker-heading{display:flex;justify-content:space-between;align-items:start;gap:20px;border-bottom:1px solid var(--line);padding-bottom:12px;}
+.picker-heading h2{font-size:clamp(30px,4vw,45px);margin:0;}
+.picker-heading button,.picker-actions button{min-height:44px;padding:8px 12px;color:var(--theme-text);background:transparent;border:1px solid var(--line);font:13px Body,sans-serif;}
+.picker-note{font-size:12px;line-height:1.6;max-width:75ch;margin-block:16px;}
+.chapel-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;}
+.chapel-options button{position:relative;display:grid;grid-template-columns:68px 1fr;gap:10px;text-align:left;align-items:center;min-width:0;min-height:116px;padding:10px;background:linear-gradient(120deg,color-mix(in srgb,var(--option-accent) 10%,var(--theme-background)),transparent);border:1px solid var(--line);color:var(--theme-text);font:21px/1.1 Display,serif;}
+.chapel-options button img{width:68px;height:100px;object-fit:contain;}
+.chapel-options small{display:block;font:10px/1.5 Body,sans-serif;color:var(--theme-muted);margin-top:6px;}
+.chapel-options button[aria-pressed=true]{border-color:var(--option-accent);box-shadow:inset 0 -2px var(--option-accent);}
+.chapel-options button:disabled{opacity:.6;cursor:default;}
+.selected-mark{position:absolute;top:5px;right:7px;opacity:0;color:var(--option-accent);}
+[aria-pressed=true]>.selected-mark{opacity:1;}
+.picker-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);margin-top:20px;padding-top:14px;}
+[data-share-status]{font-size:12px;overflow-wrap:anywhere;max-width:100%;}
+body.picker-open{overflow:hidden;}
+/* No alternate chapel image is fetched until selected; the parser mounts the resolved theme only. */
+.chapel-hero-scene{position:absolute;inset:0;overflow:hidden;isolation:isolate;background:var(--theme-background);}
+.chapel-hero-scene img{display:block;max-width:none;}
+.theme-environment,.theme-round,.theme-foreground,.theme-illumination{position:absolute;}
+.theme-environment{inset:0;opacity:.5;}
+.theme-environment img{width:100%;height:100%;object-fit:cover;}
+.theme-round img{width:100%;height:auto;object-fit:contain;}
+.theme-foreground img{width:100%;height:auto;object-fit:contain;}
+.theme-illumination{inset:0;pointer-events:none;z-index:1;mix-blend-mode:screen;}
+.theme-jewel{position:absolute;width:56vw;max-width:810px;aspect-ratio:1;z-index:2;filter:drop-shadow(-14px 20px 24px #0008);}
+.theme-jewel img{position:absolute;object-fit:contain;}
+.theme-jewel[hidden],.theme-foreground[hidden]{display:none;}
+html[data-chapel] body[data-page=home] .cinematic-hero{height:calc(100svh - 86px);min-height:700px;max-height:880px;background:var(--theme-background);}
+html[data-chapel] body[data-page=home] .cinematic-hero::after{background:linear-gradient(0deg,var(--theme-background),transparent 35%),linear-gradient(90deg,color-mix(in srgb,var(--theme-background) 85%,transparent),transparent 80%);}
+html[data-chapel] body[data-page=home] .cinematic-hero .hero-copy{justify-content:center;padding-bottom:55px;padding-top:70px;}
+html[data-chapel] body[data-page=home] .cinematic-hero .hero-copy h1 em{color:var(--theme-accent);}
+html[data-chapel] body[data-page=home] .cinematic-hero .hero-copy h1{font-size:clamp(5.4rem,8vw,8rem);}
+/* Moonlit: close silver/sapphire setting, lateral stained glass and high moonlight. */
+html[data-composition=observatory] .theme-round{width:52%;height:auto;left:-12%;top:-32%;transform:rotate(10deg);opacity:.8;mask-image:linear-gradient(90deg,#000 60%,transparent);}
+html[data-composition=observatory] .theme-jewel{right:-3%;top:4%;}
+html[data-composition=observatory] .theme-foreground{width:38%;aspect-ratio:1;left:-23%;bottom:-31%;transform:rotate(12deg);opacity:.45;}
+html[data-composition=observatory] .theme-illumination{background:linear-gradient(132deg,transparent 15%,#b9ddff28 24%,transparent 46%);clip-path:polygon(0 0,28% 0,78% 100%,12% 100%);}
+/* Abbey: amber jewel low in the foreground; tall right-hand sanctuary and round glass. */
+html[data-composition=sanctuary] .theme-round{width:44%;right:1%;top:-19%;mask-image:linear-gradient(0deg,transparent,#000 42%);}
+html[data-composition=sanctuary] .theme-jewel{width:41vw;right:5%;top:31%;transform:rotate(-7deg);}
+html[data-composition=sanctuary] .theme-environment img{object-position:77% 45%;}
+html[data-composition=sanctuary] .theme-illumination{background:linear-gradient(115deg,transparent 45%,#ffcb7b33 60%,transparent 76%);clip-path:polygon(90% 0,100% 0,60% 100%,10% 100%);}
+/* Overgrown: no substitute jewel. The authentic floral glass and near foliage form the focal object. */
+html[data-composition=wildwood] .theme-round{width:72%;left:35%;top:-21%;mask-image:radial-gradient(ellipse 65% 70% at 35% 40%,#000 45%,transparent 91%);}
+html[data-composition=wildwood] .theme-environment img{object-position:78% 35%;}
+html[data-composition=wildwood] .theme-foreground{width:110px;left:0;top:0;bottom:0;mask-image:linear-gradient(90deg,#000 20%,transparent);}
+html[data-composition=wildwood] .theme-foreground img{height:100%;width:110px;object-fit:none;object-position:0 -120px;}
+html[data-composition=wildwood] .theme-illumination{background:linear-gradient(145deg,transparent 10%,#b8e6ae26 26%,transparent 37%,#d5e8b61c 45%,transparent 55%);clip-path:polygon(20% 0,65% 0,85% 100%,0 100%);}
+/* Correct V2.1's inherited scene height: square foreground stays square, never stretched. */
+.artful-journey[data-composition=observatory] .journey-foreground{height:auto!important;aspect-ratio:1;object-fit:contain;}
+.artful-journey[data-composition=sanctuary] .journey-window,.artful-journey[data-composition=observatory] .journey-window{width:45%;height:105%;top:-3%;}
+.artful-journey[data-composition=sanctuary] .journey-window{right:2%;}
+.artful-journey[data-composition=observatory] .journey-window{left:6%;}
+.artful-journey:not([data-composition=legacy]) .journey-window .media img{object-fit:contain;}
+.round-restoration{width:100%;max-width:500px;margin:auto;text-align:center;}
+.round-restoration h3{margin:8px 0;}
+.round-restoration-art .media{margin:0;}
+.round-restoration-art img{width:100%;height:auto;max-height:620px;object-fit:contain;border:0;mask-image:linear-gradient(#000 84%,transparent);}
+.round-restoration-art figcaption{font-size:11px;}
+.round-restoration .fineprint{font-size:11px;line-height:1.5;}
+.grand-example,.other-gameplay{margin-top:18px;}
+.grand-example summary,.other-gameplay summary{min-height:48px;cursor:pointer;font-size:13px;color:var(--theme-accent);}
+.selected-gameplay img{width:100%;height:auto;max-height:560px;object-fit:contain;}
+.selected-gameplay figcaption{font-size:12px;text-align:center;}
+.selected-gameplay{margin:0;}
+.other-gameplay .gameplay-detail,.other-gameplay .setting-sample{display:none;}
+.featured-order-note{font-size:12px;margin-bottom:20px;}
+@media(max-width:1050px) and (min-width:761px){.desktop-nav{gap:10px;font-size:12px}.chapel-options{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){
+ .chapel-control{height:58px;background:var(--theme-background);z-index:30;}
+ .chapel-trigger{inset:5px 16px auto auto;min-height:48px;padding:5px 13px;font-size:12px;}
+ .chapel-trigger small{display:inline;margin-left:9px;}
+ .chapel-trigger-jewel{font-size:23px;}
+ .chapel-picker{padding:17px 14px;max-height:calc(100dvh - 20px);width:calc(100vw - 20px);}
+ .chapel-options{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;}
+ .chapel-options button{display:block;min-height:164px;padding:10px 7px;font-size:20px;text-align:center;}
+ .chapel-options button img{width:100%;height:80px;object-fit:contain;margin:auto auto 7px;}
+ .chapel-options small{font-size:9px;}
+ .picker-heading h2{font-size:30px;}.picker-heading .eyebrow{font-size:9px;}.picker-note{font-size:11px;}
+ .picker-heading button{font-size:11px;padding:5px;white-space:nowrap;}
+ html[data-chapel] body[data-page=home] .cinematic-hero{height:670px;min-height:0;max-height:none;}
+ html[data-chapel] body[data-page=home] .cinematic-hero .hero-copy{padding:0 24px 55px;justify-content:flex-end;}
+ html[data-chapel] body[data-page=home] .cinematic-hero .hero-copy h1{font-size:clamp(4.6rem,20vw,5.4rem);line-height:.9;max-width:280px;}
+ html[data-chapel] body[data-page=home] .cinematic-hero::after{background:linear-gradient(0deg,var(--theme-background) 0%,color-mix(in srgb,var(--theme-background) 93%,transparent) 33%,transparent 85%),linear-gradient(90deg,color-mix(in srgb,var(--theme-background) 55%,transparent),transparent);}
+ html[data-composition=observatory] .theme-round{width:115%;left:-56%;top:-26%;transform:rotate(13deg);mask-image:linear-gradient(#000 40%,transparent 85%);}
+ html[data-composition=observatory] .theme-jewel{width:105%;right:-34%;top:-13%;}
+ html[data-composition=observatory] .theme-foreground{width:60%;left:-40%;bottom:10%;}
+ html[data-composition=sanctuary] .theme-round{width:100%;right:-34%;top:-17%;mask-image:linear-gradient(#000 40%,transparent 92%);}
+ html[data-composition=sanctuary] .theme-jewel{width:75%;right:-17%;top:4%;transform:rotate(-7deg);}
+ html[data-composition=sanctuary] .theme-environment img{object-position:68% 30%;}
+ html[data-composition=sanctuary] .hero-copy h1{max-width:270px;}
+ html[data-composition=wildwood] .theme-round{width:134%;left:4%;top:-19%;mask-image:radial-gradient(ellipse 70% 60% at 46% 36%,#000 43%,transparent 95%);}
+ html[data-composition=wildwood] .theme-foreground{width:75px;}
+ html[data-composition=wildwood] .theme-foreground img{width:75px;object-position:0 -120px;}
+ .artful-journey[data-composition=sanctuary] .journey-window{width:83%;height:78%;top:-7%;right:-10%;}
+ .artful-journey[data-composition=observatory] .journey-window{width:85%;height:78%;left:-10%;top:-7%;}
+ .artful-journey[data-composition=observatory] .journey-foreground{height:auto!important;aspect-ratio:1;}
+ .selected-gameplay img{max-height:520px;}.round-restoration-art img{max-height:520px;}
+}
+@media(prefers-reduced-motion:reduce){html[data-chapel] *{scroll-behavior:auto!important;}}
+
+html[data-chapel] .page-intro::before{background-image:var(--theme-page-image);opacity:.22;}
+html[data-composition=sanctuary] .page-intro::before{background-position:75% 35%;}
+html[data-composition=observatory] .page-intro::before{background-position:15% 20%;mask-image:linear-gradient(120deg,#000,transparent 88%);}
+html[data-composition=wildwood] .page-intro::before{background-position:80% 30%;mask-image:linear-gradient(135deg,#000,transparent 85%);}
+
+.nojs-hero-window{position:absolute;right:0;top:0;width:min(65vw,600px);height:auto;opacity:.7;}
+/* Feather the original architectural edges into the scene; never expose a rectangular tile. */
+html[data-composition=sanctuary] .theme-round{mask-image:radial-gradient(ellipse 80% 80% at 50% 33%,#000 42%,transparent 90%);}
+
+.chapel-trigger-jewel{position:relative;display:block;width:33px;height:33px;flex:0 0 33px;}
+.chapel-trigger-jewel img{position:absolute;max-width:none;object-fit:contain;}
+.chapel-trigger-jewel [data-theme-control-window]{inset:0;width:100%;height:100%;}
+.chapel-trigger-jewel img[hidden]{display:none;}
+
+.theme-jewel [data-theme-layer=gem]{left:var(--hero-gem-x);top:var(--hero-gem-y);width:var(--hero-gem-w);height:var(--hero-gem-h);}
+.theme-jewel [data-theme-layer=frame]{left:var(--hero-frame-x);top:var(--hero-frame-y);width:var(--hero-frame-w);height:var(--hero-frame-h);}
+.chapel-trigger-jewel [data-theme-control-gem]{left:var(--hero-gem-x);top:var(--hero-gem-y);width:var(--hero-gem-w);height:var(--hero-gem-h);}
+.chapel-trigger-jewel [data-theme-control-frame]{left:var(--hero-frame-x);top:var(--hero-frame-y);width:var(--hero-frame-w);height:var(--hero-frame-h);}
+.chapel-trigger{max-width:calc(100vw - 32px);}
+.chapel-trigger small{min-width:19ch;}
+@media(max-width:760px){.chapel-trigger small{display:inline-block;}}
+
+/* The delivered native Overgrown pair is a distinct foreground object, never a substitute chapel jewel. */
+html[data-composition=wildwood] .theme-jewel{width:32vw;right:2%;top:49%;transform:rotate(6deg);}
+@media(max-width:760px){html[data-composition=wildwood] .theme-jewel{width:54vw;right:-10%;top:17%;transform:rotate(7deg);}}

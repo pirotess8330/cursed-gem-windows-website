@@ -81,7 +81,8 @@ const siteBase =
             (route.replaceAll("/", "-") || "home") +
             "-" +
             width +
-            ".png",
+            ".jpg",
+          type:"jpeg",quality:90,
           fullPage: true,
         });
     }
@@ -104,7 +105,7 @@ const siteBase =
         .filter({ hasText: "Gameplay", exact: true })
         .click();
       report.interactions.push({
-        mobileNavigation: page.url().endsWith("/gameplay/"),
+        mobileNavigation: new URL(page.url()).pathname.endsWith("/gameplay/") && new URL(page.url()).searchParams.get("chapel") === "moonlit-cathedral",
       });
     }
     if (width === 390) {
@@ -149,7 +150,7 @@ const siteBase =
         report.interactions.push({ authenticPreviewCombinations: gc * fc });
         await page
           .locator("[data-customization]")
-          .screenshot({ path: out + "/look-preview-moonlit-390.png" });
+          .screenshot({ path: out + "/look-preview-moonlit-390.jpg",type:"jpeg",quality:90 });
       }
     }
     if (width === 1440) {
@@ -159,12 +160,12 @@ const siteBase =
       await page.locator("[data-lightbox]:visible").first().click();
       report.interactions.push({
         filterCount: visible,
-        dialogOpen: await page.locator("dialog").isVisible(),
+        dialogOpen: await page.locator("dialog.lightbox").isVisible(),
       });
       await page.keyboard.press("ArrowRight");
       await page.keyboard.press("Escape");
       report.interactions.push({
-        escapeClosed: !(await page.locator("dialog").isVisible()),
+        escapeClosed: !(await page.locator("dialog.lightbox").isVisible()),
         focusReturned:
           (await page.locator("[data-lightbox]:focus").count()) === 1,
       });
@@ -252,11 +253,12 @@ const siteBase =
   assert.equal(await staticPage.locator(".chapel-card").count(), 9);
   report.interactions.push({ nineChapelsWithoutJavaScript: true });
   await noJs.close();
+  fs.writeFileSync(out + "/qa.json", JSON.stringify(report, null, 2));
   for (const result of report.interactions)
     for (const value of Object.values(result))
       assert(
         value === true || (typeof value === "number" && value > 0),
-        "Interaction assertion failed",
+        "Interaction assertion failed: "+JSON.stringify(result),
       );
   await browser.close();
   fs.writeFileSync(out + "/qa.json", JSON.stringify(report, null, 2));

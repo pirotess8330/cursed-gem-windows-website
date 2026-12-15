@@ -20,7 +20,7 @@ document.querySelectorAll<HTMLElement>("[data-gallery]").forEach((root) => {
   let current = 0;
   let trigger: HTMLElement | null = null;
   const visible = () =>
-    links.filter(
+    [...root.querySelectorAll<HTMLAnchorElement>("[data-lightbox]")].filter(
       (link) => !link.closest<HTMLElement>("[data-category]")?.hidden,
     );
   const show = (link: HTMLAnchorElement) => {
@@ -85,7 +85,13 @@ document.querySelectorAll<HTMLElement>("[data-gallery]").forEach((root) => {
 document
   .querySelectorAll<HTMLElement>("[data-customization]")
   .forEach((root) => {
-    const update = () => {
+    const update = (event?:Event) => {
+      if(root.dataset.featuredPair==='true'){
+       if(!event)return;
+       root.querySelectorAll<HTMLSelectElement>('select[data-layer]').forEach(s=>{if(s.selectedOptions[0]?.dataset.featuredPair)s.selectedIndex=0;s.querySelectorAll('option[data-featured-pair]').forEach(o=>o.remove());});
+       delete root.dataset.featuredPair;
+      }
+      const renderNow=!root.hasAttribute("data-defer-look")||root.dataset.lookReady==="true";
       const gem = root.querySelector<HTMLSelectElement>(
         'select[data-layer="gemstone"]',
       )?.selectedOptions[0];
@@ -102,7 +108,7 @@ document
         [gem, gemImage],
         [frame, frameImage],
       ] as const) {
-        if (option?.dataset.src && image) {
+        if (option?.dataset.src && image && renderNow) {
           if (option.dataset.sources) image.srcset=option.dataset.sources; else image.removeAttribute("srcset");
           image.src = option.dataset.src;
           image.alt = option.textContent || "Selected component";
@@ -143,6 +149,7 @@ document
       const select=root.querySelector<HTMLSelectElement>(`select[data-layer="${b.dataset.visualChoice}"]`);
       if(select){select.selectedIndex=Number(b.dataset.choiceIndex);select.dispatchEvent(new Event('change',{bubbles:true}));}
     }));
+    if(root.hasAttribute('data-defer-look')&&'IntersectionObserver' in window){const observe=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){root.dataset.lookReady='true';update();observe.disconnect()}},{rootMargin:'150px'});observe.observe(root)}else if(root.hasAttribute('data-defer-look'))root.dataset.lookReady='true';
     update();
   });
 
@@ -237,15 +244,15 @@ document.querySelectorAll<HTMLElement>("[data-chapel-journey]").forEach(root=>{
     root.style.cssText=(data.theme||"")+`;--light-origin:${data.origin||'50% 50%'}`;
     root.dataset.composition=data.composition||'legacy';
     const foreground=root.querySelector<HTMLImageElement>('[data-journey-foreground]');
-    if(foreground){foreground.hidden=!data.foreground;if(data.foreground)foreground.src=data.foreground;}
+    if(foreground){foreground.hidden=!data.foreground;if(window.ggwTheme?.imageWhenNear)window.ggwTheme.imageWhenNear(foreground,data.foreground?{src:data.foreground,width:512,height:512}:null);else if(data.foreground)foreground.src=data.foreground;}
     const artCaption=root.querySelector('[data-journey-caption]');if(artCaption)artCaption.textContent=data.caption||'';
     root.querySelectorAll("[data-chapel-choice]").forEach(b=>b.setAttribute("aria-pressed",String(b===button)));
     const image=root.querySelector<HTMLImageElement>(".journey-window img");
     const environment=root.querySelector<HTMLImageElement>("[data-journey-environment]");
-    if(image&&data.window){if(data.windowSizes)image.sizes=data.windowSizes;if(data.windowSources){image.srcset=data.windowSources;}else{image.removeAttribute("srcset");}image.src=data.window;image.alt=data.caption||`${data.name} restored chapter 1 window.`;image.width=Number(data.windowWidth);image.height=Number(data.windowHeight);}
-    if(environment&&data.environment)environment.src=data.environment;
+    if(image&&data.window){if(data.windowSizes)image.sizes=data.windowSizes;if(!window.ggwTheme?.imageWhenNear){if(data.windowSources){image.srcset=data.windowSources;}else{image.removeAttribute("srcset");}}if(window.ggwTheme?.imageWhenNear)window.ggwTheme.imageWhenNear(image,{src:data.window,srcset:data.windowSources,sizes:data.windowSizes,width:Number(data.windowWidth),height:Number(data.windowHeight)});else image.src=data.window;image.alt=data.caption||`${data.name} restored chapter 1 window.`;image.width=Number(data.windowWidth);image.height=Number(data.windowHeight);}
+    if(environment&&data.environment){if(window.ggwTheme?.imageWhenNear)window.ggwTheme.imageWhenNear(environment,{src:data.environment,width:800,height:450});else environment.src=data.environment;}
     const title=root.querySelector("[data-journey-title]"),description=root.querySelector("[data-journey-description]"),access=root.querySelector("[data-journey-access]"),link=root.querySelector<HTMLAnchorElement>("[data-journey-link]");
-    if(title)title.textContent=data.name||"";if(description)description.textContent=data.description||"";if(access)access.textContent=data.access||"";if(link&&data.path)link.href=data.path;
+    if(title)title.textContent=data.name||"";if(description)description.textContent=data.description||"";if(access)access.textContent=data.access||"";if(link&&data.path)link.href=data.path;window.ggwTheme?.updateLinks?.();
   }));
 });
 

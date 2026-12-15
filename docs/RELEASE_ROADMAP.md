@@ -184,3 +184,11 @@ V2 acceptance evidence: check/review/root-production/project-base static suites 
 ## December 15 — V2.1 focused artistic candidate
 
 Review branch `review/gothic-luxury-v21` refines only two alternative homepage heroes, three representative chapel scenes and the homepage atelier. Preserve V2 elsewhere; do not propagate this artistic language before owner selection/approval. No deployment, workflow dispatch or game/marketing changes. Private screenshots and performance evidence are in `/workspace/artifacts/ggw-v21/`; final Drive review and source revision are recorded in the existing handoff. Required next milestone: owner compares A/B and approves the scene/atelier direction; then separately authorize wider application/publication. Existing production and release facts remain unchanged.
+
+## December 15 — V3 phased chapel experience
+
+Phase 1 implemented on `review/choose-your-chapel-v3`: one persistent/query-aware controller, accessible illustrated selector, Moonlit default, distinct Abbey/Moonlit/Overgrown compositions, first-round artwork corrections, ordering/featured media, preserved atelier manual choices and release/route safeguards. Existing public game website is unchanged. Missing approved Overgrown layers/round before-pairs are explicitly disclosed; no assets or progression rules invented.
+
+Next: review the actual three-theme desktop/mobile captures and continuous scrolls; obtain owner artistic approval before enabling/extending the remaining six website themes. Coordinate full-resolution originals/chapel ID mapping with GameCodex, and approved master HTML/message-purpose copy with Marketing. Central asset-only deployment is separate; do not deploy this game candidate, publish a portfolio case study or activate emails under that authorization.
+
+Native library acceptance supersedes the earlier missing Overgrown-layer dependency. The three review themes now use actual isolated standard windows and the authentic Overgrown paired default. All nine upstream game/website IDs are verified; larger376px environments/512px jewel sources do not exist in the current library. Round before captures and approved email master/purpose copy remain pending. Shared native-media-only4b8b61d is live; game/converter candidates remain private.

@@ -4,6 +4,9 @@ import displayFont from "../../public/assets/fonts/display.woff2?url";
 import italicFont from "../../public/assets/fonts/display-italic.woff2?url";
 import bodyFont from "../../public/assets/fonts/body.woff2?url";
 import "../styles/luxury.css";
+import "../styles/chapel-themes.css";
+import ThemeBootstrap from "../components/ThemeBootstrap.astro";
+import ChapelPicker from "../components/ChapelPicker.astro";
 import { chapels, chapelStyle } from "../data/chapels";
 import PlayBadge from "../components/PlayBadge.astro";
 import release from "../data/release.json";
@@ -86,6 +89,7 @@ const navigation = [
       href={url(favicon?.path || "assets/branding/favicon.png")}
     />
     <meta name="theme-color" content="#100c1d" />
+    <ThemeBootstrap />
     <link
       rel="preload"
       href={displayFont}
@@ -140,7 +144,7 @@ const navigation = [
       })}
     />
   </head>
-  <body data-review={String(review)} data-page={Astro.url.pathname.split("/").filter(Boolean).slice(-1)[0] || "home"} style={`--accent:${accent};${pageTheme}`}>
+  <body data-review={String(review)} data-page={Astro.url.pathname.slice(url().length).split("/").filter(Boolean).slice(-1)[0] || "home"} style={`--accent:${accent};${pageTheme}`}>
     <a class="skip" href="#main">
       Skip to content
     </a>
@@ -179,6 +183,7 @@ const navigation = [
         </div>
       </details>
     </header>
+    <ChapelPicker />
     <aside class="download-strip" aria-label="Get the Android game" hidden>
       <span class="download-title">Find your light.</span><PlayBadge />
     </aside>
@@ -198,6 +203,7 @@ const navigation = [
     </button>
     <script>
       import "../scripts/interactions";
+      import "../scripts/chapel-theme";
     </script>
   </body>
 </html>

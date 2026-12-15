@@ -3,11 +3,12 @@ import { chapels, chapelStyle } from "../data/chapels";
 import { url } from "../data/site";
 import Media from "./Media.astro";
 ---
-<div class="chapel-grid">
+<p class="featured-order-note" data-featured-order hidden>Featured chapel first for this website visit. Numbering preserves the canonical chapel catalogue order.</p>
+<div class="chapel-grid" data-chapel-catalogue>
   {chapels.map((c, i) => (
     <article class="chapel-card" data-chapel={c.slug} data-motif={c.motif} style={chapelStyle(c)}>
       <a href={url(`chapels/${c.slug}/`)}>
-        <div class="chapel-card-art"><Media sizes="(max-width:760px) 135px, 220px" id={`CHAPEL-${c.slug}-WINDOW`} /><span class="chapel-number" aria-hidden="true">{String(i+1).padStart(2,'0')}</span></div>
+        <div class="chapel-card-art"><Media sizes="(max-width:760px) 135px, 220px" id={`CHAPEL-${c.slug}-ROUND-V3`} /><span class="chapel-number" aria-hidden="true">{String(i+1).padStart(2,'0')}</span></div>
         <div class="card-copy"><p class="access-label">{c.access === "free" ? "Included · 30 levels" : "Premium · 6 levels free"}</p><h3>{c.name}</h3><p class="chapel-description">{c.description}</p><span class="chapel-enter">Enter this world <span class="link-arrow" aria-hidden="true"></span></span></div>
       </a>
     </article>
