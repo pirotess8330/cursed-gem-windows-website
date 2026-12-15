@@ -4996,11 +4996,11 @@
     "page": "chapels",
     "section": "first round restoration",
     "type": "image",
-    "filename": "round-production-v3-360.webp",
-    "path": "assets/game/chapels/astral-basilica/round-production-v3-360.webp",
-    "aspectRatio": "360:396",
-    "targetWidth": 360,
-    "targetHeight": 396,
+    "filename": "round-production-v3-488.webp",
+    "path": "assets/game/chapels/astral-basilica/round-production-v3-488.webp",
+    "aspectRatio": "488:537",
+    "targetWidth": 488,
+    "targetHeight": 537,
     "status": "provided",
     "source": "Approved production library v1",
     "alt": "Astral Basilica: The Dawn Rose, the first round restoration window.",
@@ -5014,6 +5014,10 @@
       {
         "path": "assets/game/chapels/astral-basilica/round-production-v3-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/chapels/astral-basilica/round-production-v3-488.webp",
+        "width": 488
       }
     ],
     "externalUrl": null,
@@ -5026,11 +5030,11 @@
     "page": "chapels",
     "section": "first round restoration",
     "type": "image",
-    "filename": "round-production-v3-360.webp",
-    "path": "assets/game/chapels/blooming-cloister/round-production-v3-360.webp",
-    "aspectRatio": "360:360",
-    "targetWidth": 360,
-    "targetHeight": 360,
+    "filename": "round-production-v3-475.webp",
+    "path": "assets/game/chapels/blooming-cloister/round-production-v3-475.webp",
+    "aspectRatio": "475:475",
+    "targetWidth": 475,
+    "targetHeight": 475,
     "status": "provided",
     "source": "Approved production library v1",
     "alt": "Blooming Cloister: The First Blossom, the first round restoration window.",
@@ -5044,6 +5048,10 @@
       {
         "path": "assets/game/chapels/blooming-cloister/round-production-v3-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/chapels/blooming-cloister/round-production-v3-475.webp",
+        "width": 475
       }
     ],
     "externalUrl": null,
@@ -5056,11 +5064,11 @@
     "page": "chapels",
     "section": "first round restoration",
     "type": "image",
-    "filename": "round-production-v3-360.webp",
-    "path": "assets/game/chapels/cathedral-of-cascades/round-production-v3-360.webp",
-    "aspectRatio": "360:396",
-    "targetWidth": 360,
-    "targetHeight": 396,
+    "filename": "round-production-v3-494.webp",
+    "path": "assets/game/chapels/cathedral-of-cascades/round-production-v3-494.webp",
+    "aspectRatio": "494:543",
+    "targetWidth": 494,
+    "targetHeight": 543,
     "status": "provided",
     "source": "Approved production library v1",
     "alt": "Cathedral of Cascades: The River Rose, the first round restoration window.",
@@ -5074,6 +5082,10 @@
       {
         "path": "assets/game/chapels/cathedral-of-cascades/round-production-v3-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/round-production-v3-494.webp",
+        "width": 494
       }
     ],
     "externalUrl": null,
@@ -5086,11 +5098,11 @@
     "page": "chapels",
     "section": "first round restoration",
     "type": "image",
-    "filename": "round-production-v3-360.webp",
-    "path": "assets/game/chapels/crimson-vespers/round-production-v3-360.webp",
-    "aspectRatio": "360:360",
-    "targetWidth": 360,
-    "targetHeight": 360,
+    "filename": "round-production-v3-960.webp",
+    "path": "assets/game/chapels/crimson-vespers/round-production-v3-960.webp",
+    "aspectRatio": "960:960",
+    "targetWidth": 960,
+    "targetHeight": 960,
     "status": "provided",
     "source": "Approved production library v1",
     "alt": "Crimson Vespers: The Crimson Eclipse, the first round restoration window.",
@@ -5104,6 +5116,14 @@
       {
         "path": "assets/game/chapels/crimson-vespers/round-production-v3-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/chapels/crimson-vespers/round-production-v3-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/game/chapels/crimson-vespers/round-production-v3-960.webp",
+        "width": 960
       }
     ],
     "externalUrl": null,
@@ -5116,11 +5136,11 @@
     "page": "chapels",
     "section": "first round restoration",
     "type": "image",
-    "filename": "round-production-v3-360.webp",
-    "path": "assets/game/chapels/emerald-abyss/round-production-v3-360.webp",
-    "aspectRatio": "360:396",
-    "targetWidth": 360,
-    "targetHeight": 396,
+    "filename": "round-production-v3-960.webp",
+    "path": "assets/game/chapels/emerald-abyss/round-production-v3-960.webp",
+    "aspectRatio": "960:1056",
+    "targetWidth": 960,
+    "targetHeight": 1056,
     "status": "provided",
     "source": "Approved production library v1",
     "alt": "Emerald Abyss: The Heartwood Oculus, the first round restoration window.",
@@ -5134,6 +5154,14 @@
       {
         "path": "assets/game/chapels/emerald-abyss/round-production-v3-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/chapels/emerald-abyss/round-production-v3-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/game/chapels/emerald-abyss/round-production-v3-960.webp",
+        "width": 960
       }
     ],
     "externalUrl": null,
@@ -5164,6 +5192,10 @@
       {
         "path": "assets/game/customization/garden-ornate-frame-production-v3.webp",
         "width": 512
+      },
+      {
+        "path": "assets/game/customization/garden-ornate-frame-production-v3-360.webp",
+        "width": 360
       }
     ],
     "externalUrl": null,
@@ -5194,6 +5226,10 @@
       {
         "path": "assets/game/customization/garden-ornate-gem-production-v3.webp",
         "width": 512
+      },
+      {
+        "path": "assets/game/customization/garden-ornate-gem-production-v3-360.webp",
+        "width": 360
       }
     ],
     "externalUrl": null,
@@ -5282,11 +5318,11 @@
     "page": "chapels",
     "section": "first round restoration",
     "type": "image",
-    "filename": "round-production-v3-360.webp",
-    "path": "assets/game/chapels/obsidian-organum/round-production-v3-360.webp",
-    "aspectRatio": "360:360",
-    "targetWidth": 360,
-    "targetHeight": 360,
+    "filename": "round-production-v3-960.webp",
+    "path": "assets/game/chapels/obsidian-organum/round-production-v3-960.webp",
+    "aspectRatio": "960:960",
+    "targetWidth": 960,
+    "targetHeight": 960,
     "status": "provided",
     "source": "Approved production library v1",
     "alt": "Obsidian Organum: The Synthetic Choir, the first round restoration window.",
@@ -5300,6 +5336,422 @@
       {
         "path": "assets/game/chapels/obsidian-organum/round-production-v3-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/chapels/obsidian-organum/round-production-v3-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/game/chapels/obsidian-organum/round-production-v3-960.webp",
+        "width": 960
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null
+  },
+  {
+    "id": "COMPONENT-blooming-ornate-gem-V3",
+    "aliases": [],
+    "page": "customization",
+    "section": "chapel featured look",
+    "type": "image",
+    "filename": "blooming-ornate-gem-production-v3.webp",
+    "path": "assets/game/customization/blooming-ornate-gem-production-v3.webp",
+    "aspectRatio": "1:1",
+    "targetWidth": 512,
+    "targetHeight": 512,
+    "status": "provided",
+    "source": "Approved production library v1",
+    "alt": "Blooming Cloister ornate gem, optional cosmetic artwork.",
+    "approval": "public-approved",
+    "notes": "Source-verified native 512px untrimmed game cell; proportional derivatives and original measured bounds.",
+    "variants": [
+      {
+        "path": "assets/game/customization/blooming-ornate-gem-production-v3-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/blooming-ornate-gem-production-v3-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/customization/blooming-ornate-gem-production-v3.webp",
+        "width": 512
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null
+  },
+  {
+    "id": "COMPONENT-blooming-ornate-frame-V3",
+    "aliases": [],
+    "page": "customization",
+    "section": "chapel featured look",
+    "type": "image",
+    "filename": "blooming-ornate-frame-production-v3.webp",
+    "path": "assets/game/customization/blooming-ornate-frame-production-v3.webp",
+    "aspectRatio": "1:1",
+    "targetWidth": 512,
+    "targetHeight": 512,
+    "status": "provided",
+    "source": "Approved production library v1",
+    "alt": "Blooming Cloister ornate frame, optional cosmetic artwork.",
+    "approval": "public-approved",
+    "notes": "Source-verified native 512px untrimmed game cell; proportional derivatives and original measured bounds.",
+    "variants": [
+      {
+        "path": "assets/game/customization/blooming-ornate-frame-production-v3-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/blooming-ornate-frame-production-v3-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/customization/blooming-ornate-frame-production-v3.webp",
+        "width": 512
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null
+  },
+  {
+    "id": "COMPONENT-crimson-ornate-gem-V3",
+    "aliases": [],
+    "page": "customization",
+    "section": "chapel featured look",
+    "type": "image",
+    "filename": "crimson-ornate-gem-production-v3.webp",
+    "path": "assets/game/customization/crimson-ornate-gem-production-v3.webp",
+    "aspectRatio": "1:1",
+    "targetWidth": 512,
+    "targetHeight": 512,
+    "status": "provided",
+    "source": "Approved production library v1",
+    "alt": "Crimson Vespers ornate gem, optional cosmetic artwork.",
+    "approval": "public-approved",
+    "notes": "Source-verified native 512px untrimmed game cell; proportional derivatives and original measured bounds.",
+    "variants": [
+      {
+        "path": "assets/game/customization/crimson-ornate-gem-production-v3-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/crimson-ornate-gem-production-v3-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/customization/crimson-ornate-gem-production-v3.webp",
+        "width": 512
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null
+  },
+  {
+    "id": "COMPONENT-crimson-ornate-frame-V3",
+    "aliases": [],
+    "page": "customization",
+    "section": "chapel featured look",
+    "type": "image",
+    "filename": "crimson-ornate-frame-production-v3.webp",
+    "path": "assets/game/customization/crimson-ornate-frame-production-v3.webp",
+    "aspectRatio": "1:1",
+    "targetWidth": 512,
+    "targetHeight": 512,
+    "status": "provided",
+    "source": "Approved production library v1",
+    "alt": "Crimson Vespers ornate frame, optional cosmetic artwork.",
+    "approval": "public-approved",
+    "notes": "Source-verified native 512px untrimmed game cell; proportional derivatives and original measured bounds.",
+    "variants": [
+      {
+        "path": "assets/game/customization/crimson-ornate-frame-production-v3-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/crimson-ornate-frame-production-v3-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/customization/crimson-ornate-frame-production-v3.webp",
+        "width": 512
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null
+  },
+  {
+    "id": "COMPONENT-organum-ornate-gem-V3",
+    "aliases": [],
+    "page": "customization",
+    "section": "chapel featured look",
+    "type": "image",
+    "filename": "organum-ornate-gem-production-v3.webp",
+    "path": "assets/game/customization/organum-ornate-gem-production-v3.webp",
+    "aspectRatio": "1:1",
+    "targetWidth": 512,
+    "targetHeight": 512,
+    "status": "provided",
+    "source": "Approved production library v1",
+    "alt": "Obsidian Organum ornate gem, optional cosmetic artwork.",
+    "approval": "public-approved",
+    "notes": "Source-verified native 512px untrimmed game cell; proportional derivatives and original measured bounds.",
+    "variants": [
+      {
+        "path": "assets/game/customization/organum-ornate-gem-production-v3-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/organum-ornate-gem-production-v3-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/customization/organum-ornate-gem-production-v3.webp",
+        "width": 512
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null
+  },
+  {
+    "id": "COMPONENT-organum-ornate-frame-V3",
+    "aliases": [],
+    "page": "customization",
+    "section": "chapel featured look",
+    "type": "image",
+    "filename": "organum-ornate-frame-production-v3.webp",
+    "path": "assets/game/customization/organum-ornate-frame-production-v3.webp",
+    "aspectRatio": "1:1",
+    "targetWidth": 512,
+    "targetHeight": 512,
+    "status": "provided",
+    "source": "Approved production library v1",
+    "alt": "Obsidian Organum ornate frame, optional cosmetic artwork.",
+    "approval": "public-approved",
+    "notes": "Source-verified native 512px untrimmed game cell; proportional derivatives and original measured bounds.",
+    "variants": [
+      {
+        "path": "assets/game/customization/organum-ornate-frame-production-v3-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/organum-ornate-frame-production-v3-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/customization/organum-ornate-frame-production-v3.webp",
+        "width": 512
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null
+  },
+  {
+    "id": "COMPONENT-emerald-ornate-gem-V3",
+    "aliases": [],
+    "page": "customization",
+    "section": "chapel featured look",
+    "type": "image",
+    "filename": "emerald-ornate-gem-production-v3.webp",
+    "path": "assets/game/customization/emerald-ornate-gem-production-v3.webp",
+    "aspectRatio": "1:1",
+    "targetWidth": 512,
+    "targetHeight": 512,
+    "status": "provided",
+    "source": "Approved production library v1",
+    "alt": "Emerald Abyss ornate gem, optional cosmetic artwork.",
+    "approval": "public-approved",
+    "notes": "Source-verified native 512px untrimmed game cell; proportional derivatives and original measured bounds.",
+    "variants": [
+      {
+        "path": "assets/game/customization/emerald-ornate-gem-production-v3-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/emerald-ornate-gem-production-v3-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/customization/emerald-ornate-gem-production-v3.webp",
+        "width": 512
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null
+  },
+  {
+    "id": "COMPONENT-emerald-ornate-frame-V3",
+    "aliases": [],
+    "page": "customization",
+    "section": "chapel featured look",
+    "type": "image",
+    "filename": "emerald-ornate-frame-production-v3.webp",
+    "path": "assets/game/customization/emerald-ornate-frame-production-v3.webp",
+    "aspectRatio": "1:1",
+    "targetWidth": 512,
+    "targetHeight": 512,
+    "status": "provided",
+    "source": "Approved production library v1",
+    "alt": "Emerald Abyss ornate frame, optional cosmetic artwork.",
+    "approval": "public-approved",
+    "notes": "Source-verified native 512px untrimmed game cell; proportional derivatives and original measured bounds.",
+    "variants": [
+      {
+        "path": "assets/game/customization/emerald-ornate-frame-production-v3-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/emerald-ornate-frame-production-v3-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/customization/emerald-ornate-frame-production-v3.webp",
+        "width": 512
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null
+  },
+  {
+    "id": "COMPONENT-astral-ornate-gem-V3",
+    "aliases": [],
+    "page": "customization",
+    "section": "chapel featured look",
+    "type": "image",
+    "filename": "astral-ornate-gem-production-v3.webp",
+    "path": "assets/game/customization/astral-ornate-gem-production-v3.webp",
+    "aspectRatio": "1:1",
+    "targetWidth": 512,
+    "targetHeight": 512,
+    "status": "provided",
+    "source": "Approved production library v1",
+    "alt": "Astral Basilica ornate gem, optional cosmetic artwork.",
+    "approval": "public-approved",
+    "notes": "Source-verified native 512px untrimmed game cell; proportional derivatives and original measured bounds.",
+    "variants": [
+      {
+        "path": "assets/game/customization/astral-ornate-gem-production-v3-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/astral-ornate-gem-production-v3-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/customization/astral-ornate-gem-production-v3.webp",
+        "width": 512
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null
+  },
+  {
+    "id": "COMPONENT-astral-ornate-frame-V3",
+    "aliases": [],
+    "page": "customization",
+    "section": "chapel featured look",
+    "type": "image",
+    "filename": "astral-ornate-frame-production-v3.webp",
+    "path": "assets/game/customization/astral-ornate-frame-production-v3.webp",
+    "aspectRatio": "1:1",
+    "targetWidth": 512,
+    "targetHeight": 512,
+    "status": "provided",
+    "source": "Approved production library v1",
+    "alt": "Astral Basilica ornate frame, optional cosmetic artwork.",
+    "approval": "public-approved",
+    "notes": "Source-verified native 512px untrimmed game cell; proportional derivatives and original measured bounds.",
+    "variants": [
+      {
+        "path": "assets/game/customization/astral-ornate-frame-production-v3-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/astral-ornate-frame-production-v3-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/customization/astral-ornate-frame-production-v3.webp",
+        "width": 512
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null
+  },
+  {
+    "id": "COMPONENT-cascade-ornate-gem-V3",
+    "aliases": [],
+    "page": "customization",
+    "section": "chapel featured look",
+    "type": "image",
+    "filename": "cascade-ornate-gem-production-v3.webp",
+    "path": "assets/game/customization/cascade-ornate-gem-production-v3.webp",
+    "aspectRatio": "1:1",
+    "targetWidth": 512,
+    "targetHeight": 512,
+    "status": "provided",
+    "source": "Approved production library v1",
+    "alt": "Cathedral of Cascades ornate gem, optional cosmetic artwork.",
+    "approval": "public-approved",
+    "notes": "Source-verified native 512px untrimmed game cell; proportional derivatives and original measured bounds.",
+    "variants": [
+      {
+        "path": "assets/game/customization/cascade-ornate-gem-production-v3-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/cascade-ornate-gem-production-v3-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/customization/cascade-ornate-gem-production-v3.webp",
+        "width": 512
+      }
+    ],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null
+  },
+  {
+    "id": "COMPONENT-cascade-ornate-frame-V3",
+    "aliases": [],
+    "page": "customization",
+    "section": "chapel featured look",
+    "type": "image",
+    "filename": "cascade-ornate-frame-production-v3.webp",
+    "path": "assets/game/customization/cascade-ornate-frame-production-v3.webp",
+    "aspectRatio": "1:1",
+    "targetWidth": 512,
+    "targetHeight": 512,
+    "status": "provided",
+    "source": "Approved production library v1",
+    "alt": "Cathedral of Cascades ornate frame, optional cosmetic artwork.",
+    "approval": "public-approved",
+    "notes": "Source-verified native 512px untrimmed game cell; proportional derivatives and original measured bounds.",
+    "variants": [
+      {
+        "path": "assets/game/customization/cascade-ornate-frame-production-v3-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/cascade-ornate-frame-production-v3-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/game/customization/cascade-ornate-frame-production-v3.webp",
+        "width": 512
       }
     ],
     "externalUrl": null,

@@ -1,4 +1,4 @@
-/* V3: one page system, three art-directed environments. Source artwork is never recolored. */
+/* V3: one page system, nine art-directed environments. Source artwork is never recolored. */
 html[data-chapel] {background:var(--theme-background);color:var(--theme-text);color-scheme:dark;}
 html[data-chapel] body {--ink:var(--theme-background);--paper:var(--theme-text);--muted:var(--theme-muted);--accent:var(--theme-accent)!important;--metal:var(--theme-accent)!important;--chapel-bg:var(--theme-background)!important;--line:color-mix(in srgb,var(--theme-accent) 30%,transparent);color:var(--theme-text);background:linear-gradient(120deg,color-mix(in srgb,var(--theme-accent) 6%,var(--theme-background)),var(--theme-background) 65%);}
 html[data-chapel] :is(.site-header,.site-footer,.mobile-menu-panel,.download-strip,.return-top){background:linear-gradient(145deg,color-mix(in srgb,var(--theme-accent) 10%,var(--theme-background)),var(--theme-background));border-color:var(--line);}
@@ -55,10 +55,10 @@ html[data-composition=observatory] .theme-foreground{width:38%;aspect-ratio:1;le
 html[data-composition=observatory] .theme-illumination{background:linear-gradient(132deg,transparent 15%,#b9ddff28 24%,transparent 46%);clip-path:polygon(0 0,28% 0,78% 100%,12% 100%);}
 /* Abbey: amber jewel low in the foreground; tall right-hand sanctuary and round glass. */
 html[data-composition=sanctuary] .theme-round{width:44%;right:1%;top:-19%;mask-image:linear-gradient(0deg,transparent,#000 42%);}
-html[data-composition=sanctuary] .theme-jewel{width:41vw;right:5%;top:31%;transform:rotate(-7deg);}
+html[data-composition=sanctuary] .theme-jewel{width:41vw;right:5%;top:31%;transform:none;}
 html[data-composition=sanctuary] .theme-environment img{object-position:77% 45%;}
 html[data-composition=sanctuary] .theme-illumination{background:linear-gradient(115deg,transparent 45%,#ffcb7b33 60%,transparent 76%);clip-path:polygon(90% 0,100% 0,60% 100%,10% 100%);}
-/* Overgrown: no substitute jewel. The authentic floral glass and near foliage form the focal object. */
+/* Overgrown: authentic floral glass, native ornate setting and near foliage. */
 html[data-composition=wildwood] .theme-round{width:72%;left:35%;top:-21%;mask-image:radial-gradient(ellipse 65% 70% at 35% 40%,#000 45%,transparent 91%);}
 html[data-composition=wildwood] .theme-environment img{object-position:78% 35%;}
 html[data-composition=wildwood] .theme-foreground{width:110px;left:0;top:0;bottom:0;mask-image:linear-gradient(90deg,#000 20%,transparent);}
@@ -104,7 +104,7 @@ html[data-composition=wildwood] .theme-illumination{background:linear-gradient(1
  html[data-composition=observatory] .theme-jewel{width:105%;right:-34%;top:-13%;}
  html[data-composition=observatory] .theme-foreground{width:60%;left:-40%;bottom:10%;}
  html[data-composition=sanctuary] .theme-round{width:100%;right:-34%;top:-17%;mask-image:linear-gradient(#000 40%,transparent 92%);}
- html[data-composition=sanctuary] .theme-jewel{width:75%;right:-17%;top:4%;transform:rotate(-7deg);}
+ html[data-composition=sanctuary] .theme-jewel{width:75%;right:-17%;top:4%;transform:none;}
  html[data-composition=sanctuary] .theme-environment img{object-position:68% 30%;}
  html[data-composition=sanctuary] .hero-copy h1{max-width:270px;}
  html[data-composition=wildwood] .theme-round{width:134%;left:4%;top:-19%;mask-image:radial-gradient(ellipse 70% 60% at 46% 36%,#000 43%,transparent 95%);}
@@ -140,5 +140,74 @@ html[data-composition=sanctuary] .theme-round{mask-image:radial-gradient(ellipse
 @media(max-width:760px){.chapel-trigger small{display:inline-block;}}
 
 /* The delivered native Overgrown pair is a distinct foreground object, never a substitute chapel jewel. */
-html[data-composition=wildwood] .theme-jewel{width:32vw;right:2%;top:49%;transform:rotate(6deg);}
-@media(max-width:760px){html[data-composition=wildwood] .theme-jewel{width:54vw;right:-10%;top:17%;transform:rotate(7deg);}}
+html[data-composition=wildwood] .theme-jewel{width:32vw;right:2%;top:49%;transform:none;}
+@media(max-width:760px){html[data-composition=wildwood] .theme-jewel{width:54vw;right:-10%;top:17%;transform:none;}}
+
+/* Six additional worlds use their native round glass and matched ornate layers.
+   Primary jewels remain upright: geometry comes from the original measured cells. */
+html[data-composition=rose-arbour] .theme-round{width:61%;right:-13%;top:19%;mask-image:radial-gradient(ellipse at 45% 40%,#000 46%,transparent 80%);}
+html[data-composition=rose-arbour] .theme-jewel{width:40vw;right:8%;top:3%;}
+html[data-composition=rose-arbour] .theme-environment{opacity:.68;}
+html[data-composition=rose-arbour] .theme-environment img{object-position:84% 30%;}
+html[data-composition=rose-arbour] .theme-illumination{background:linear-gradient(155deg,transparent 40%,#edb7cf24 49%,transparent 65%);clip-path:polygon(70% 0,100% 0,90% 100%,8% 100%);}
+html[data-composition=ruby-vault] .theme-round{width:43%;right:31%;top:-22%;mask-image:linear-gradient(#000 45%,transparent 89%);}
+html[data-composition=ruby-vault] .theme-jewel{width:58vw;right:-17%;top:19%;}
+html[data-composition=ruby-vault] .theme-environment{opacity:.72;}
+html[data-composition=ruby-vault] .theme-environment img{object-position:65% 65%;}
+html[data-composition=ruby-vault] .theme-illumination{background:linear-gradient(170deg,transparent 24%,#eea46635 33%,transparent 49%);clip-path:polygon(32% 0,70% 0,100% 100%,83% 100%);}
+html[data-composition=black-organ] .theme-round{width:34%;right:34%;top:44%;opacity:.75;mask-image:linear-gradient(#000 40%,transparent 88%);}
+html[data-composition=black-organ] .theme-jewel{width:54vw;right:-6%;top:-14%;filter:drop-shadow(0 18px 20px #000b);}
+html[data-composition=black-organ] .theme-environment{opacity:.65;}
+html[data-composition=black-organ] .theme-environment img{object-position:65% 0;}
+html[data-composition=black-organ] .theme-illumination{background:linear-gradient(90deg,transparent 55%,#92e8e919 57%,transparent 60%,transparent 75%,#92e8e924 76%,transparent 79%);clip-path:polygon(40% 0,95% 0,80% 100%,20% 100%);}
+html[data-composition=root-sanctum] .theme-round{width:49%;right:24%;top:-12%;mask-image:radial-gradient(ellipse at 45% 45%,#000 43%,transparent 80%);}
+html[data-composition=root-sanctum] .theme-jewel{width:50vw;right:-14%;top:16%;}
+html[data-composition=root-sanctum] .theme-environment{opacity:.8;}
+html[data-composition=root-sanctum] .theme-environment img{object-position:66% 62%;}
+html[data-composition=root-sanctum] .theme-illumination{background:linear-gradient(25deg,transparent 25%,#9ee3bb20 40%,transparent 58%);clip-path:polygon(0 65%,100% 10%,100% 80%,20% 100%);}
+html[data-composition=opal-dawn] .theme-round{width:60%;right:-15%;top:-40%;opacity:.87;mask-image:linear-gradient(#000 55%,transparent 91%);}
+html[data-composition=opal-dawn] .theme-jewel{width:42vw;right:11%;top:20%;filter:drop-shadow(-18px 20px 28px #090b2355);}
+html[data-composition=opal-dawn] .theme-environment{opacity:.7;}
+html[data-composition=opal-dawn] .theme-environment img{object-position:70% 14%;}
+html[data-composition=opal-dawn] .theme-illumination{background:linear-gradient(118deg,transparent 40%,#dcd3ff24 51%,transparent 73%);clip-path:polygon(88% 0,100% 0,82% 100%,30% 100%);}
+html[data-composition=silver-current] .theme-round{width:48%;right:1%;top:-15%;mask-image:linear-gradient(#000 42%,transparent 90%);}
+html[data-composition=silver-current] .theme-jewel{width:43vw;right:17%;top:29%;}
+html[data-composition=silver-current] .theme-environment{opacity:.82;}
+html[data-composition=silver-current] .theme-environment img{object-position:68% 40%;}
+html[data-composition=silver-current] .theme-illumination{background:linear-gradient(92deg,transparent 64%,#a6e8f326 69%,transparent 74%,#c9eeff14 80%,transparent 86%);clip-path:polygon(55% 0,100% 0,90% 100%,46% 100%);}
+
+/* The same environmental identities carry through local browsing and page introductions. */
+:is(html,.artful-journey)[data-composition=rose-arbour]{--world-window-w:56%;--world-window-x:44%;--world-window-y:-16%;--world-window-h:115%;--world-copy-x:7%;--world-copy-y:30%;--world-environment-x:82%;--world-scrim:linear-gradient(90deg,#231020ec,transparent 90%);}
+:is(html,.artful-journey)[data-composition=ruby-vault]{--world-window-w:39%;--world-window-x:8%;--world-window-y:-14%;--world-window-h:106%;--world-copy-x:59%;--world-copy-y:25%;--world-environment-x:60%;--world-scrim:linear-gradient(90deg,transparent,#210b15ee 88%);}
+:is(html,.artful-journey)[data-composition=black-organ]{--world-window-w:45%;--world-window-x:50%;--world-window-y:3%;--world-window-h:90%;--world-copy-x:7%;--world-copy-y:27%;--world-environment-x:65%;--world-scrim:linear-gradient(90deg,#0d0c1ded,transparent 85%);}
+:is(html,.artful-journey)[data-composition=root-sanctum]{--world-window-w:60%;--world-window-x:-9%;--world-window-y:-16%;--world-window-h:121%;--world-copy-x:59%;--world-copy-y:28%;--world-environment-x:63%;--world-scrim:linear-gradient(90deg,transparent,#07231fe8 80%);}
+:is(html,.artful-journey)[data-composition=opal-dawn]{--world-window-w:44%;--world-window-x:49%;--world-window-y:-9%;--world-window-h:109%;--world-copy-x:7%;--world-copy-y:31%;--world-environment-x:70%;--world-scrim:linear-gradient(90deg,#17112be8,transparent 88%);}
+:is(html,.artful-journey)[data-composition=silver-current]{--world-window-w:44%;--world-window-x:9%;--world-window-y:-18%;--world-window-h:115%;--world-copy-x:60%;--world-copy-y:26%;--world-environment-x:75%;--world-scrim:linear-gradient(90deg,transparent,#0b222de8 85%);}
+.artful-journey:is([data-composition=rose-arbour],[data-composition=ruby-vault],[data-composition=black-organ],[data-composition=root-sanctum],[data-composition=opal-dawn],[data-composition=silver-current]) .journey-window{width:var(--world-window-w);left:var(--world-window-x);top:var(--world-window-y);height:var(--world-window-h);}
+.artful-journey:is([data-composition=rose-arbour],[data-composition=ruby-vault],[data-composition=black-organ],[data-composition=root-sanctum],[data-composition=opal-dawn],[data-composition=silver-current]) .journey-copy{left:var(--world-copy-x);top:var(--world-copy-y);max-width:34%;}
+.artful-journey:is([data-composition=rose-arbour],[data-composition=ruby-vault],[data-composition=black-organ],[data-composition=root-sanctum],[data-composition=opal-dawn],[data-composition=silver-current]) .journey-stage::before{content:"";position:absolute;inset:0;z-index:-2;background:var(--world-scrim);}
+.artful-journey:is([data-composition=rose-arbour],[data-composition=ruby-vault],[data-composition=black-organ],[data-composition=root-sanctum],[data-composition=opal-dawn],[data-composition=silver-current]) .journey-environment{object-position:var(--world-environment-x) center;opacity:.7;}
+html:is([data-composition=rose-arbour],[data-composition=ruby-vault],[data-composition=black-organ],[data-composition=root-sanctum],[data-composition=opal-dawn],[data-composition=silver-current]) .page-intro::before{background-position:var(--world-environment-x) 35%;}
+
+@media(max-width:760px){
+ html[data-composition=rose-arbour] .theme-round{width:132%;right:-46%;top:-2%;}
+ html[data-composition=rose-arbour] .theme-jewel{width:70%;right:-13%;top:0%;}
+ html[data-composition=ruby-vault] .theme-round{width:88%;right:29%;top:-24%;}
+ html[data-composition=ruby-vault] .theme-jewel{width:96%;right:-34%;top:4%;}
+ html[data-composition=black-organ] .theme-round{width:90%;right:26%;top:7%;opacity:.6;}
+ html[data-composition=black-organ] .theme-jewel{width:94%;right:-27%;top:-18%;}
+ html[data-composition=root-sanctum] .theme-round{width:112%;right:10%;top:-23%;}
+ html[data-composition=root-sanctum] .theme-jewel{width:87%;right:-29%;top:6%;}
+ html[data-composition=opal-dawn] .theme-round{width:137%;right:-68%;top:-34%;}
+ html[data-composition=opal-dawn] .theme-jewel{width:82%;right:-16%;top:1%;}
+ html[data-composition=silver-current] .theme-round{width:110%;right:-41%;top:-29%;}
+ html[data-composition=silver-current] .theme-jewel{width:81%;right:1%;top:10%;}
+ .artful-journey:is([data-composition=rose-arbour],[data-composition=ruby-vault],[data-composition=black-organ],[data-composition=root-sanctum],[data-composition=opal-dawn],[data-composition=silver-current]) .journey-copy{left:24px;right:24px;top:auto;bottom:54px;width:auto;max-width:310px;}
+ .artful-journey:is([data-composition=rose-arbour],[data-composition=ruby-vault],[data-composition=black-organ],[data-composition=root-sanctum],[data-composition=opal-dawn],[data-composition=silver-current]) .journey-stage::before{background:linear-gradient(0deg,var(--chapel-bg) 3%,color-mix(in srgb,var(--chapel-bg) 96%,transparent) 30%,transparent 85%);}
+ .artful-journey[data-composition=rose-arbour] .journey-window{width:102%;height:90%;left:15%;top:-16%;}
+ .artful-journey[data-composition=ruby-vault] .journey-window{width:74%;height:71%;left:-5%;top:-16%;}
+ .artful-journey[data-composition=black-organ] .journey-window{width:78%;height:60%;left:28%;top:-5%;}
+ .artful-journey[data-composition=root-sanctum] .journey-window{width:115%;height:95%;left:-24%;top:-16%;}
+ .artful-journey[data-composition=opal-dawn] .journey-window{width:91%;height:81%;left:19%;top:-17%;}
+ .artful-journey[data-composition=silver-current] .journey-window{width:86%;height:78%;left:-4%;top:-17%;}
+}

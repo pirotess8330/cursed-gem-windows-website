@@ -1,0 +1,226 @@
+{
+  "overgrown-chapel": {
+    "gem": {
+      "mediaId": "COMPONENT-garden-ornate-gem-V3",
+      "crop": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "bounds": [
+        253.5,
+        265.5,
+        305,
+        419
+      ]
+    },
+    "frame": {
+      "mediaId": "COMPONENT-garden-ornate-frame-V3",
+      "crop": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "bounds": [
+        252,
+        250.5,
+        210,
+        267
+      ]
+    }
+  },
+  "blooming-cloister": {
+    "gem": {
+      "mediaId": "COMPONENT-blooming-ornate-gem-V3",
+      "crop": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "bounds": [
+        256,
+        260,
+        356,
+        470
+      ]
+    },
+    "frame": {
+      "mediaId": "COMPONENT-blooming-ornate-frame-V3",
+      "crop": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "bounds": [
+        249,
+        245,
+        321,
+        357
+      ]
+    }
+  },
+  "crimson-vespers": {
+    "gem": {
+      "mediaId": "COMPONENT-crimson-ornate-gem-V3",
+      "crop": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "bounds": [
+        255,
+        260,
+        290,
+        402
+      ]
+    },
+    "frame": {
+      "mediaId": "COMPONENT-crimson-ornate-frame-V3",
+      "crop": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "bounds": [
+        255.5,
+        260.5,
+        223,
+        273
+      ]
+    }
+  },
+  "obsidian-organum": {
+    "gem": {
+      "mediaId": "COMPONENT-organum-ornate-gem-V3",
+      "crop": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "bounds": [
+        252,
+        267,
+        290,
+        408
+      ]
+    },
+    "frame": {
+      "mediaId": "COMPONENT-organum-ornate-frame-V3",
+      "crop": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "bounds": [
+        254.5,
+        260.5,
+        215,
+        277
+      ]
+    }
+  },
+  "emerald-abyss": {
+    "gem": {
+      "mediaId": "COMPONENT-emerald-ornate-gem-V3",
+      "crop": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "bounds": [
+        255,
+        260,
+        307,
+        411
+      ]
+    },
+    "frame": {
+      "mediaId": "COMPONENT-emerald-ornate-frame-V3",
+      "crop": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "bounds": [
+        252,
+        250.5,
+        210,
+        267
+      ]
+    }
+  },
+  "astral-basilica": {
+    "gem": {
+      "mediaId": "COMPONENT-astral-ornate-gem-V3",
+      "crop": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "bounds": [
+        250,
+        244.5,
+        340,
+        489
+      ]
+    },
+    "frame": {
+      "mediaId": "COMPONENT-astral-ornate-frame-V3",
+      "crop": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "bounds": [
+        228.5,
+        250,
+        249,
+        302
+      ]
+    }
+  },
+  "cathedral-of-cascades": {
+    "gem": {
+      "mediaId": "COMPONENT-cascade-ornate-gem-V3",
+      "crop": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "bounds": [
+        255,
+        262.5,
+        366,
+        487
+      ]
+    },
+    "frame": {
+      "mediaId": "COMPONENT-cascade-ornate-frame-V3",
+      "crop": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "bounds": [
+        251.5,
+        260,
+        257,
+        334
+      ]
+    }
+  }
+}
