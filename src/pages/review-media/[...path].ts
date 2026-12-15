@@ -1,14 +1,14 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, resolve, sep } from "node:path";
 import type { APIRoute } from "astro";
-import { review } from "../../data/site";
+import { legacyReviewMedia } from "../../data/site";
 const root = join(process.cwd(), ".internal/media-delivery");
 const walk = (dir: string): string[] =>
   readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
     e.isDirectory() ? walk(join(dir, e.name)) : [join(dir, e.name)],
   );
 export function getStaticPaths() {
-  return review && existsSync(root)
+  return legacyReviewMedia && existsSync(root)
     ? walk(root)
         .filter((file) => !file.endsWith("component-layout.json"))
         .map((file) => ({
@@ -24,7 +24,7 @@ export function getStaticPaths() {
 export const GET: APIRoute = ({ params }) => {
   const file = resolve(root, params.path || "");
   if (
-    !review ||
+    !legacyReviewMedia ||
     file.endsWith("component-layout.json") ||
     !file.startsWith(resolve(root) + sep)
   )

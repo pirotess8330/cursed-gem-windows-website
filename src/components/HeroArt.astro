@@ -1,46 +1,9 @@
 ---
-import manifest, { canDisplay } from "../data/media";
 import Media from "./Media.astro";
-import { url } from "../data/site";
-const desktop = manifest.find((m) => m.id === "HOME-01");
-const mobile = manifest.find((m) => m.id === "HOME-17");
-const sourceSet = (m: NonNullable<typeof desktop>) =>
-  m.variants
-    .map((v) => `${url(v.path)} ${v.width}w`)
-    .concat(`${url(m.path!)} ${m.targetWidth}w`)
-    .join(", ");
 ---
-
-{canDisplay(desktop) && desktop?.path ? (
-  <picture class="hero-picture">
-    {canDisplay(mobile) && mobile?.path && (
-      <source
-        media="(max-width: 760px)"
-        srcset={sourceSet(mobile)}
-        sizes="(max-width: 480px) 480px, 100vw"
-        width={mobile.targetWidth}
-        height={mobile.targetHeight}
-      />
-    )}
-    <img
-      src={url(desktop.path)}
-      srcset={sourceSet(desktop)}
-      sizes="100vw"
-      width={desktop.targetWidth}
-      height={desktop.targetHeight}
-      alt={desktop.alt}
-      loading="eager"
-      fetchpriority="high"
-      decoding="async"
-    />
-  </picture>
-) : (
-  <>
-    <div class="desktop-art">
-      <Media id="HOME-01" priority />
-    </div>
-    <div class="mobile-art">
-      <Media id="HOME-17" priority />
-    </div>
-  </>
-)}
+<div class="hero-triptych" aria-label="Stained-glass artwork from three chapel worlds">
+  <div class="hero-window window-moon"><Media id="CHAPEL-moonlit-cathedral-WINDOW" priority sizes="(max-width:760px) 120px, 240px" /></div>
+  <div class="hero-window window-astral"><Media id="CHAPEL-astral-basilica-WINDOW" priority sizes="(max-width:760px) 170px, 330px" /></div>
+  <div class="hero-window window-emerald"><Media id="CHAPEL-emerald-abyss-WINDOW" priority sizes="(max-width:760px) 120px, 240px" /></div>
+  <p class="triptych-caption">Moonlight. Starlight. A little wild wonder.</p>
+</div>

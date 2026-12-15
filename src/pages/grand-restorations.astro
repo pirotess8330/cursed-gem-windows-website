@@ -14,23 +14,23 @@ import Media from "../components/Media.astro";
     title="Restore something grand."
     description="A larger canvas for the light. Two distinctive stained-glass restorations, piece by piece."
   />
-  <section class="wrap section">
+  <section class="wrap section restoration-chapter" data-theme="abbey">
     <p class="eyebrow">Included restoration</p>
     <h2>Candlelit Abbey</h2>
     <p>
       The Abbey Grand Restoration is included. Bring its stained glass together
       through the restoration experience.
     </p>
-    <Comparison />
+    <Comparison priority />
     {!canDisplay(manifest.find((m) => m.id === "GRAND-01")) && (
       <Media id="PUBLIC-ABBEY" />
     )}
-    <div class="split">
-      <Media id="GRAND-06" />
-      <Media id="GRAND-09" />
-    </div>
+    <details class="restoration-details"><summary>Look closer at the restored glass</summary><div class="split">
+      <Media id="GRAND-06" sizes="(max-width:760px) 150px, 220px" />
+      <Media id="GRAND-09" sizes="(max-width:760px) 150px, 220px" />
+    </div></details>
   </section>
-  <section class="wrap section">
+  <section class="wrap section restoration-chapter" data-theme="moonlit">
     <p class="eyebrow">Optional premium restoration</p>
     <h2>Moonlit Cathedral</h2>
     <p>
@@ -41,11 +41,11 @@ import Media from "../components/Media.astro";
     {!canDisplay(manifest.find((m) => m.id === "GRAND-03")) && (
       <Media id="PUBLIC-MOONLIT" />
     )}
-    <div class="split">
-      <Media id="GRAND-07" />
+    <details class="restoration-details"><summary>Look closer at the restored glass</summary><div class="split">
+      <Media id="GRAND-07" sizes="(max-width:760px) 150px, 220px" />
 
-      <Media id="GRAND-10" />
-    </div>
+      <Media id="GRAND-10" sizes="(max-width:760px) 150px, 220px" />
+    </div></details>
   </section>
   <section class="wrap section">
     <h2>Piece by piece.</h2>

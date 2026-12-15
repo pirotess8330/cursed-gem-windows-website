@@ -1,7 +1,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import published from "./media-manifest.json";
-import { review } from "./site";
+import { review, legacyReviewMedia } from "./site";
 export interface MediaRecord {
   id: string;
   aliases: string[];
@@ -34,7 +34,7 @@ export interface MediaRecord {
 // Private review metadata never enters a production build or public source.
 const privatePath = join(process.cwd(), ".internal/review-media-manifest.json");
 let overrides: MediaRecord[] = [];
-if (review && existsSync(privatePath))
+if (legacyReviewMedia && existsSync(privatePath))
   overrides = JSON.parse(readFileSync(privatePath, "utf8"));
 const records = new Map<string, MediaRecord>(published.map((m) => [m.id, m]));
 for (const item of overrides) records.set(item.id, item);
@@ -58,6 +58,6 @@ export const previewChoices: {
   gemstones: PreviewChoice[];
   frames: PreviewChoice[];
 } =
-  review && existsSync(choicesPath)
+  legacyReviewMedia && existsSync(choicesPath)
     ? JSON.parse(readFileSync(choicesPath, "utf8"))
     : publishedChoices;

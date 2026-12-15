@@ -19,20 +19,24 @@
     "notes": "Candlelit Abbey official chapel showcase",
     "variants": [
       {
-        "path": "assets/chapels/candlelit-abbey/cover-400-ggw-v2.webp",
-        "width": 400
+        "path": "assets/chapels/candlelit-abbey/cover-ggw-v2-v2-web-180.webp",
+        "width": 180
       },
       {
-        "path": "assets/chapels/candlelit-abbey/cover-800-ggw-v2.webp",
+        "path": "assets/chapels/candlelit-abbey/cover-ggw-v2-v2-web-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/chapels/candlelit-abbey/cover-ggw-v2-v2-web-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/chapels/candlelit-abbey/cover-ggw-v2-v2-web-800.webp",
         "width": 800
       },
       {
-        "path": "assets/chapels/candlelit-abbey/cover-1200-ggw-v2.webp",
-        "width": 1200
-      },
-      {
-        "path": "assets/chapels/candlelit-abbey/cover-1280-ggw-v2.webp",
-        "width": 1280
+        "path": "assets/chapels/candlelit-abbey/cover-ggw-v2-v2-web-1672.webp",
+        "width": 1672
       }
     ],
     "externalUrl": null,
@@ -68,6 +72,10 @@
       {
         "path": "assets/game/chapels/candlelit-abbey/environment-landscape-720.webp",
         "width": 720
+      },
+      {
+        "path": "assets/game/chapels/candlelit-abbey/environment-atmosphere-v2-480.webp",
+        "width": 480
       }
     ],
     "externalUrl": null,
@@ -96,12 +104,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/candlelit-abbey/gameplay-360.webp",
+        "path": "assets/game/chapels/candlelit-abbey/gameplay-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/candlelit-abbey/gameplay-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/candlelit-abbey/gameplay-600.webp",
+        "path": "assets/game/chapels/candlelit-abbey/gameplay-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/candlelit-abbey/gameplay-v2-web-720.webp",
+        "width": 720
       }
     ],
     "externalUrl": null,
@@ -130,12 +146,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/candlelit-abbey/map-360.webp",
+        "path": "assets/game/chapels/candlelit-abbey/map-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/candlelit-abbey/map-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/candlelit-abbey/map-600.webp",
+        "path": "assets/game/chapels/candlelit-abbey/map-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/candlelit-abbey/map-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -163,12 +187,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/candlelit-abbey/window-1-360.webp",
+        "path": "assets/game/chapels/candlelit-abbey/window-1-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/candlelit-abbey/window-1-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/candlelit-abbey/window-1-600.webp",
+        "path": "assets/game/chapels/candlelit-abbey/window-1-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/candlelit-abbey/window-1-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -197,12 +229,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/candlelit-abbey/window-3-360.webp",
+        "path": "assets/game/chapels/candlelit-abbey/window-3-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/candlelit-abbey/window-3-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/candlelit-abbey/window-3-600.webp",
+        "path": "assets/game/chapels/candlelit-abbey/window-3-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/candlelit-abbey/window-3-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -231,12 +271,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/candlelit-abbey/window-5-360.webp",
+        "path": "assets/game/chapels/candlelit-abbey/window-5-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/candlelit-abbey/window-5-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/candlelit-abbey/window-5-600.webp",
+        "path": "assets/game/chapels/candlelit-abbey/window-5-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/candlelit-abbey/window-5-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -267,20 +315,24 @@
     "notes": "Moonlit Cathedral official chapel showcase",
     "variants": [
       {
-        "path": "assets/chapels/moonlit-cathedral/cover-400-ggw-v2.webp",
-        "width": 400
+        "path": "assets/chapels/moonlit-cathedral/cover-ggw-v2-v2-web-180.webp",
+        "width": 180
       },
       {
-        "path": "assets/chapels/moonlit-cathedral/cover-800-ggw-v2.webp",
+        "path": "assets/chapels/moonlit-cathedral/cover-ggw-v2-v2-web-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/chapels/moonlit-cathedral/cover-ggw-v2-v2-web-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/chapels/moonlit-cathedral/cover-ggw-v2-v2-web-800.webp",
         "width": 800
       },
       {
-        "path": "assets/chapels/moonlit-cathedral/cover-1200.webp",
-        "width": 1200
-      },
-      {
-        "path": "assets/chapels/moonlit-cathedral/cover-1280-ggw-v2.webp",
-        "width": 1280
+        "path": "assets/chapels/moonlit-cathedral/cover-ggw-v2-v2-web-1672.webp",
+        "width": 1672
       }
     ],
     "externalUrl": null,
@@ -308,6 +360,10 @@
       {
         "path": "assets/game/chapels/moonlit-cathedral/environment-landscape-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/environment-atmosphere-v2-480.webp",
+        "width": 480
       }
     ],
     "externalUrl": null,
@@ -336,12 +392,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/moonlit-cathedral/gameplay-360.webp",
+        "path": "assets/game/chapels/moonlit-cathedral/gameplay-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/gameplay-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/moonlit-cathedral/gameplay-600.webp",
+        "path": "assets/game/chapels/moonlit-cathedral/gameplay-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/gameplay-v2-web-720.webp",
+        "width": 720
       }
     ],
     "externalUrl": null,
@@ -370,12 +434,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/moonlit-cathedral/map-360.webp",
+        "path": "assets/game/chapels/moonlit-cathedral/map-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/map-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/moonlit-cathedral/map-600.webp",
+        "path": "assets/game/chapels/moonlit-cathedral/map-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/map-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -403,12 +475,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/moonlit-cathedral/window-1-360.webp",
+        "path": "assets/game/chapels/moonlit-cathedral/window-1-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/window-1-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/moonlit-cathedral/window-1-600.webp",
+        "path": "assets/game/chapels/moonlit-cathedral/window-1-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/window-1-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -437,12 +517,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/moonlit-cathedral/window-3-360.webp",
+        "path": "assets/game/chapels/moonlit-cathedral/window-3-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/window-3-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/moonlit-cathedral/window-3-600.webp",
+        "path": "assets/game/chapels/moonlit-cathedral/window-3-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/window-3-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -471,12 +559,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/moonlit-cathedral/window-5-360.webp",
+        "path": "assets/game/chapels/moonlit-cathedral/window-5-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/window-5-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/moonlit-cathedral/window-5-600.webp",
+        "path": "assets/game/chapels/moonlit-cathedral/window-5-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/moonlit-cathedral/window-5-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -507,20 +603,24 @@
     "notes": "Overgrown Chapel official chapel showcase",
     "variants": [
       {
-        "path": "assets/chapels/overgrown-chapel/cover-400.webp",
-        "width": 400
+        "path": "assets/chapels/overgrown-chapel/cover-ggw-v2-v2-web-180.webp",
+        "width": 180
       },
       {
-        "path": "assets/chapels/overgrown-chapel/cover-800-ggw-v2.webp",
+        "path": "assets/chapels/overgrown-chapel/cover-ggw-v2-v2-web-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/chapels/overgrown-chapel/cover-ggw-v2-v2-web-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/chapels/overgrown-chapel/cover-ggw-v2-v2-web-800.webp",
         "width": 800
       },
       {
-        "path": "assets/chapels/overgrown-chapel/cover-1200-ggw-v2.webp",
-        "width": 1200
-      },
-      {
-        "path": "assets/chapels/overgrown-chapel/cover-1280-ggw-v2.webp",
-        "width": 1280
+        "path": "assets/chapels/overgrown-chapel/cover-ggw-v2-v2-web-1672.webp",
+        "width": 1672
       }
     ],
     "externalUrl": null,
@@ -548,6 +648,10 @@
       {
         "path": "assets/game/chapels/overgrown-chapel/environment-landscape-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/chapels/overgrown-chapel/environment-atmosphere-v2-480.webp",
+        "width": 480
       }
     ],
     "externalUrl": null,
@@ -576,12 +680,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/overgrown-chapel/gameplay-360.webp",
+        "path": "assets/game/chapels/overgrown-chapel/gameplay-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/overgrown-chapel/gameplay-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/overgrown-chapel/gameplay-600.webp",
+        "path": "assets/game/chapels/overgrown-chapel/gameplay-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/overgrown-chapel/gameplay-v2-web-720.webp",
+        "width": 720
       }
     ],
     "externalUrl": null,
@@ -610,12 +722,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/overgrown-chapel/map-360.webp",
+        "path": "assets/game/chapels/overgrown-chapel/map-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/overgrown-chapel/map-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/overgrown-chapel/map-600.webp",
+        "path": "assets/game/chapels/overgrown-chapel/map-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/overgrown-chapel/map-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -643,12 +763,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/overgrown-chapel/window-1-360.webp",
+        "path": "assets/game/chapels/overgrown-chapel/window-1-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/overgrown-chapel/window-1-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/overgrown-chapel/window-1-600.webp",
+        "path": "assets/game/chapels/overgrown-chapel/window-1-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/overgrown-chapel/window-1-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -677,12 +805,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/overgrown-chapel/window-3-360.webp",
+        "path": "assets/game/chapels/overgrown-chapel/window-3-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/overgrown-chapel/window-3-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/overgrown-chapel/window-3-600.webp",
+        "path": "assets/game/chapels/overgrown-chapel/window-3-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/overgrown-chapel/window-3-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -711,12 +847,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/overgrown-chapel/window-5-360.webp",
+        "path": "assets/game/chapels/overgrown-chapel/window-5-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/overgrown-chapel/window-5-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/overgrown-chapel/window-5-600.webp",
+        "path": "assets/game/chapels/overgrown-chapel/window-5-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/overgrown-chapel/window-5-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -747,20 +891,24 @@
     "notes": "Blooming Cloister official chapel showcase",
     "variants": [
       {
-        "path": "assets/chapels/blooming-cloister/cover-400-ggw-v2.webp",
-        "width": 400
+        "path": "assets/chapels/blooming-cloister/cover-ggw-v2-v2-web-180.webp",
+        "width": 180
       },
       {
-        "path": "assets/chapels/blooming-cloister/cover-800-ggw-v2.webp",
+        "path": "assets/chapels/blooming-cloister/cover-ggw-v2-v2-web-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/chapels/blooming-cloister/cover-ggw-v2-v2-web-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/chapels/blooming-cloister/cover-ggw-v2-v2-web-800.webp",
         "width": 800
       },
       {
-        "path": "assets/chapels/blooming-cloister/cover-1200-ggw-v2.webp",
-        "width": 1200
-      },
-      {
-        "path": "assets/chapels/blooming-cloister/cover-1280-ggw-v2.webp",
-        "width": 1280
+        "path": "assets/chapels/blooming-cloister/cover-ggw-v2-v2-web-1672.webp",
+        "width": 1672
       }
     ],
     "externalUrl": null,
@@ -788,6 +936,10 @@
       {
         "path": "assets/game/chapels/blooming-cloister/environment-landscape-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/chapels/blooming-cloister/environment-atmosphere-v2-480.webp",
+        "width": 480
       }
     ],
     "externalUrl": null,
@@ -816,12 +968,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/blooming-cloister/gameplay-360.webp",
+        "path": "assets/game/chapels/blooming-cloister/gameplay-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/blooming-cloister/gameplay-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/blooming-cloister/gameplay-600.webp",
+        "path": "assets/game/chapels/blooming-cloister/gameplay-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/blooming-cloister/gameplay-v2-web-720.webp",
+        "width": 720
       }
     ],
     "externalUrl": null,
@@ -850,12 +1010,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/blooming-cloister/map-360.webp",
+        "path": "assets/game/chapels/blooming-cloister/map-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/blooming-cloister/map-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/blooming-cloister/map-600.webp",
+        "path": "assets/game/chapels/blooming-cloister/map-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/blooming-cloister/map-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -883,12 +1051,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/blooming-cloister/window-1-360.webp",
+        "path": "assets/game/chapels/blooming-cloister/window-1-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/blooming-cloister/window-1-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/blooming-cloister/window-1-600.webp",
+        "path": "assets/game/chapels/blooming-cloister/window-1-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/blooming-cloister/window-1-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -917,12 +1093,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/blooming-cloister/window-3-360.webp",
+        "path": "assets/game/chapels/blooming-cloister/window-3-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/blooming-cloister/window-3-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/blooming-cloister/window-3-600.webp",
+        "path": "assets/game/chapels/blooming-cloister/window-3-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/blooming-cloister/window-3-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -951,12 +1135,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/blooming-cloister/window-5-360.webp",
+        "path": "assets/game/chapels/blooming-cloister/window-5-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/blooming-cloister/window-5-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/blooming-cloister/window-5-600.webp",
+        "path": "assets/game/chapels/blooming-cloister/window-5-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/blooming-cloister/window-5-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -987,20 +1179,24 @@
     "notes": "Crimson Vespers official chapel showcase",
     "variants": [
       {
-        "path": "assets/chapels/crimson-vespers/cover-400-ggw-v2.webp",
-        "width": 400
+        "path": "assets/chapels/crimson-vespers/cover-ggw-v2-v2-web-180.webp",
+        "width": 180
       },
       {
-        "path": "assets/chapels/crimson-vespers/cover-800-ggw-v2.webp",
+        "path": "assets/chapels/crimson-vespers/cover-ggw-v2-v2-web-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/chapels/crimson-vespers/cover-ggw-v2-v2-web-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/chapels/crimson-vespers/cover-ggw-v2-v2-web-800.webp",
         "width": 800
       },
       {
-        "path": "assets/chapels/crimson-vespers/cover-1200-ggw-v2.webp",
-        "width": 1200
-      },
-      {
-        "path": "assets/chapels/crimson-vespers/cover-1280-ggw-v2.webp",
-        "width": 1280
+        "path": "assets/chapels/crimson-vespers/cover-ggw-v2-v2-web-1672.webp",
+        "width": 1672
       }
     ],
     "externalUrl": null,
@@ -1028,6 +1224,10 @@
       {
         "path": "assets/game/chapels/crimson-vespers/environment-landscape-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/chapels/crimson-vespers/environment-atmosphere-v2-480.webp",
+        "width": 480
       }
     ],
     "externalUrl": null,
@@ -1056,12 +1256,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/crimson-vespers/gameplay-360.webp",
+        "path": "assets/game/chapels/crimson-vespers/gameplay-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/crimson-vespers/gameplay-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/crimson-vespers/gameplay-600.webp",
+        "path": "assets/game/chapels/crimson-vespers/gameplay-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/crimson-vespers/gameplay-v2-web-720.webp",
+        "width": 720
       }
     ],
     "externalUrl": null,
@@ -1090,12 +1298,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/crimson-vespers/map-360.webp",
+        "path": "assets/game/chapels/crimson-vespers/map-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/crimson-vespers/map-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/crimson-vespers/map-600.webp",
+        "path": "assets/game/chapels/crimson-vespers/map-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/crimson-vespers/map-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -1123,12 +1339,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/crimson-vespers/window-1-360.webp",
+        "path": "assets/game/chapels/crimson-vespers/window-1-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/crimson-vespers/window-1-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/crimson-vespers/window-1-600.webp",
+        "path": "assets/game/chapels/crimson-vespers/window-1-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/crimson-vespers/window-1-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -1157,12 +1381,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/crimson-vespers/window-3-360.webp",
+        "path": "assets/game/chapels/crimson-vespers/window-3-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/crimson-vespers/window-3-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/crimson-vespers/window-3-600.webp",
+        "path": "assets/game/chapels/crimson-vespers/window-3-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/crimson-vespers/window-3-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -1191,12 +1423,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/crimson-vespers/window-5-360.webp",
+        "path": "assets/game/chapels/crimson-vespers/window-5-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/crimson-vespers/window-5-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/crimson-vespers/window-5-600.webp",
+        "path": "assets/game/chapels/crimson-vespers/window-5-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/crimson-vespers/window-5-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -1227,20 +1467,24 @@
     "notes": "Obsidian Organum official chapel showcase",
     "variants": [
       {
-        "path": "assets/chapels/obsidian-organum/cover-400-ggw-v2.webp",
-        "width": 400
+        "path": "assets/chapels/obsidian-organum/cover-ggw-v2-v2-web-180.webp",
+        "width": 180
       },
       {
-        "path": "assets/chapels/obsidian-organum/cover-800-ggw-v2.webp",
+        "path": "assets/chapels/obsidian-organum/cover-ggw-v2-v2-web-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/chapels/obsidian-organum/cover-ggw-v2-v2-web-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/chapels/obsidian-organum/cover-ggw-v2-v2-web-800.webp",
         "width": 800
       },
       {
-        "path": "assets/chapels/obsidian-organum/cover-1200-ggw-v2.webp",
-        "width": 1200
-      },
-      {
-        "path": "assets/chapels/obsidian-organum/cover-1280-ggw-v2.webp",
-        "width": 1280
+        "path": "assets/chapels/obsidian-organum/cover-ggw-v2-v2-web-1672.webp",
+        "width": 1672
       }
     ],
     "externalUrl": null,
@@ -1268,6 +1512,10 @@
       {
         "path": "assets/game/chapels/obsidian-organum/environment-landscape-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/chapels/obsidian-organum/environment-atmosphere-v2-480.webp",
+        "width": 480
       }
     ],
     "externalUrl": null,
@@ -1296,12 +1544,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/obsidian-organum/gameplay-360.webp",
+        "path": "assets/game/chapels/obsidian-organum/gameplay-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/obsidian-organum/gameplay-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/obsidian-organum/gameplay-600.webp",
+        "path": "assets/game/chapels/obsidian-organum/gameplay-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/obsidian-organum/gameplay-v2-web-720.webp",
+        "width": 720
       }
     ],
     "externalUrl": null,
@@ -1330,12 +1586,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/obsidian-organum/map-360.webp",
+        "path": "assets/game/chapels/obsidian-organum/map-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/obsidian-organum/map-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/obsidian-organum/map-600.webp",
+        "path": "assets/game/chapels/obsidian-organum/map-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/obsidian-organum/map-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -1363,12 +1627,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/obsidian-organum/window-1-360.webp",
+        "path": "assets/game/chapels/obsidian-organum/window-1-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/obsidian-organum/window-1-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/obsidian-organum/window-1-600.webp",
+        "path": "assets/game/chapels/obsidian-organum/window-1-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/obsidian-organum/window-1-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -1397,12 +1669,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/obsidian-organum/window-3-360.webp",
+        "path": "assets/game/chapels/obsidian-organum/window-3-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/obsidian-organum/window-3-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/obsidian-organum/window-3-600.webp",
+        "path": "assets/game/chapels/obsidian-organum/window-3-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/obsidian-organum/window-3-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -1431,12 +1711,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/obsidian-organum/window-5-360.webp",
+        "path": "assets/game/chapels/obsidian-organum/window-5-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/obsidian-organum/window-5-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/obsidian-organum/window-5-600.webp",
+        "path": "assets/game/chapels/obsidian-organum/window-5-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/obsidian-organum/window-5-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -1467,20 +1755,24 @@
     "notes": "Emerald Abyss official chapel showcase",
     "variants": [
       {
-        "path": "assets/chapels/emerald-abyss/cover-400-ggw-v2.webp",
-        "width": 400
+        "path": "assets/chapels/emerald-abyss/cover-ggw-v2-v2-web-180.webp",
+        "width": 180
       },
       {
-        "path": "assets/chapels/emerald-abyss/cover-800-ggw-v2.webp",
+        "path": "assets/chapels/emerald-abyss/cover-ggw-v2-v2-web-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/chapels/emerald-abyss/cover-ggw-v2-v2-web-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/chapels/emerald-abyss/cover-ggw-v2-v2-web-800.webp",
         "width": 800
       },
       {
-        "path": "assets/chapels/emerald-abyss/cover-1200-ggw-v2.webp",
-        "width": 1200
-      },
-      {
-        "path": "assets/chapels/emerald-abyss/cover-1280-ggw-v2.webp",
-        "width": 1280
+        "path": "assets/chapels/emerald-abyss/cover-ggw-v2-v2-web-1672.webp",
+        "width": 1672
       }
     ],
     "externalUrl": null,
@@ -1516,6 +1808,10 @@
       {
         "path": "assets/game/chapels/emerald-abyss/environment-landscape-720.webp",
         "width": 720
+      },
+      {
+        "path": "assets/game/chapels/emerald-abyss/environment-atmosphere-v2-480.webp",
+        "width": 480
       }
     ],
     "externalUrl": null,
@@ -1544,12 +1840,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/emerald-abyss/gameplay-360.webp",
+        "path": "assets/game/chapels/emerald-abyss/gameplay-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/emerald-abyss/gameplay-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/emerald-abyss/gameplay-600.webp",
+        "path": "assets/game/chapels/emerald-abyss/gameplay-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/emerald-abyss/gameplay-v2-web-720.webp",
+        "width": 720
       }
     ],
     "externalUrl": null,
@@ -1578,12 +1882,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/emerald-abyss/map-360.webp",
+        "path": "assets/game/chapels/emerald-abyss/map-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/emerald-abyss/map-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/emerald-abyss/map-600.webp",
+        "path": "assets/game/chapels/emerald-abyss/map-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/emerald-abyss/map-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -1611,12 +1923,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/emerald-abyss/window-1-360.webp",
+        "path": "assets/game/chapels/emerald-abyss/window-1-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/emerald-abyss/window-1-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/emerald-abyss/window-1-600.webp",
+        "path": "assets/game/chapels/emerald-abyss/window-1-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/emerald-abyss/window-1-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -1645,12 +1965,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/emerald-abyss/window-3-360.webp",
+        "path": "assets/game/chapels/emerald-abyss/window-3-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/emerald-abyss/window-3-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/emerald-abyss/window-3-600.webp",
+        "path": "assets/game/chapels/emerald-abyss/window-3-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/emerald-abyss/window-3-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -1679,12 +2007,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/emerald-abyss/window-5-360.webp",
+        "path": "assets/game/chapels/emerald-abyss/window-5-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/emerald-abyss/window-5-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/emerald-abyss/window-5-600.webp",
+        "path": "assets/game/chapels/emerald-abyss/window-5-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/emerald-abyss/window-5-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -1715,20 +2051,24 @@
     "notes": "Astral Basilica official chapel showcase",
     "variants": [
       {
-        "path": "assets/chapels/astral-basilica/cover-400-ggw-v2.webp",
-        "width": 400
+        "path": "assets/chapels/astral-basilica/cover-ggw-v2-v2-web-180.webp",
+        "width": 180
       },
       {
-        "path": "assets/chapels/astral-basilica/cover-800-ggw-v2.webp",
+        "path": "assets/chapels/astral-basilica/cover-ggw-v2-v2-web-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/chapels/astral-basilica/cover-ggw-v2-v2-web-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/chapels/astral-basilica/cover-ggw-v2-v2-web-800.webp",
         "width": 800
       },
       {
-        "path": "assets/chapels/astral-basilica/cover-1200-ggw-v2.webp",
-        "width": 1200
-      },
-      {
-        "path": "assets/chapels/astral-basilica/cover-1280-ggw-v2.webp",
-        "width": 1280
+        "path": "assets/chapels/astral-basilica/cover-ggw-v2-v2-web-1672.webp",
+        "width": 1672
       }
     ],
     "externalUrl": null,
@@ -1764,6 +2104,10 @@
       {
         "path": "assets/game/chapels/astral-basilica/environment-landscape-720.webp",
         "width": 720
+      },
+      {
+        "path": "assets/game/chapels/astral-basilica/environment-atmosphere-v2-480.webp",
+        "width": 480
       }
     ],
     "externalUrl": null,
@@ -1792,12 +2136,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/astral-basilica/gameplay-360.webp",
+        "path": "assets/game/chapels/astral-basilica/gameplay-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/astral-basilica/gameplay-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/astral-basilica/gameplay-600.webp",
+        "path": "assets/game/chapels/astral-basilica/gameplay-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/astral-basilica/gameplay-v2-web-720.webp",
+        "width": 720
       }
     ],
     "externalUrl": null,
@@ -1826,12 +2178,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/astral-basilica/map-360.webp",
+        "path": "assets/game/chapels/astral-basilica/map-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/astral-basilica/map-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/astral-basilica/map-600.webp",
+        "path": "assets/game/chapels/astral-basilica/map-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/astral-basilica/map-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -1859,12 +2219,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/astral-basilica/window-1-360.webp",
+        "path": "assets/game/chapels/astral-basilica/window-1-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/astral-basilica/window-1-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/astral-basilica/window-1-600.webp",
+        "path": "assets/game/chapels/astral-basilica/window-1-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/astral-basilica/window-1-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -1893,12 +2261,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/astral-basilica/window-3-360.webp",
+        "path": "assets/game/chapels/astral-basilica/window-3-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/astral-basilica/window-3-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/astral-basilica/window-3-600.webp",
+        "path": "assets/game/chapels/astral-basilica/window-3-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/astral-basilica/window-3-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -1927,12 +2303,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/astral-basilica/window-5-360.webp",
+        "path": "assets/game/chapels/astral-basilica/window-5-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/astral-basilica/window-5-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/astral-basilica/window-5-600.webp",
+        "path": "assets/game/chapels/astral-basilica/window-5-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/astral-basilica/window-5-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -1963,20 +2347,24 @@
     "notes": "Cathedral of Cascades official chapel showcase",
     "variants": [
       {
-        "path": "assets/chapels/cathedral-of-cascades/cover-400-ggw-v2.webp",
-        "width": 400
+        "path": "assets/chapels/cathedral-of-cascades/cover-ggw-v2-v2-web-180.webp",
+        "width": 180
       },
       {
-        "path": "assets/chapels/cathedral-of-cascades/cover-800-ggw-v2.webp",
+        "path": "assets/chapels/cathedral-of-cascades/cover-ggw-v2-v2-web-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/chapels/cathedral-of-cascades/cover-ggw-v2-v2-web-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/chapels/cathedral-of-cascades/cover-ggw-v2-v2-web-800.webp",
         "width": 800
       },
       {
-        "path": "assets/chapels/cathedral-of-cascades/cover-1200-ggw-v2.webp",
-        "width": 1200
-      },
-      {
-        "path": "assets/chapels/cathedral-of-cascades/cover-1280-ggw-v2.webp",
-        "width": 1280
+        "path": "assets/chapels/cathedral-of-cascades/cover-ggw-v2-v2-web-1672.webp",
+        "width": 1672
       }
     ],
     "externalUrl": null,
@@ -2012,6 +2400,10 @@
       {
         "path": "assets/game/chapels/cathedral-of-cascades/environment-landscape-720.webp",
         "width": 720
+      },
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/environment-atmosphere-v2-480.webp",
+        "width": 480
       }
     ],
     "externalUrl": null,
@@ -2040,12 +2432,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/cathedral-of-cascades/gameplay-360.webp",
+        "path": "assets/game/chapels/cathedral-of-cascades/gameplay-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/gameplay-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/cathedral-of-cascades/gameplay-600.webp",
+        "path": "assets/game/chapels/cathedral-of-cascades/gameplay-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/gameplay-v2-web-720.webp",
+        "width": 720
       }
     ],
     "externalUrl": null,
@@ -2074,12 +2474,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/cathedral-of-cascades/map-360.webp",
+        "path": "assets/game/chapels/cathedral-of-cascades/map-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/map-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/cathedral-of-cascades/map-600.webp",
+        "path": "assets/game/chapels/cathedral-of-cascades/map-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/map-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -2107,12 +2515,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/cathedral-of-cascades/window-1-360.webp",
+        "path": "assets/game/chapels/cathedral-of-cascades/window-1-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/window-1-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/cathedral-of-cascades/window-1-600.webp",
+        "path": "assets/game/chapels/cathedral-of-cascades/window-1-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/window-1-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -2141,12 +2557,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/cathedral-of-cascades/window-3-360.webp",
+        "path": "assets/game/chapels/cathedral-of-cascades/window-3-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/window-3-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/cathedral-of-cascades/window-3-600.webp",
+        "path": "assets/game/chapels/cathedral-of-cascades/window-3-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/window-3-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -2175,12 +2599,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/cathedral-of-cascades/window-5-360.webp",
+        "path": "assets/game/chapels/cathedral-of-cascades/window-5-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/window-5-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/cathedral-of-cascades/window-5-600.webp",
+        "path": "assets/game/chapels/cathedral-of-cascades/window-5-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/cathedral-of-cascades/window-5-v2-web-672.webp",
+        "width": 672
       }
     ],
     "externalUrl": null,
@@ -2465,12 +2897,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/chapels/candlelit-abbey/gameplay-360.webp",
+        "path": "assets/game/chapels/candlelit-abbey/gameplay-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/chapels/candlelit-abbey/gameplay-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/chapels/candlelit-abbey/gameplay-600.webp",
+        "path": "assets/game/chapels/candlelit-abbey/gameplay-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/chapels/candlelit-abbey/gameplay-v2-web-720.webp",
+        "width": 720
       }
     ],
     "externalUrl": null,
@@ -2702,12 +3142,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/grand/abbey-before-360.webp",
+        "path": "assets/game/grand/abbey-before-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/grand/abbey-before-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/grand/abbey-before-600.webp",
+        "path": "assets/game/grand/abbey-before-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/grand/abbey-before-v2-web-720.webp",
+        "width": 720
       }
     ],
     "externalUrl": null,
@@ -2738,12 +3186,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/grand/abbey-after-360.webp",
+        "path": "assets/game/grand/abbey-after-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/grand/abbey-after-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/grand/abbey-after-600.webp",
+        "path": "assets/game/grand/abbey-after-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/grand/abbey-after-v2-web-720.webp",
+        "width": 720
       }
     ],
     "externalUrl": null,
@@ -2772,12 +3228,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/grand/moonlit-before-360.webp",
+        "path": "assets/game/grand/moonlit-before-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/grand/moonlit-before-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/grand/moonlit-before-600.webp",
+        "path": "assets/game/grand/moonlit-before-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/grand/moonlit-before-v2-web-720.webp",
+        "width": 720
       }
     ],
     "externalUrl": null,
@@ -2806,12 +3270,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/grand/moonlit-after-360.webp",
+        "path": "assets/game/grand/moonlit-after-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/grand/moonlit-after-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/grand/moonlit-after-600.webp",
+        "path": "assets/game/grand/moonlit-after-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/grand/moonlit-after-v2-web-720.webp",
+        "width": 720
       }
     ],
     "externalUrl": null,
@@ -2865,12 +3337,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/grand/abbey-after-360.webp",
+        "path": "assets/game/grand/abbey-after-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/grand/abbey-after-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/grand/abbey-after-600.webp",
+        "path": "assets/game/grand/abbey-after-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/grand/abbey-after-v2-web-720.webp",
+        "width": 720
       }
     ],
     "externalUrl": null,
@@ -2899,12 +3379,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/grand/moonlit-after-360.webp",
+        "path": "assets/game/grand/moonlit-after-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/grand/moonlit-after-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/grand/moonlit-after-600.webp",
+        "path": "assets/game/grand/moonlit-after-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/grand/moonlit-after-v2-web-720.webp",
+        "width": 720
       }
     ],
     "externalUrl": null,
@@ -2955,8 +3443,16 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/grand/abbey-detail-360.webp",
+        "path": "assets/game/grand/abbey-detail-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/grand/abbey-detail-v2-web-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/grand/abbey-detail-v2-web-480.webp",
+        "width": 480
       }
     ],
     "externalUrl": null,
@@ -2985,8 +3481,16 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/grand/moonlit-detail-360.webp",
+        "path": "assets/game/grand/moonlit-detail-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/grand/moonlit-detail-v2-web-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/grand/moonlit-detail-v2-web-480.webp",
+        "width": 480
       }
     ],
     "externalUrl": null,
@@ -3015,8 +3519,16 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/customization/abbey-free-gem-360.webp",
+        "path": "assets/game/customization/abbey-free-gem-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/abbey-free-gem-v2-web-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/customization/abbey-free-gem-v2-web-487.webp",
+        "width": 487
       }
     ],
     "externalUrl": null,
@@ -3044,8 +3556,16 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/customization/abbey-free-frame-360.webp",
+        "path": "assets/game/customization/abbey-free-frame-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/abbey-free-frame-v2-web-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/customization/abbey-free-frame-v2-web-512.webp",
+        "width": 512
       }
     ],
     "externalUrl": null,
@@ -3073,8 +3593,16 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/customization/palette-preview-360.webp",
+        "path": "assets/game/customization/palette-preview-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/palette-preview-v2-web-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/customization/palette-preview-v2-web-572.webp",
+        "width": 572
       }
     ],
     "externalUrl": null,
@@ -3102,8 +3630,16 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/customization/opal-preview-360.webp",
+        "path": "assets/game/customization/opal-preview-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/opal-preview-v2-web-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/customization/opal-preview-v2-web-572.webp",
+        "width": 572
       }
     ],
     "externalUrl": null,
@@ -3131,12 +3667,20 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/customization/interface-360.webp",
+        "path": "assets/game/customization/interface-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/interface-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/customization/interface-600.webp",
+        "path": "assets/game/customization/interface-v2-web-600.webp",
         "width": 600
+      },
+      {
+        "path": "assets/game/customization/interface-v2-web-720.webp",
+        "width": 720
       }
     ],
     "externalUrl": null,
@@ -3554,8 +4098,16 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/customization/abbey-free-frame-360.webp",
+        "path": "assets/game/customization/abbey-free-frame-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/abbey-free-frame-v2-web-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/customization/abbey-free-frame-v2-web-512.webp",
+        "width": 512
       }
     ],
     "externalUrl": null,
@@ -3831,8 +4383,16 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/customization/abbey-free-frame-360.webp",
+        "path": "assets/game/customization/abbey-free-frame-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/abbey-free-frame-v2-web-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/customization/abbey-free-frame-v2-web-512.webp",
+        "width": 512
       }
     ],
     "externalUrl": null,
@@ -3860,8 +4420,16 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/customization/abbey-free-gem-360.webp",
+        "path": "assets/game/customization/abbey-free-gem-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/abbey-free-gem-v2-web-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/customization/abbey-free-gem-v2-web-487.webp",
+        "width": 487
       }
     ],
     "externalUrl": null,
@@ -3889,8 +4457,16 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/customization/abbey-ornate-frame-360.webp",
+        "path": "assets/game/customization/abbey-ornate-frame-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/abbey-ornate-frame-v2-web-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/customization/abbey-ornate-frame-v2-web-512.webp",
+        "width": 512
       }
     ],
     "externalUrl": null,
@@ -3918,8 +4494,16 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/customization/abbey-ornate-gem-360.webp",
+        "path": "assets/game/customization/abbey-ornate-gem-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/abbey-ornate-gem-v2-web-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/customization/abbey-ornate-gem-v2-web-512.webp",
+        "width": 512
       }
     ],
     "externalUrl": null,
@@ -3947,8 +4531,16 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/customization/moonlit-free-frame-360.webp",
+        "path": "assets/game/customization/moonlit-free-frame-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/moonlit-free-frame-v2-web-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/customization/moonlit-free-frame-v2-web-512.webp",
+        "width": 512
       }
     ],
     "externalUrl": null,
@@ -3976,8 +4568,16 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/customization/moonlit-free-gem-360.webp",
+        "path": "assets/game/customization/moonlit-free-gem-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/moonlit-free-gem-v2-web-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/customization/moonlit-free-gem-v2-web-512.webp",
+        "width": 512
       }
     ],
     "externalUrl": null,
@@ -4005,8 +4605,16 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/customization/moonlit-ornate-frame-360.webp",
+        "path": "assets/game/customization/moonlit-ornate-frame-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/moonlit-ornate-frame-v2-web-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/customization/moonlit-ornate-frame-v2-web-512.webp",
+        "width": 512
       }
     ],
     "externalUrl": null,
@@ -4034,8 +4642,16 @@
     "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
     "variants": [
       {
-        "path": "assets/game/customization/moonlit-ornate-gem-360.webp",
+        "path": "assets/game/customization/moonlit-ornate-gem-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/game/customization/moonlit-ornate-gem-v2-web-360.webp",
         "width": 360
+      },
+      {
+        "path": "assets/game/customization/moonlit-ornate-gem-v2-web-508.webp",
+        "width": 508
       }
     ],
     "externalUrl": null,

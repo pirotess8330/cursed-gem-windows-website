@@ -66,13 +66,13 @@ const available = canDisplay(item);
         item.variants.length
           ? item.variants
               .map((v) => `${url(v.path)} ${v.width}w`)
-              .concat(`${url(item.path!)} ${item.targetWidth}w`)
+              .concat(item.variants.some(v=>v.width===item.targetWidth) ? [] : [`${url(item.path!)} ${item.targetWidth}w`])
               .join(", ")
           : undefined
       }
       sizes={sizes}
       loading={priority ? "eager" : "lazy"}
-      fetchpriority={priority ? "high" : "auto"}
+      fetchpriority={priority ? "high" : "low"}
       decoding="async"
     />
     <figcaption>{item.alt}</figcaption>
@@ -86,7 +86,7 @@ const available = canDisplay(item);
       target="_blank"
       rel="noopener noreferrer"
     >
-      Watch on YouTube ↗
+      Watch on YouTube <span class="link-arrow" aria-hidden="true"></span>
     </a>
     <p class="fineprint">
       Opens YouTube in a new tab. Its privacy policy applies.

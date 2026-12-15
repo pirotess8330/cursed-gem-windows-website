@@ -1,4 +1,4 @@
 {
-  "approved": true,
-  "note": "Owner explicitly authorized public launch and selected promotional media distribution December 2, 2026, conditional on all launch-critical checks. Policy verification and Pages setup still block workflow dispatch."
+  "approved": false,
+  "note": "Gothic luxury V2 is a private owner-review candidate. Prior published revisions retain their historical approvals, but this comprehensive new design requires owner review before production deployment. No Pages workflow dispatch or production push is authorized."
 }

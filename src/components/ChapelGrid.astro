@@ -1,29 +1,14 @@
 ---
-import { chapels } from "../data/chapels";
+import { chapels, chapelStyle } from "../data/chapels";
 import { url } from "../data/site";
 import Media from "./Media.astro";
 ---
-
 <div class="chapel-grid">
-  {chapels.map((c) => (
-    <article class="chapel-card" style={`--accent:${c.accent}`}>
+  {chapels.map((c, i) => (
+    <article class="chapel-card" data-chapel={c.slug} data-motif={c.motif} style={chapelStyle(c)}>
       <a href={url(`chapels/${c.slug}/`)}>
-        <Media
-          sizes="(max-width: 440px) calc(100vw - 40px), (max-width: 1050px) 45vw, 395px"
-          id={`CHAPEL-${c.slug}-COVER`}
-        />
-        <div class="card-copy">
-          <p class="eyebrow">
-            {c.access === "free"
-              ? "Included · 30 levels"
-              : "Premium · 6 opening levels free"}
-          </p>
-          <h3>{c.name}</h3>
-          <p>{c.description}</p>
-          <span class="text-link">
-            Enter the chapel <span aria-hidden="true">↗</span>
-          </span>
-        </div>
+        <div class="chapel-card-art"><Media sizes="(max-width:760px) 135px, 220px" id={`CHAPEL-${c.slug}-WINDOW`} /><span class="chapel-number" aria-hidden="true">{String(i+1).padStart(2,'0')}</span></div>
+        <div class="card-copy"><p class="access-label">{c.access === "free" ? "Included · 30 levels" : "Premium · 6 levels free"}</p><h3>{c.name}</h3><p class="chapel-description">{c.description}</p><span class="chapel-enter">Enter this world <span class="link-arrow" aria-hidden="true"></span></span></div>
       </a>
     </article>
   ))}

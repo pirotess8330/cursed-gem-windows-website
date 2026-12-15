@@ -1,0 +1,5 @@
+---
+import { url } from "../data/site";
+const { silver = false } = Astro.props;
+---
+<div class="jewel-divider" aria-hidden="true"><img src={url(`assets/game/branding/${silver ? 'moonlit' : 'abbey'}-divider.svg`)} width="240" height="40" alt="" loading="lazy" /></div>

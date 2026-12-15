@@ -87,6 +87,14 @@ const siteBase =
     }
     if (width === 390) {
       await page.goto(siteBase);
+      assert(await page.locator(".download-strip").isHidden(), "No dock over hero download");
+      await page.locator(".mobile-nav summary").click();
+      await page.waitForTimeout(50);
+      assert(await page.locator("main").evaluate(e=>e.inert), "Menu background must be inert");
+      await page.keyboard.press("Escape");
+      await page.waitForTimeout(50);
+      assert.equal(await page.locator(".mobile-nav[open]").count(),0);
+      assert.equal(await page.locator(".mobile-nav summary:focus").count(),1);
       await page.locator(".mobile-nav summary").click();
       report.interactions.push({
         mobileMenu: await page.locator(".mobile-nav nav").isVisible(),
@@ -100,6 +108,14 @@ const siteBase =
       });
     }
     if (width === 390) {
+      await page.goto(siteBase);
+      for (const button of await page.locator("[data-chapel-choice]").all()) {
+        await button.click();
+        assert.equal(await page.locator("[data-journey-title]").textContent(), await button.getAttribute("data-name"));
+        await page.locator(".journey-window img").evaluate(i=>i.decode());
+        assert.equal(await button.getAttribute("aria-pressed"), "true");
+      }
+      report.interactions.push({ nineThemedChapelSelections: true, menuEscapeAndInert: true });
       await page.goto(siteBase + "grand-restorations/");
       const realRange = page
         .locator("[data-comparison] input[type=range]")
@@ -191,6 +207,11 @@ const siteBase =
   const modules = [
     ...shipped.matchAll(/<script type="module">([\s\S]*?)<\/script>/g),
   ].map((m) => m[1]);
+  // Astro externalizes the same module once it exceeds its inline budget.
+  for (const match of shipped.matchAll(/<script type="module" src="([^"]+)"/g)) {
+    const name = match[1].split("/").at(-1);
+    modules.push(fs.readFileSync("dist/_astro/" + name, "utf8"));
+  }
   assert(modules.length, "Shipped browser module missing");
   await fixture.setContent(
     `<main><div data-comparison><div class="comparison-after"></div><label>Test reveal<input type="range" min="0" max="100" value="50" aria-label="Test reveal"></label></div><div data-customization><select data-layer="gemstone" aria-label="Test gemstone"><option data-src="a.webp">A</option><option data-src="b.webp">B</option></select><img data-layer="gemstone" alt="Test component"/></div></main>`,

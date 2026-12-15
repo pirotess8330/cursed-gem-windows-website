@@ -3,6 +3,7 @@ import Media from "./Media.astro";
 import manifest, { canDisplay } from "../data/media";
 import { review, url } from "../data/site";
 const {
+  priority = false,
   before = "GRAND-01",
   after = "GRAND-02",
   name = "Candlelit Abbey",
@@ -28,30 +29,31 @@ const available =
         src={url(first.path!)}
         srcset={first.variants
           .map((v) => `${url(v.path)} ${v.width}w`)
-          .concat(`${url(first.path!)} ${first.targetWidth}w`)
+          .concat(first.variants.some(v=>v.width===first.targetWidth) ? [] : [`${url(first.path!)} ${first.targetWidth}w`])
           .join(", ")}
-        sizes="(max-width: 640px) calc(100vw - 40px), 600px"
+        sizes="(max-width: 760px) calc(100vw - 40px), 520px"
         alt={`${name} before restoration`}
         width={first.targetWidth}
         height={first.targetHeight}
-        loading="lazy"
+        loading={priority ? "eager" : "lazy"} fetchpriority={priority ? "high" : "auto"}
       />
       <img
         class="comparison-after"
         src={url(second.path!)}
         srcset={second.variants
           .map((v) => `${url(v.path)} ${v.width}w`)
-          .concat(`${url(second.path!)} ${second.targetWidth}w`)
+          .concat(second.variants.some(v=>v.width===second.targetWidth) ? [] : [`${url(second.path!)} ${second.targetWidth}w`])
           .join(", ")}
-        sizes="(max-width: 640px) calc(100vw - 40px), 600px"
+        sizes="(max-width: 760px) calc(100vw - 40px), 520px"
         alt={`${name} fully restored`}
         width={second.targetWidth}
         height={second.targetHeight}
-        loading="lazy"
+        loading={priority ? "eager" : "lazy"} fetchpriority={priority ? "high" : "auto"}
       />
+      <span class="comparison-label label-restored">Restored</span><span class="comparison-label label-before">Awaiting light</span><span class="reveal-jewel" aria-hidden="true">↔</span>
     </div>
     <label>
-      Reveal the restored {name}
+      Drag to reveal the restored {name}
       <input
         type="range"
         min="0"

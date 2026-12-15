@@ -103,6 +103,7 @@ document
         [frame, frameImage],
       ] as const) {
         if (option?.dataset.src && image) {
+          if (option.dataset.sources) image.srcset=option.dataset.sources; else image.removeAttribute("srcset");
           image.src = option.dataset.src;
           image.alt = option.textContent || "Selected component";
         }
@@ -168,3 +169,86 @@ if (returnTop) {
   });
   updateReturnTop();
 }
+
+// V2 progressive enhancement: native links, disclosure, range and selects remain the baseline.
+document.documentElement.classList.add("js");
+const mobileMenu = document.querySelector<HTMLDetailsElement>(".mobile-nav");
+const menuSummary = mobileMenu?.querySelector<HTMLElement>("summary");
+const closeMenu = (restore = true) => {
+  if (!mobileMenu) return;
+  mobileMenu.open = false;
+  if (restore) menuSummary?.focus();
+};
+mobileMenu?.addEventListener("toggle", () => {
+  document.body.classList.toggle("menu-open", mobileMenu.open);
+  document.querySelectorAll<HTMLElement>("main,.site-footer").forEach(el => el.inert = mobileMenu.open);
+  menuSummary?.setAttribute("aria-expanded", String(mobileMenu.open));
+});
+mobileMenu?.querySelector("[data-menu-close]")?.addEventListener("click", () => closeMenu());
+mobileMenu?.addEventListener("keydown", (event) => {
+  if (!mobileMenu.open) return;
+  if (event.key === "Escape") { event.preventDefault(); closeMenu(); }
+  if (event.key === "Tab") {
+    const controls = [...mobileMenu.querySelectorAll<HTMLElement>("summary,a[href],button")].filter(e => e.getClientRects().length);
+    const first = controls[0], last = controls.at(-1);
+    if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
+    else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
+  }
+});
+document.addEventListener("pointerdown", e => { if (mobileMenu?.open && e.target instanceof Node && !mobileMenu.contains(e.target)) closeMenu(false); });
+window.matchMedia("(min-width:761px)").addEventListener("change", e => { if (e.matches) closeMenu(false); });
+
+const dock = document.querySelector<HTMLElement>(".download-strip");
+const otherBadges = [...document.querySelectorAll<HTMLAnchorElement>(".play-badge")].filter(b=>!dock?.contains(b));
+const updateDock = () => {
+  if (!dock) return;
+  const inView = (e: Element) => {const b=e.getBoundingClientRect();return b.height>0&&b.bottom>0&&b.top<innerHeight&&b.right>0&&b.left<innerWidth;};
+  const visibleBadge = otherBadges.some(b => !!b.getClientRects().length && inView(b));
+  const modalOpen = !!document.querySelector("dialog[open]");
+  const footer = document.querySelector(".site-footer");
+  // Hide when a foreground control occupies the docking area rather than covering it.
+  const collidingControl = [...document.querySelectorAll<HTMLElement>("main a,main button,main input,main select,main summary")].some(el => {
+    const b=el.getBoundingClientRect();return b.height>0&&b.bottom>innerHeight-82&&b.top<innerHeight-8&&b.right>innerWidth*.25&&b.left<innerWidth*.75;
+  });
+  dock.hidden = scrollY<120 || visibleBadge || modalOpen || !!mobileMenu?.open || !!(footer&&inView(footer)) || collidingControl;
+};
+if (dock) {
+  const observer=new IntersectionObserver(updateDock,{threshold:[0,.01,1]});otherBadges.forEach(b=>observer.observe(b));
+  let dockFrame=false;
+  window.addEventListener("scroll",()=>{if(!dockFrame){dockFrame=true;requestAnimationFrame(()=>{updateDock();dockFrame=false;});}},{passive:true});
+  window.addEventListener("resize",updateDock);mobileMenu?.addEventListener("toggle",updateDock);
+  document.querySelectorAll("dialog").forEach(d=>d.addEventListener("toggle",updateDock));
+  updateDock();
+}
+
+document.querySelectorAll<HTMLElement>("[data-chapel-journey]").forEach(root=>{
+  root.querySelectorAll<HTMLButtonElement>("[data-chapel-choice]").forEach(button=>button.addEventListener("click",()=>{
+    const data=button.dataset;
+    root.style.cssText=data.theme||"";
+    root.querySelectorAll("[data-chapel-choice]").forEach(b=>b.setAttribute("aria-pressed",String(b===button)));
+    const image=root.querySelector<HTMLImageElement>(".journey-window img");
+    const environment=root.querySelector<HTMLImageElement>("[data-journey-environment]");
+    if(image&&data.window){if(data.windowSources){image.srcset=data.windowSources;}else{image.removeAttribute("srcset");}image.src=data.window;image.alt=`${data.name} restored chapter 1 window.`;image.width=Number(data.windowWidth);image.height=Number(data.windowHeight);}
+    if(environment&&data.environment)environment.src=data.environment;
+    const title=root.querySelector("[data-journey-title]"),description=root.querySelector("[data-journey-description]"),access=root.querySelector("[data-journey-access]"),link=root.querySelector<HTMLAnchorElement>("[data-journey-link]");
+    if(title)title.textContent=data.name||"";if(description)description.textContent=data.description||"";if(access)access.textContent=data.access||"";if(link&&data.path)link.href=data.path;
+  }));
+});
+
+// Silent local clips load only by explicit request. One playing at a time; never autoplay.
+const localVideos=[...document.querySelectorAll<HTMLVideoElement>(".media video")];
+const videoObserver=new IntersectionObserver(entries=>{entries.forEach(e=>{const v=e.target as HTMLVideoElement;if(!e.isIntersecting)v.pause();});},{threshold:0});
+localVideos.forEach(video=>{
+  const shell=document.createElement("div");shell.className="video-shell";video.parentNode?.insertBefore(shell,video);shell.append(video);
+  const button=document.createElement("button");button.type="button";button.className="video-play";
+  const caption=video.closest("figure")?.querySelector("figcaption")?.textContent?.trim()||"gameplay clip";
+  button.setAttribute("aria-label",`Play ${caption}`);const symbol=document.createElement("span");symbol.textContent="▶";symbol.setAttribute("aria-hidden","true");button.append(symbol);shell.append(button);
+  video.controls=false;video.playsInline=true;
+  button.addEventListener("click",async()=>{video.controls=true;button.hidden=true;try{await video.play();}catch{button.hidden=false;video.controls=false;}});
+  video.addEventListener("play",()=>{localVideos.forEach(other=>{if(other!==video)other.pause();});button.hidden=true;video.controls=true;});
+  video.addEventListener("ended",()=>{button.hidden=false;video.controls=false;});
+  videoObserver.observe(video);
+});
+document.addEventListener("visibilitychange",()=>{if(document.hidden)localVideos.forEach(v=>v.pause());});
+const ambientObserver=new IntersectionObserver(entries=>entries.forEach(e=>e.target.classList.toggle("is-in-view",e.isIntersecting)));
+document.querySelectorAll("[data-ambient]").forEach(el=>ambientObserver.observe(el));

@@ -67,14 +67,15 @@ const videos = manifest.filter(
       Showing the selected artwork and gameplay captures.
     </p>
     <div class="gallery-grid">
-      {items.map((m) => (
+      {items.map((m,index) => (
         <article data-category={category(m)}>
           <a href={url(m.path!)} data-lightbox data-caption={m.alt}>
             <Media
-              sizes="(max-width: 440px) calc(100vw - 40px), (max-width: 1050px) 45vw, 395px"
+              priority={index < 3}
+              sizes={`(max-width:760px) ${Math.min(170,Math.round(200*m.targetWidth/m.targetHeight))}px, ${Math.min(380,Math.round(300*m.targetWidth/m.targetHeight))}px`}
               id={m.id}
             />
-            <span class="text-link">Enlarge image ↗</span>
+            <span class="text-link">Enlarge image <span class="link-arrow" aria-hidden="true"></span></span>
           </a>
           <p class="media-kind">
             {m.kind ||
@@ -110,7 +111,6 @@ const videos = manifest.filter(
     <section class="section">
       <h2>In motion</h2>
       <Media id="VID-01" />
-      <Media id="VID-10" />
     </section>
   </section>
 </Layout>

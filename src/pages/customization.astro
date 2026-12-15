@@ -31,7 +31,8 @@ const currentInterface = canDisplay(manifest.find((m) => m.id === "CUSTOM-05"));
       </div>
       <Media id={currentInterface ? "CUSTOM-05" : "PUBLIC-CUSTOM"} />
     </div>
-    <div class="split section">
+    <LookPreview />
+    <div class="split section detail-collection">
       {[
         "Gemstone designs",
         "Ornamental frames",
@@ -44,8 +45,6 @@ const currentInterface = canDisplay(manifest.find((m) => m.id === "CUSTOM-05"));
         </article>
       ))}
     </div>
-    <LookPreview />
-
     <Media id="VID-09" />
   </section>
 </Layout>

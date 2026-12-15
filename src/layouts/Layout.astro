@@ -1,5 +1,10 @@
 ---
 import "../styles/global.css";
+import displayFont from "../../public/assets/fonts/display.woff2?url";
+import italicFont from "../../public/assets/fonts/display-italic.woff2?url";
+import bodyFont from "../../public/assets/fonts/body.woff2?url";
+import "../styles/luxury.css";
+import { chapels, chapelStyle } from "../data/chapels";
 import PlayBadge from "../components/PlayBadge.astro";
 import release from "../data/release.json";
 import Wordmark from "../components/Wordmark.astro";
@@ -23,6 +28,11 @@ const canonical = new URL(
   Astro.url.pathname.endsWith("/404/") ? url("404.html") : Astro.url.pathname,
   Astro.site,
 );
+const currentChapel = chapels.find(c => Astro.url.pathname.includes(`/chapels/${c.slug}/`));
+const pageEnvironment = manifest.find(m=>m.id===`CHAPEL-${currentChapel?.slug || (Astro.url.pathname.includes("grand-restorations") ? "candlelit-abbey" : Astro.url.pathname.includes("customization") || Astro.url.pathname.includes("gameplay") ? "moonlit-cathedral" : "astral-basilica")}-HERO`);
+const pageTheme = (currentChapel ? chapelStyle(currentChapel) : "") + (pageEnvironment?.path ? `;--page-environment:url("${url(pageEnvironment.variants.find(v=>v.width===480)?.path || pageEnvironment.path)}")` : "");
+const navJewels = ["abbey-ornate", "moonlit-free", "moonlit-ornate", "abbey-free", "abbey-ornate", "moonlit-ornate"];
+const navGemSrc = (name:string) => {const m=manifest.find(m=>m.id===`COMPONENT-${name}-gem`);return url(m?.variants.find(v=>v.width===180)?.path || m?.path || `assets/game/customization/${name}-gem.webp`);};
 const navigation = [
   ["", "Home"],
   ["gameplay/", "Gameplay"],
@@ -75,14 +85,16 @@ const navigation = [
       rel="icon"
       href={url(favicon?.path || "assets/branding/favicon.png")}
     />
-    <meta name="theme-color" content="#0b0e12" />
+    <meta name="theme-color" content="#100c1d" />
     <link
       rel="preload"
-      href={url("assets/fonts/display.woff2")}
+      href={displayFont}
       as="font"
       type="font/woff2"
       crossorigin
     />
+    <link rel="preload" href={bodyFont} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={italicFont} as="font" type="font/woff2" crossorigin />
     <script
       type="application/ld+json"
       set:html={JSON.stringify({
@@ -128,7 +140,7 @@ const navigation = [
       })}
     />
   </head>
-  <body data-review={String(review)} style={`--accent:${accent}`}>
+  <body data-review={String(review)} data-page={Astro.url.pathname.split("/").filter(Boolean).slice(-1)[0] || "home"} style={`--accent:${accent};${pageTheme}`}>
     <a class="skip" href="#main">
       Skip to content
     </a>
@@ -145,25 +157,30 @@ const navigation = [
         {navigation.map(([href, label]) => (
           <a
             href={url(href)}
-            aria-current={Astro.url.pathname === url(href) ? "page" : undefined}
+            aria-current={Astro.url.pathname === url(href) ? "page" : href && Astro.url.pathname.startsWith(url(href)) ? "location" : undefined}
           >
             {label}
           </a>
         ))}
       </nav>
       <details class="mobile-nav">
-        <summary>
-          Menu <span aria-hidden="true">☰</span>
-        </summary>
-        <nav aria-label="Mobile primary">
-          {navigation.map(([href, label]) => (
-            <a href={url(href)}>{label}</a>
-          ))}
-        </nav>
+        <summary aria-controls="mobile-menu-panel"><span class="menu-gem" aria-hidden="true">◇</span> Explore <span class="menu-lines" aria-hidden="true"></span></summary>
+        <div class="mobile-menu-panel" id="mobile-menu-panel">
+          <div class="menu-heading"><span>Your journey into the light</span><button type="button" data-menu-close aria-label="Close navigation">Close ×</button></div>
+          <nav aria-label="Mobile primary">
+            {navigation.map(([href, label], i) => (
+              <a href={url(href)} aria-current={Astro.url.pathname === url(href) ? "page" : href && Astro.url.pathname.startsWith(url(href)) ? "location" : undefined}>
+                <img src={navGemSrc(navJewels[i])} width="44" height="44" alt="" loading="lazy" />
+                <span>{label}<small>{["Find your light", "Follow the gemstones", "Nine distinct worlds", "Bring the glass to life", "A jewel of your own", "Collected moments"][i]}</small></span><span class="link-arrow" aria-hidden="true"></span>
+              </a>
+            ))}
+          </nav>
+          <div class="menu-download"><PlayBadge /></div>
+        </div>
       </details>
     </header>
-    <aside class="download-strip" aria-label="Get the Android game">
-      <span>Available now for Android</span><PlayBadge />
+    <aside class="download-strip" aria-label="Get the Android game" hidden>
+      <span class="download-title">Find your light.</span><PlayBadge />
     </aside>
     <main id="main" tabindex="-1">
       <slot />
