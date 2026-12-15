@@ -168,37 +168,13 @@ const navigation = [
     <main id="main" tabindex="-1">
       <slot />
     </main>
-    <footer>
-      <div class="footer-intro">
-        <a class="wordmark" href={url()}>
-          <Wordmark />
-        </a>
-        <p>
-          A game by{" "}
-          <a class="studio" href={parent} aria-label="Velvet and Pixel">
-            <Wordmark studio />
-          </a>
-        </p>
-        <p>Find your light.</p>
-      </div>
-      <nav aria-label="Footer">
-        {[
-          ["content/", "Content & unlocks"],
-          ["news/", "News & updates"],
-          ["faq/", "FAQ"],
-          ["support/", "Support"],
-          ["press/", "Press resources"],
-          ["privacy/", "Privacy"],
-        ].map(([p, t]) => (
-          <a href={url(p)}>{t}</a>
-        ))}
-        <a href={parent}>Velvet &amp; Pixel ↗</a>
-        <a href={`mailto:${contact}`}>Contact the studio ↗</a>
+    <footer class="site-footer">
+      <div class="footer-intro"><a class="wordmark" href={url()}><Wordmark /></a><p>Find your light.<br/>A game by <a href={parent}>Velvet &amp; Pixel</a>.</p></div>
+      <nav aria-label="Footer" class="footer-links">
+        <div><h2>Explore</h2><a href={url("content/")}>Content &amp; unlocks</a><a href={url("news/")}>News &amp; updates</a><a href={url("press/")}>Press resources</a></div>
+        <div><h2>Help &amp; privacy</h2><a href={url("faq/")}>FAQ</a><a href={url("support/")}>Support</a><a href={url("privacy/")}>Privacy</a><a href={`mailto:${contact}`}>Contact the studio</a></div>
       </nav>
-      <p class="copyright">
-        © {new Date().getUTCFullYear()} Velvet &amp; Pixel.{" "}
-        <span>Available on Google Play for Android.</span>
-      </p>
+      <div class="footer-bottom"><p>© {new Date().getUTCFullYear()} Velvet &amp; Pixel</p><p>Available on Google Play · Android</p></div>
     </footer>
     <button class="return-top" type="button" aria-label="Return to top" hidden>
       <span aria-hidden="true">↑</span>
