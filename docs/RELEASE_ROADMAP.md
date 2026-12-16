@@ -216,3 +216,8 @@ The existing review site now serves the full all-nine build at https://cursed-ge
 ### Production publication authorized — December 16
 
 Owner explicitly instructed publication of the completed all-nine Choose your chapel experience. This supersedes all earlier review-only approval notes. Includes the reviewed straight-on jewel presentation, Blooming Cloister separation and lowered Obsidian Organum frame. Approval gates are now true. All existing theme, accessibility, download dock, SEO and historical media contracts are preserved. Local Astro check passes with zero diagnostics; review and production builds/static checks pass across24pages,160media records,173stable IDs/aliases, plus preference precedence/fallback/storage tests. Publish through the existing manual launch workflow on main at https://gothicgemwindows.velvetandpixel.com/; perform actual live browser verification after successful deployment. No Android, campaign, email or unrelated product changes.
+
+
+### Nine-chapel production verified
+
+Production source dc7ccd57845df3c553586a926cf3665da23f550e deployed successfully through manual launch run49736626798 to https://gothicgemwindows.velvetandpixel.com/. Allnine themes are now public. Actual Chromium checks pass18themeviews at390/1440: selection transitions, authentic hero layers decoded, no horizontal overflow/runtime errors, URL attribution retention, saved preference, featured catalogue order, explicit/invalid link handling, canonical URL and unchanged Google Play destination. Twenty screenshots and machine-readable validation are retained at /workspace/artifacts/ggw-production-nine/. Earlier private-only or publication-pending notes are superseded. No Android, outreach or other product changes.

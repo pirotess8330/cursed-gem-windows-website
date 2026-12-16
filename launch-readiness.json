@@ -37,5 +37,30 @@
     "status": "published-and-live-verified",
     "verifiedAt": "2026-12-07",
     "verifiedContentRoutes": 21
+  },
+  "chapelThemeDeployment": {
+    "status": "published-and-live-verified",
+    "sourceCommit": "dc7ccd57845df3c553586a926cf3665da23f550e",
+    "workflowRun": 49736626798,
+    "url": "https://gothicgemwindows.velvetandpixel.com/",
+    "verifiedAt": "2026-12-16",
+    "themeCount": 9,
+    "browserWidths": [
+      390,
+      1440
+    ],
+    "themeViews": 18,
+    "validated": [
+      "selector",
+      "theme artwork loading",
+      "no horizontal overflow",
+      "themed URL and attribution",
+      "persistent preference",
+      "featured catalogue ordering",
+      "explicit URL precedence",
+      "invalid ID fallback",
+      "canonical URL",
+      "unchanged Google Play link"
+    ]
   }
 }
