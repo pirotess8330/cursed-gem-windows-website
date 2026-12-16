@@ -1,5 +1,5 @@
 {
-  "lastReviewed": "2026-12-07",
+  "lastReviewed": "2026-12-16",
   "websiteVersion": "0.3.1",
   "ownerVisualApproval": true,
   "publicDeploymentAuthorized": true,
@@ -10,7 +10,7 @@
     "productionCandidateValidated": true,
     "pagesConfigurationVerified": true
   },
-  "note": "December7 Android release update is deployed and live-verified on the configured custom domain. The original publication record is retained as history.",
+  "note": "Owner explicitly approved publication of the completed all-nine chapel experience. Earlier review-only status is superseded. Existing release verification and historical deployment records retained.",
   "publication": {
     "status": "published",
     "url": "https://pirotess8330.github.io/cursed-gem-windows-website/",
