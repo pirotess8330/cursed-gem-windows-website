@@ -290,3 +290,8 @@ Validation: Astro check (54 files) reports zero errors/warnings; review build/st
 Four-page before/after screenshot comparison and machine-readable browser results are in /workspace/artifacts/ggw-hero-corrections/. Owner-approved direction retained; changes are local review source, not a production deployment. Live website and release configuration remain unchanged.
 
 Correction source:69d09ff. Verified owner-only screenshot PDF: https://drive.google.com/file/d/1FfA6-w0SMF6YpAcH3xA2ZrDfND4OdOFw/view?usp=drivesdk (914725bytes,SHA256961bdcf95d6a74cbbf7a40b79812aa613bba1e6a3b909c910a0d04798bf98ccf). Existing shared handoff updated in place.
+
+
+### Owner-private interactive phone preview is live
+
+The existing review site now serves the full all-nine build at https://cursed-gem-windows-review.mightycoil1.chatgpt.site . Saved version4; deployment appgdep_6b221dd6fb648191b9eb684fb81dd319 succeeded. Existing sole-owner audience reverified, unchanged. Snapshot f0528b2747de3a9882747e76928ac12baa5054cb built from canonical source c1ed966 with hero corrections69d09ff.24-page review build/static/preference tests pass; private-origin/root paths/noindex retained. Two bounded source pushes resolve the host64MiB limit; only the final complete snapshot was deployed. No credentials persisted. Owner can test Choose your chapel, allnine themes/transitions, navigation and saved preference on phone. Native deployment is verified; owner-phone interaction acceptance is pending. Production remains unchanged and unapproved. Existing shared handoff updated.
