@@ -145,8 +145,8 @@ html[data-composition=wildwood] .theme-jewel{width:32vw;right:2%;top:49%;transfo
 
 /* Six additional worlds use their native round glass and matched ornate layers.
    Primary jewels remain upright: geometry comes from the original measured cells. */
-html[data-composition=rose-arbour] .theme-round{width:61%;right:-13%;top:19%;mask-image:radial-gradient(ellipse at 45% 40%,#000 46%,transparent 80%);}
-html[data-composition=rose-arbour] .theme-jewel{width:40vw;right:8%;top:3%;}
+html[data-composition=rose-arbour] .theme-round{width:49%;right:27%;top:-25%;mask-image:radial-gradient(ellipse at 45% 40%,#000 46%,transparent 80%);}
+html[data-composition=rose-arbour] .theme-jewel{width:37vw;right:1%;top:27%;filter:drop-shadow(-16px 20px 24px #120914d9);}
 html[data-composition=rose-arbour] .theme-environment{opacity:.68;}
 html[data-composition=rose-arbour] .theme-environment img{object-position:84% 30%;}
 html[data-composition=rose-arbour] .theme-illumination{background:linear-gradient(155deg,transparent 40%,#edb7cf24 49%,transparent 65%);clip-path:polygon(70% 0,100% 0,90% 100%,8% 100%);}
@@ -156,7 +156,7 @@ html[data-composition=ruby-vault] .theme-environment{opacity:.72;}
 html[data-composition=ruby-vault] .theme-environment img{object-position:65% 65%;}
 html[data-composition=ruby-vault] .theme-illumination{background:linear-gradient(170deg,transparent 24%,#eea46635 33%,transparent 49%);clip-path:polygon(32% 0,70% 0,100% 100%,83% 100%);}
 html[data-composition=black-organ] .theme-round{width:34%;right:34%;top:44%;opacity:.75;mask-image:linear-gradient(#000 40%,transparent 88%);}
-html[data-composition=black-organ] .theme-jewel{width:54vw;right:-6%;top:-14%;filter:drop-shadow(0 18px 20px #000b);}
+html[data-composition=black-organ] .theme-jewel{width:48vw;right:-2%;top:5%;filter:drop-shadow(0 18px 20px #000b);}
 html[data-composition=black-organ] .theme-environment{opacity:.65;}
 html[data-composition=black-organ] .theme-environment img{object-position:65% 0;}
 html[data-composition=black-organ] .theme-illumination{background:linear-gradient(90deg,transparent 55%,#92e8e919 57%,transparent 60%,transparent 75%,#92e8e924 76%,transparent 79%);clip-path:polygon(40% 0,95% 0,80% 100%,20% 100%);}
@@ -190,12 +190,12 @@ html[data-composition=silver-current] .theme-illumination{background:linear-grad
 html:is([data-composition=rose-arbour],[data-composition=ruby-vault],[data-composition=black-organ],[data-composition=root-sanctum],[data-composition=opal-dawn],[data-composition=silver-current]) .page-intro::before{background-position:var(--world-environment-x) 35%;}
 
 @media(max-width:760px){
- html[data-composition=rose-arbour] .theme-round{width:132%;right:-46%;top:-2%;}
- html[data-composition=rose-arbour] .theme-jewel{width:70%;right:-13%;top:0%;}
+ html[data-composition=rose-arbour] .theme-round{width:107%;right:17%;top:-28%;}
+ html[data-composition=rose-arbour] .theme-jewel{width:72%;right:-5%;top:5%;}
  html[data-composition=ruby-vault] .theme-round{width:88%;right:29%;top:-24%;}
  html[data-composition=ruby-vault] .theme-jewel{width:96%;right:-34%;top:4%;}
  html[data-composition=black-organ] .theme-round{width:90%;right:26%;top:7%;opacity:.6;}
- html[data-composition=black-organ] .theme-jewel{width:94%;right:-27%;top:-18%;}
+ html[data-composition=black-organ] .theme-jewel{width:80%;right:-9%;top:0%;}
  html[data-composition=root-sanctum] .theme-round{width:112%;right:10%;top:-23%;}
  html[data-composition=root-sanctum] .theme-jewel{width:87%;right:-29%;top:6%;}
  html[data-composition=opal-dawn] .theme-round{width:137%;right:-68%;top:-34%;}
