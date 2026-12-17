@@ -21,10 +21,10 @@ interface Props {
 }
 const { title, description, noindex = false, accent = "#cdb17c" } = Astro.props;
 // Use approved title-free artwork until renamed sharing composition is delivered.
-const social = manifest.find((m) => m.id === "SOCIAL-01" && canDisplay(m));
+const social = manifest.find((m) => m.id === "BRAND-03" && canDisplay(m));
 const trailer = manifest.find((m) => m.id === "VID-01")!;
 const trailerPoster = manifest.find(
-  (m) => m.id === "CHAPEL-obsidian-organum-COVER",
+  (m) => m.id === "CHAPEL-moonlit-cathedral-ROUND-V3",
 );
 const favicon = manifest.find((m) => m.id === "BRAND-07" && canDisplay(m));
 const canonical = new URL(

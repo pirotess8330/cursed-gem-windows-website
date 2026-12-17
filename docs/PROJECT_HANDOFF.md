@@ -319,3 +319,9 @@ Audit also found a second video alias and the final16-second teaser frame showin
 ### Withdrawal publication verified
 
 Runtime ef9e268e41ff9bf5a4e31a8b139e105c420f24e2 is live via successful manual launch49991160961. All20withdrawn direct URLs return404; gray Moonlit preview remains200 with the original SHA256. Live homepage/gallery/restoration HTML excludes withdrawn paths. Review/production checks pass24pages;Astro zero diagnostics. Four390/1440 browser cases pass gray-only Moonlit,no reveal/closeups,unaffected Abbey comparison,no overflow/runtime errors. Original files remain in ignored private storage. Other premium chapter3/5 previews remain unchanged pending the owner’s decision.
+
+
+## Owner-requested paid reveal withdrawal
+Removed the completed chapter 3 and 5 window images from all five premium chapels, plus promotional composites containing paid Grand Restoration reveals. Original files retained privately under `.internal/withdrawn-paid-reveals/`; historical public URLs are intentionally withdrawn. Free first-round previews, free chapel artwork, and authentic unrestored Moonlit Grand preview remain. Shop-visible customization assets retain their approved presentation.
+
+Validation: Astro check has zero errors/warnings; review and production package checks pass (24 routes); 18 responsive page cases at 390/1440 px pass without overflow or browser errors. 201 files including historical derivatives withdrawn; no withdrawn path remains in generated HTML or downloads. Social/press imagery uses existing safe identity/free Abbey assets.

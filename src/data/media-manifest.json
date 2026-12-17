@@ -304,41 +304,21 @@
     "section": "showcase",
     "type": "image",
     "filename": "cover.webp",
-    "path": "assets/chapels/moonlit-cathedral/cover-ggw-v2.webp",
+    "path": null,
     "aspectRatio": "1672:940",
     "targetWidth": 1672,
     "targetHeight": 940,
-    "status": "approved",
+    "status": "withheld-by-owner",
     "source": "Previously published studio promotional media",
     "alt": "Moonlit Cathedral official chapel showcase",
-    "approval": "public-approved",
-    "notes": "Moonlit Cathedral official chapel showcase",
-    "variants": [
-      {
-        "path": "assets/chapels/moonlit-cathedral/cover-ggw-v2-v2-web-180.webp",
-        "width": 180
-      },
-      {
-        "path": "assets/chapels/moonlit-cathedral/cover-ggw-v2-v2-web-360.webp",
-        "width": 360
-      },
-      {
-        "path": "assets/chapels/moonlit-cathedral/cover-ggw-v2-v2-web-600.webp",
-        "width": 600
-      },
-      {
-        "path": "assets/chapels/moonlit-cathedral/cover-ggw-v2-v2-web-800.webp",
-        "width": 800
-      },
-      {
-        "path": "assets/chapels/moonlit-cathedral/cover-ggw-v2-v2-web-1672.webp",
-        "width": 1672
-      }
-    ],
+    "approval": "owner-withheld",
+    "notes": "Owner withdrew fully revealed paid window artwork, including promotional composites. Original masters retained privately; free first-round previews remain available.",
+    "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/moonlit-cathedral/cover-ggw-v2.webp"
+    "expectedPath": "assets/chapels/moonlit-cathedral/cover-ggw-v2.webp",
+    "gallery": false
   },
   {
     "id": "CHAPEL-moonlit-cathedral-HERO",
@@ -592,41 +572,21 @@
     "section": "showcase",
     "type": "image",
     "filename": "cover.webp",
-    "path": "assets/chapels/overgrown-chapel/cover-ggw-v2.webp",
+    "path": null,
     "aspectRatio": "1672:941",
     "targetWidth": 1672,
     "targetHeight": 941,
-    "status": "approved",
+    "status": "withheld-by-owner",
     "source": "Previously published studio promotional media",
     "alt": "Overgrown Chapel official chapel showcase",
-    "approval": "public-approved",
-    "notes": "Overgrown Chapel official chapel showcase",
-    "variants": [
-      {
-        "path": "assets/chapels/overgrown-chapel/cover-ggw-v2-v2-web-180.webp",
-        "width": 180
-      },
-      {
-        "path": "assets/chapels/overgrown-chapel/cover-ggw-v2-v2-web-360.webp",
-        "width": 360
-      },
-      {
-        "path": "assets/chapels/overgrown-chapel/cover-ggw-v2-v2-web-600.webp",
-        "width": 600
-      },
-      {
-        "path": "assets/chapels/overgrown-chapel/cover-ggw-v2-v2-web-800.webp",
-        "width": 800
-      },
-      {
-        "path": "assets/chapels/overgrown-chapel/cover-ggw-v2-v2-web-1672.webp",
-        "width": 1672
-      }
-    ],
+    "approval": "owner-withheld",
+    "notes": "Owner withdrew fully revealed paid window artwork, including promotional composites. Original masters retained privately; free first-round previews remain available.",
+    "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/overgrown-chapel/cover-ggw-v2.webp"
+    "expectedPath": "assets/chapels/overgrown-chapel/cover-ggw-v2.webp",
+    "gallery": false
   },
   {
     "id": "CHAPEL-overgrown-chapel-HERO",
@@ -880,41 +840,21 @@
     "section": "showcase",
     "type": "image",
     "filename": "cover.webp",
-    "path": "assets/chapels/blooming-cloister/cover-ggw-v2.webp",
+    "path": null,
     "aspectRatio": "1672:940",
     "targetWidth": 1672,
     "targetHeight": 940,
-    "status": "approved",
+    "status": "withheld-by-owner",
     "source": "Previously published studio promotional media",
     "alt": "Blooming Cloister official chapel showcase",
-    "approval": "public-approved",
-    "notes": "Blooming Cloister official chapel showcase",
-    "variants": [
-      {
-        "path": "assets/chapels/blooming-cloister/cover-ggw-v2-v2-web-180.webp",
-        "width": 180
-      },
-      {
-        "path": "assets/chapels/blooming-cloister/cover-ggw-v2-v2-web-360.webp",
-        "width": 360
-      },
-      {
-        "path": "assets/chapels/blooming-cloister/cover-ggw-v2-v2-web-600.webp",
-        "width": 600
-      },
-      {
-        "path": "assets/chapels/blooming-cloister/cover-ggw-v2-v2-web-800.webp",
-        "width": 800
-      },
-      {
-        "path": "assets/chapels/blooming-cloister/cover-ggw-v2-v2-web-1672.webp",
-        "width": 1672
-      }
-    ],
+    "approval": "owner-withheld",
+    "notes": "Owner withdrew fully revealed paid window artwork, including promotional composites. Original masters retained privately; free first-round previews remain available.",
+    "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/blooming-cloister/cover-ggw-v2.webp"
+    "expectedPath": "assets/chapels/blooming-cloister/cover-ggw-v2.webp",
+    "gallery": false
   },
   {
     "id": "CHAPEL-blooming-cloister-HERO",
@@ -1168,41 +1108,21 @@
     "section": "showcase",
     "type": "image",
     "filename": "cover.webp",
-    "path": "assets/chapels/crimson-vespers/cover-ggw-v2.webp",
+    "path": null,
     "aspectRatio": "1672:940",
     "targetWidth": 1672,
     "targetHeight": 940,
-    "status": "approved",
+    "status": "withheld-by-owner",
     "source": "Previously published studio promotional media",
     "alt": "Crimson Vespers official chapel showcase",
-    "approval": "public-approved",
-    "notes": "Crimson Vespers official chapel showcase",
-    "variants": [
-      {
-        "path": "assets/chapels/crimson-vespers/cover-ggw-v2-v2-web-180.webp",
-        "width": 180
-      },
-      {
-        "path": "assets/chapels/crimson-vespers/cover-ggw-v2-v2-web-360.webp",
-        "width": 360
-      },
-      {
-        "path": "assets/chapels/crimson-vespers/cover-ggw-v2-v2-web-600.webp",
-        "width": 600
-      },
-      {
-        "path": "assets/chapels/crimson-vespers/cover-ggw-v2-v2-web-800.webp",
-        "width": 800
-      },
-      {
-        "path": "assets/chapels/crimson-vespers/cover-ggw-v2-v2-web-1672.webp",
-        "width": 1672
-      }
-    ],
+    "approval": "owner-withheld",
+    "notes": "Owner withdrew fully revealed paid window artwork, including promotional composites. Original masters retained privately; free first-round previews remain available.",
+    "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/crimson-vespers/cover-ggw-v2.webp"
+    "expectedPath": "assets/chapels/crimson-vespers/cover-ggw-v2.webp",
+    "gallery": false
   },
   {
     "id": "CHAPEL-crimson-vespers-HERO",
@@ -1370,33 +1290,16 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-3.webp",
-    "path": "assets/game/chapels/crimson-vespers/window-3.webp",
+    "path": null,
     "aspectRatio": "672:1162",
     "targetWidth": 672,
     "targetHeight": 1162,
-    "status": "approved-for-publication",
+    "status": "withheld-by-owner",
     "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
     "alt": "Crimson Vespers restored chapter 3 window.",
-    "approval": "public-approved",
-    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
-    "variants": [
-      {
-        "path": "assets/game/chapels/crimson-vespers/window-3-v2-web-180.webp",
-        "width": 180
-      },
-      {
-        "path": "assets/game/chapels/crimson-vespers/window-3-v2-web-360.webp",
-        "width": 360
-      },
-      {
-        "path": "assets/game/chapels/crimson-vespers/window-3-v2-web-600.webp",
-        "width": 600
-      },
-      {
-        "path": "assets/game/chapels/crimson-vespers/window-3-v2-web-672.webp",
-        "width": 672
-      }
-    ],
+    "approval": "owner-withheld",
+    "notes": "Owner withdrew fully revealed paid window artwork, including promotional composites. Original masters retained privately; free first-round previews remain available.",
+    "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
@@ -1412,33 +1315,16 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-5.webp",
-    "path": "assets/game/chapels/crimson-vespers/window-5.webp",
+    "path": null,
     "aspectRatio": "672:1010",
     "targetWidth": 672,
     "targetHeight": 1010,
-    "status": "approved-for-publication",
+    "status": "withheld-by-owner",
     "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
     "alt": "Crimson Vespers restored chapter 5 window.",
-    "approval": "public-approved",
-    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
-    "variants": [
-      {
-        "path": "assets/game/chapels/crimson-vespers/window-5-v2-web-180.webp",
-        "width": 180
-      },
-      {
-        "path": "assets/game/chapels/crimson-vespers/window-5-v2-web-360.webp",
-        "width": 360
-      },
-      {
-        "path": "assets/game/chapels/crimson-vespers/window-5-v2-web-600.webp",
-        "width": 600
-      },
-      {
-        "path": "assets/game/chapels/crimson-vespers/window-5-v2-web-672.webp",
-        "width": 672
-      }
-    ],
+    "approval": "owner-withheld",
+    "notes": "Owner withdrew fully revealed paid window artwork, including promotional composites. Original masters retained privately; free first-round previews remain available.",
+    "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
@@ -1456,41 +1342,21 @@
     "section": "showcase",
     "type": "image",
     "filename": "cover.webp",
-    "path": "assets/chapels/obsidian-organum/cover-ggw-v2.webp",
+    "path": null,
     "aspectRatio": "1672:940",
     "targetWidth": 1672,
     "targetHeight": 940,
-    "status": "approved",
+    "status": "withheld-by-owner",
     "source": "Previously published studio promotional media",
     "alt": "Obsidian Organum official chapel showcase",
-    "approval": "public-approved",
-    "notes": "Obsidian Organum official chapel showcase",
-    "variants": [
-      {
-        "path": "assets/chapels/obsidian-organum/cover-ggw-v2-v2-web-180.webp",
-        "width": 180
-      },
-      {
-        "path": "assets/chapels/obsidian-organum/cover-ggw-v2-v2-web-360.webp",
-        "width": 360
-      },
-      {
-        "path": "assets/chapels/obsidian-organum/cover-ggw-v2-v2-web-600.webp",
-        "width": 600
-      },
-      {
-        "path": "assets/chapels/obsidian-organum/cover-ggw-v2-v2-web-800.webp",
-        "width": 800
-      },
-      {
-        "path": "assets/chapels/obsidian-organum/cover-ggw-v2-v2-web-1672.webp",
-        "width": 1672
-      }
-    ],
+    "approval": "owner-withheld",
+    "notes": "Owner withdrew fully revealed paid window artwork, including promotional composites. Original masters retained privately; free first-round previews remain available.",
+    "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/obsidian-organum/cover-ggw-v2.webp"
+    "expectedPath": "assets/chapels/obsidian-organum/cover-ggw-v2.webp",
+    "gallery": false
   },
   {
     "id": "CHAPEL-obsidian-organum-HERO",
@@ -1658,38 +1524,21 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-3.webp",
-    "path": "assets/game/chapels/obsidian-organum/window-3.webp",
+    "path": null,
     "aspectRatio": "672:1162",
     "targetWidth": 672,
     "targetHeight": 1162,
-    "status": "approved-for-publication",
+    "status": "withheld-by-owner",
     "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
     "alt": "Obsidian Organum restored chapter 3 window.",
-    "approval": "public-approved",
-    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
-    "variants": [
-      {
-        "path": "assets/game/chapels/obsidian-organum/window-3-v2-web-180.webp",
-        "width": 180
-      },
-      {
-        "path": "assets/game/chapels/obsidian-organum/window-3-v2-web-360.webp",
-        "width": 360
-      },
-      {
-        "path": "assets/game/chapels/obsidian-organum/window-3-v2-web-600.webp",
-        "width": 600
-      },
-      {
-        "path": "assets/game/chapels/obsidian-organum/window-3-v2-web-672.webp",
-        "width": 672
-      }
-    ],
+    "approval": "owner-withheld",
+    "notes": "Owner withdrew fully revealed paid window artwork, including promotional composites. Original masters retained privately; free first-round previews remain available.",
+    "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
     "expectedPath": "assets/game/chapels/obsidian-organum/window-3.webp",
-    "gallery": true,
+    "gallery": false,
     "kind": "Actual game screenshot",
     "category": "Stained glass"
   },
@@ -1700,33 +1549,16 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-5.webp",
-    "path": "assets/game/chapels/obsidian-organum/window-5.webp",
+    "path": null,
     "aspectRatio": "672:1010",
     "targetWidth": 672,
     "targetHeight": 1010,
-    "status": "approved-for-publication",
+    "status": "withheld-by-owner",
     "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
     "alt": "Obsidian Organum restored chapter 5 window.",
-    "approval": "public-approved",
-    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
-    "variants": [
-      {
-        "path": "assets/game/chapels/obsidian-organum/window-5-v2-web-180.webp",
-        "width": 180
-      },
-      {
-        "path": "assets/game/chapels/obsidian-organum/window-5-v2-web-360.webp",
-        "width": 360
-      },
-      {
-        "path": "assets/game/chapels/obsidian-organum/window-5-v2-web-600.webp",
-        "width": 600
-      },
-      {
-        "path": "assets/game/chapels/obsidian-organum/window-5-v2-web-672.webp",
-        "width": 672
-      }
-    ],
+    "approval": "owner-withheld",
+    "notes": "Owner withdrew fully revealed paid window artwork, including promotional composites. Original masters retained privately; free first-round previews remain available.",
+    "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
@@ -1744,41 +1576,21 @@
     "section": "showcase",
     "type": "image",
     "filename": "cover.webp",
-    "path": "assets/chapels/emerald-abyss/cover-ggw-v2.webp",
+    "path": null,
     "aspectRatio": "1672:940",
     "targetWidth": 1672,
     "targetHeight": 940,
-    "status": "approved",
+    "status": "withheld-by-owner",
     "source": "Previously published studio promotional media",
     "alt": "Emerald Abyss official chapel showcase",
-    "approval": "public-approved",
-    "notes": "Emerald Abyss official chapel showcase",
-    "variants": [
-      {
-        "path": "assets/chapels/emerald-abyss/cover-ggw-v2-v2-web-180.webp",
-        "width": 180
-      },
-      {
-        "path": "assets/chapels/emerald-abyss/cover-ggw-v2-v2-web-360.webp",
-        "width": 360
-      },
-      {
-        "path": "assets/chapels/emerald-abyss/cover-ggw-v2-v2-web-600.webp",
-        "width": 600
-      },
-      {
-        "path": "assets/chapels/emerald-abyss/cover-ggw-v2-v2-web-800.webp",
-        "width": 800
-      },
-      {
-        "path": "assets/chapels/emerald-abyss/cover-ggw-v2-v2-web-1672.webp",
-        "width": 1672
-      }
-    ],
+    "approval": "owner-withheld",
+    "notes": "Owner withdrew fully revealed paid window artwork, including promotional composites. Original masters retained privately; free first-round previews remain available.",
+    "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/emerald-abyss/cover-ggw-v2.webp"
+    "expectedPath": "assets/chapels/emerald-abyss/cover-ggw-v2.webp",
+    "gallery": false
   },
   {
     "id": "CHAPEL-emerald-abyss-HERO",
@@ -1954,33 +1766,16 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-3.webp",
-    "path": "assets/game/chapels/emerald-abyss/window-3.webp",
+    "path": null,
     "aspectRatio": "672:1414",
     "targetWidth": 672,
     "targetHeight": 1414,
-    "status": "approved-for-publication",
+    "status": "withheld-by-owner",
     "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
     "alt": "Emerald Abyss restored chapter 3 window.",
-    "approval": "public-approved",
-    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
-    "variants": [
-      {
-        "path": "assets/game/chapels/emerald-abyss/window-3-v2-web-180.webp",
-        "width": 180
-      },
-      {
-        "path": "assets/game/chapels/emerald-abyss/window-3-v2-web-360.webp",
-        "width": 360
-      },
-      {
-        "path": "assets/game/chapels/emerald-abyss/window-3-v2-web-600.webp",
-        "width": 600
-      },
-      {
-        "path": "assets/game/chapels/emerald-abyss/window-3-v2-web-672.webp",
-        "width": 672
-      }
-    ],
+    "approval": "owner-withheld",
+    "notes": "Owner withdrew fully revealed paid window artwork, including promotional composites. Original masters retained privately; free first-round previews remain available.",
+    "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
@@ -1996,33 +1791,16 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-5.webp",
-    "path": "assets/game/chapels/emerald-abyss/window-5.webp",
+    "path": null,
     "aspectRatio": "672:1414",
     "targetWidth": 672,
     "targetHeight": 1414,
-    "status": "approved-for-publication",
+    "status": "withheld-by-owner",
     "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
     "alt": "Emerald Abyss restored chapter 5 window.",
-    "approval": "public-approved",
-    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
-    "variants": [
-      {
-        "path": "assets/game/chapels/emerald-abyss/window-5-v2-web-180.webp",
-        "width": 180
-      },
-      {
-        "path": "assets/game/chapels/emerald-abyss/window-5-v2-web-360.webp",
-        "width": 360
-      },
-      {
-        "path": "assets/game/chapels/emerald-abyss/window-5-v2-web-600.webp",
-        "width": 600
-      },
-      {
-        "path": "assets/game/chapels/emerald-abyss/window-5-v2-web-672.webp",
-        "width": 672
-      }
-    ],
+    "approval": "owner-withheld",
+    "notes": "Owner withdrew fully revealed paid window artwork, including promotional composites. Original masters retained privately; free first-round previews remain available.",
+    "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
@@ -2040,41 +1818,21 @@
     "section": "showcase",
     "type": "image",
     "filename": "cover.webp",
-    "path": "assets/chapels/astral-basilica/cover-ggw-v2.webp",
+    "path": null,
     "aspectRatio": "1672:940",
     "targetWidth": 1672,
     "targetHeight": 940,
-    "status": "approved",
+    "status": "withheld-by-owner",
     "source": "Previously published studio promotional media",
     "alt": "Astral Basilica official chapel showcase",
-    "approval": "public-approved",
-    "notes": "Astral Basilica official chapel showcase",
-    "variants": [
-      {
-        "path": "assets/chapels/astral-basilica/cover-ggw-v2-v2-web-180.webp",
-        "width": 180
-      },
-      {
-        "path": "assets/chapels/astral-basilica/cover-ggw-v2-v2-web-360.webp",
-        "width": 360
-      },
-      {
-        "path": "assets/chapels/astral-basilica/cover-ggw-v2-v2-web-600.webp",
-        "width": 600
-      },
-      {
-        "path": "assets/chapels/astral-basilica/cover-ggw-v2-v2-web-800.webp",
-        "width": 800
-      },
-      {
-        "path": "assets/chapels/astral-basilica/cover-ggw-v2-v2-web-1672.webp",
-        "width": 1672
-      }
-    ],
+    "approval": "owner-withheld",
+    "notes": "Owner withdrew fully revealed paid window artwork, including promotional composites. Original masters retained privately; free first-round previews remain available.",
+    "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/astral-basilica/cover-ggw-v2.webp"
+    "expectedPath": "assets/chapels/astral-basilica/cover-ggw-v2.webp",
+    "gallery": false
   },
   {
     "id": "CHAPEL-astral-basilica-HERO",
@@ -2250,38 +2008,21 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-3.webp",
-    "path": "assets/game/chapels/astral-basilica/window-3.webp",
+    "path": null,
     "aspectRatio": "672:1414",
     "targetWidth": 672,
     "targetHeight": 1414,
-    "status": "approved-for-publication",
+    "status": "withheld-by-owner",
     "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
     "alt": "Astral Basilica restored chapter 3 window.",
-    "approval": "public-approved",
-    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
-    "variants": [
-      {
-        "path": "assets/game/chapels/astral-basilica/window-3-v2-web-180.webp",
-        "width": 180
-      },
-      {
-        "path": "assets/game/chapels/astral-basilica/window-3-v2-web-360.webp",
-        "width": 360
-      },
-      {
-        "path": "assets/game/chapels/astral-basilica/window-3-v2-web-600.webp",
-        "width": 600
-      },
-      {
-        "path": "assets/game/chapels/astral-basilica/window-3-v2-web-672.webp",
-        "width": 672
-      }
-    ],
+    "approval": "owner-withheld",
+    "notes": "Owner withdrew fully revealed paid window artwork, including promotional composites. Original masters retained privately; free first-round previews remain available.",
+    "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
     "expectedPath": "assets/game/chapels/astral-basilica/window-3.webp",
-    "gallery": true,
+    "gallery": false,
     "kind": "Actual game screenshot",
     "category": "Stained glass"
   },
@@ -2292,33 +2033,16 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-5.webp",
-    "path": "assets/game/chapels/astral-basilica/window-5.webp",
+    "path": null,
     "aspectRatio": "672:1414",
     "targetWidth": 672,
     "targetHeight": 1414,
-    "status": "approved-for-publication",
+    "status": "withheld-by-owner",
     "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
     "alt": "Astral Basilica restored chapter 5 window.",
-    "approval": "public-approved",
-    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
-    "variants": [
-      {
-        "path": "assets/game/chapels/astral-basilica/window-5-v2-web-180.webp",
-        "width": 180
-      },
-      {
-        "path": "assets/game/chapels/astral-basilica/window-5-v2-web-360.webp",
-        "width": 360
-      },
-      {
-        "path": "assets/game/chapels/astral-basilica/window-5-v2-web-600.webp",
-        "width": 600
-      },
-      {
-        "path": "assets/game/chapels/astral-basilica/window-5-v2-web-672.webp",
-        "width": 672
-      }
-    ],
+    "approval": "owner-withheld",
+    "notes": "Owner withdrew fully revealed paid window artwork, including promotional composites. Original masters retained privately; free first-round previews remain available.",
+    "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
@@ -2336,41 +2060,21 @@
     "section": "showcase",
     "type": "image",
     "filename": "cover.webp",
-    "path": "assets/chapels/cathedral-of-cascades/cover-ggw-v2.webp",
+    "path": null,
     "aspectRatio": "1672:940",
     "targetWidth": 1672,
     "targetHeight": 940,
-    "status": "approved",
+    "status": "withheld-by-owner",
     "source": "Previously published studio promotional media",
     "alt": "Cathedral of Cascades official chapel showcase",
-    "approval": "public-approved",
-    "notes": "Cathedral of Cascades official chapel showcase",
-    "variants": [
-      {
-        "path": "assets/chapels/cathedral-of-cascades/cover-ggw-v2-v2-web-180.webp",
-        "width": 180
-      },
-      {
-        "path": "assets/chapels/cathedral-of-cascades/cover-ggw-v2-v2-web-360.webp",
-        "width": 360
-      },
-      {
-        "path": "assets/chapels/cathedral-of-cascades/cover-ggw-v2-v2-web-600.webp",
-        "width": 600
-      },
-      {
-        "path": "assets/chapels/cathedral-of-cascades/cover-ggw-v2-v2-web-800.webp",
-        "width": 800
-      },
-      {
-        "path": "assets/chapels/cathedral-of-cascades/cover-ggw-v2-v2-web-1672.webp",
-        "width": 1672
-      }
-    ],
+    "approval": "owner-withheld",
+    "notes": "Owner withdrew fully revealed paid window artwork, including promotional composites. Original masters retained privately; free first-round previews remain available.",
+    "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
-    "expectedPath": "assets/chapels/cathedral-of-cascades/cover-ggw-v2.webp"
+    "expectedPath": "assets/chapels/cathedral-of-cascades/cover-ggw-v2.webp",
+    "gallery": false
   },
   {
     "id": "CHAPEL-cathedral-of-cascades-HERO",
@@ -2546,33 +2250,16 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-3.webp",
-    "path": "assets/game/chapels/cathedral-of-cascades/window-3.webp",
+    "path": null,
     "aspectRatio": "672:1414",
     "targetWidth": 672,
     "targetHeight": 1414,
-    "status": "approved-for-publication",
+    "status": "withheld-by-owner",
     "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
     "alt": "Cathedral of Cascades restored chapter 3 window.",
-    "approval": "public-approved",
-    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
-    "variants": [
-      {
-        "path": "assets/game/chapels/cathedral-of-cascades/window-3-v2-web-180.webp",
-        "width": 180
-      },
-      {
-        "path": "assets/game/chapels/cathedral-of-cascades/window-3-v2-web-360.webp",
-        "width": 360
-      },
-      {
-        "path": "assets/game/chapels/cathedral-of-cascades/window-3-v2-web-600.webp",
-        "width": 600
-      },
-      {
-        "path": "assets/game/chapels/cathedral-of-cascades/window-3-v2-web-672.webp",
-        "width": 672
-      }
-    ],
+    "approval": "owner-withheld",
+    "notes": "Owner withdrew fully revealed paid window artwork, including promotional composites. Original masters retained privately; free first-round previews remain available.",
+    "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
@@ -2588,33 +2275,16 @@
     "section": "showcase",
     "type": "image",
     "filename": "window-5.webp",
-    "path": "assets/game/chapels/cathedral-of-cascades/window-5.webp",
+    "path": null,
     "aspectRatio": "672:1414",
     "targetWidth": 672,
     "targetHeight": 1414,
-    "status": "approved-for-publication",
+    "status": "withheld-by-owner",
     "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
     "alt": "Cathedral of Cascades restored chapter 5 window.",
-    "approval": "public-approved",
-    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
-    "variants": [
-      {
-        "path": "assets/game/chapels/cathedral-of-cascades/window-5-v2-web-180.webp",
-        "width": 180
-      },
-      {
-        "path": "assets/game/chapels/cathedral-of-cascades/window-5-v2-web-360.webp",
-        "width": 360
-      },
-      {
-        "path": "assets/game/chapels/cathedral-of-cascades/window-5-v2-web-600.webp",
-        "width": 600
-      },
-      {
-        "path": "assets/game/chapels/cathedral-of-cascades/window-5-v2-web-672.webp",
-        "width": 672
-      }
-    ],
+    "approval": "owner-withheld",
+    "notes": "Owner withdrew fully revealed paid window artwork, including promotional composites. Original masters retained privately; free first-round previews remain available.",
+    "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
@@ -2785,28 +2455,20 @@
     "page": "/",
     "section": "showcase",
     "type": "image",
-    "filename": "social-01.webp",
-    "path": "assets/game/social/social-01-ggw-v2.webp",
-    "aspectRatio": "1200:630",
-    "targetWidth": 1200,
-    "targetHeight": 630,
+    "filename": "app-icon-ggw-v3.png",
+    "path": "assets/game/branding/app-icon-ggw-v3.png",
+    "aspectRatio": "512:512",
+    "targetWidth": 512,
+    "targetHeight": 512,
     "status": "approved-for-publication",
     "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
-    "alt": "Gothic Gem Windows title with luminous stained glass and opal gemstone designs.",
+    "alt": "Gothic Gem Windows multicolored jewel in an ornate gothic frame",
     "approval": "public-approved",
-    "notes": "Approved Gothic Gem Windows social composition; localized brand replacement.",
+    "notes": "Owner-requested paid reveal withdrawal: reuse verified free/identity artwork; withdrawn original retained privately.",
     "variants": [
       {
-        "path": "assets/game/social/social-01-360-ggw-v2.webp",
+        "path": "assets/game/branding/app-icon-ggw-v3-360.webp",
         "width": 360
-      },
-      {
-        "path": "assets/game/social/social-01-600-ggw-v2.webp",
-        "width": 600
-      },
-      {
-        "path": "assets/game/social/social-01-768-ggw-v2.webp",
-        "width": 768
       }
     ],
     "externalUrl": null,
@@ -2821,32 +2483,36 @@
     "page": "/",
     "section": "showcase",
     "type": "image",
-    "filename": "press-01.webp",
-    "path": "assets/game/press/press-01.webp",
-    "aspectRatio": "2400:1350",
-    "targetWidth": 2400,
-    "targetHeight": 1350,
-    "status": "approved-for-publication",
+    "filename": "cover.webp",
+    "path": "assets/chapels/candlelit-abbey/cover-ggw-v2.webp",
+    "aspectRatio": "1672:940",
+    "targetWidth": 1672,
+    "targetHeight": 940,
+    "status": "approved",
     "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
-    "alt": "Emerald stained-glass window, ornamental settings and gemstones from Gothic Gem Windows.",
+    "alt": "Candlelit Abbey official chapel showcase",
     "approval": "public-approved",
-    "notes": "Approved title-free Emerald Abyss key art, retained unchanged.",
+    "notes": "Owner-requested paid reveal withdrawal: reuse verified free/identity artwork; withdrawn original retained privately.",
     "variants": [
       {
-        "path": "assets/game/press/press-01-360.webp",
+        "path": "assets/chapels/candlelit-abbey/cover-ggw-v2-v2-web-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/chapels/candlelit-abbey/cover-ggw-v2-v2-web-360.webp",
         "width": 360
       },
       {
-        "path": "assets/game/press/press-01-600.webp",
+        "path": "assets/chapels/candlelit-abbey/cover-ggw-v2-v2-web-600.webp",
         "width": 600
       },
       {
-        "path": "assets/game/press/press-01-768.webp",
-        "width": 768
+        "path": "assets/chapels/candlelit-abbey/cover-ggw-v2-v2-web-800.webp",
+        "width": 800
       },
       {
-        "path": "assets/game/press/press-01-1280.webp",
-        "width": 1280
+        "path": "assets/chapels/candlelit-abbey/cover-ggw-v2-v2-web-1672.webp",
+        "width": 1672
       }
     ],
     "externalUrl": null,

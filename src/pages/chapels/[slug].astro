@@ -12,9 +12,8 @@ export function getStaticPaths() {
 }
 const { chapel: c, index } = Astro.props;
 const environment = manifest.find((m) => m.id === `CHAPEL-${c.slug}-HERO`);
-const heroUsesCover = Boolean(
-  environment?.path && environment.targetWidth < 900,
-);
+const cover = manifest.find((m) => m.id === `CHAPEL-${c.slug}-COVER`);
+const heroUsesCover = Boolean(cover?.path && environment?.path && environment.targetWidth < 900);
 const previous = chapels[(index + 8) % 9];
 const next = chapels[(index + 1) % 9];
 const breadcrumb = {
@@ -65,7 +64,7 @@ const breadcrumb = {
     </div>
   </section>
   <section class="wrap section chapel-interior">
-    {!heroUsesCover && (
+    {!heroUsesCover && cover?.path && (
       <Media
         sizes="(max-width:760px) calc(100vw - 40px), (max-width:1320px) 45vw, 740px"
         id={`CHAPEL-${c.slug}-COVER`}
@@ -103,10 +102,10 @@ const breadcrumb = {
         <Media id={`CHAPEL-${c.slug}-WINDOW`} sizes="300px" />
       </div>
     </div>
-    <div class="split section window-pair">
+    {c.access === "free" && <div class="split section window-pair">
       <Media id={`CHAPEL-${c.slug}-GALLERY-01`} sizes="230px" />
       <Media id={`CHAPEL-${c.slug}-GALLERY-02`} sizes="230px" />
-    </div>
+    </div>}
     <nav class="chapter-nav" aria-label="Other chapels">
       <a href={url(`chapels/${previous.slug}/`)}>← {previous.name}</a>
       <a href={url(`chapels/${next.slug}/`)}>{next.name} →</a>
