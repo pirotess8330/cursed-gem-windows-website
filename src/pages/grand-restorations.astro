@@ -37,18 +37,10 @@ import Media from "../components/Media.astro";
       A separate premium Grand Restoration in the moonlit world. Its purchase is
       distinct from access to the free Moonlit Cathedral chapel.
     </p>
-    <Comparison before="GRAND-03" after="GRAND-04" name="Moonlit Cathedral" />
-    {!canDisplay(manifest.find((m) => m.id === "GRAND-03")) && (
-      <Media id="PUBLIC-MOONLIT" />
-    )}
-    <details class="restoration-details"><summary>Look closer at the restored glass</summary><div class="split">
-      <Media id="GRAND-07" sizes="(max-width:760px) 150px, 220px" />
+    <div class="premium-restoration-preview" data-unrestored-premium-preview><Media id="GRAND-03" sizes="(max-width:760px) calc(100vw - 48px), 520px" /></div>
+    <p class="fineprint">Unrestored preview. Discover the completed premium Grand Restoration in the game.</p>
+  </section>
 
-      <Media id="GRAND-10" sizes="(max-width:760px) 150px, 220px" />
-    </div></details>
-  </section>
-  <section class="wrap section">
-    <h2>Piece by piece.</h2>
-    <Media id="GRAND-05" />
-  </section>
 </Layout>
+
+<style>.premium-restoration-preview{max-width:520px;margin:24px auto;}</style>

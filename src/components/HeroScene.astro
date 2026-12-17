@@ -15,7 +15,7 @@ const atmosphericSources=architecture.variants.filter(v=>v.width<=1280);
  {direction==='a'?<>
   <div class="scene-architecture"><figure class="media"><img src={url(atmosphericSources.at(-1)!.path)} srcset={atmosphericSources.map(v=>`${url(v.path)} ${v.width}w`).join(", ")} sizes="100vw" width={architecture.targetWidth} height={architecture.targetHeight} alt="" fetchpriority="high" decoding="async"/></figure></div>
   <div class="scene-light"></div>
-  <div class="scene-glass"><Media id="GRAND-04" priority sizes="(max-width:760px) 250px, 430px"/></div>
+  <div class="scene-glass"><Media id="GRAND-03" priority sizes="(max-width:760px) 250px, 430px"/></div>
   <div class="scene-threshold"><Media id="COMPONENT-moonlit-ornate-frame" sizes="(max-width:760px) 250px, 460px"/></div>
  </>:<>
   <div class="scene-stained-detail"><Media id="GRAND-02" priority sizes="(max-width:760px) 300px, 600px"/></div>

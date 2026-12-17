@@ -305,3 +305,12 @@ Owner explicitly instructed publication of the completed all-nine Choose your ch
 ### Nine-chapel production verified
 
 Production source dc7ccd57845df3c553586a926cf3665da23f550e deployed successfully through manual launch run49736626798 to https://gothicgemwindows.velvetandpixel.com/. Allnine themes are now public. Actual Chromium checks pass18themeviews at390/1440: selection transitions, authentic hero layers decoded, no horizontal overflow/runtime errors, URL attribution retention, saved preference, featured catalogue order, explicit/invalid link handling, canonical URL and unchanged Google Play destination. Twenty screenshots and machine-readable validation are retained at /workspace/artifacts/ggw-production-nine/. Earlier private-only or publication-pending notes are superseded. No Android, outreach or other product changes.
+
+
+### Owner withdrawal of premium Moonlit reveal
+
+Owner explicitly requested removal of the completed paid Moonlit Grand Restoration from the website. The Moonlit comparison and restored close-ups are removed; the authentic unrestored GRAND-03 remains. Related placement video/poster/captions and restoration-gameplay screenshot are withdrawn as they reveal the paid completion. Completed variants and aliases retain their stable media IDs but have no public paths and cannot enter the gallery.20 public files were moved into ignored private storage, not destroyed; original game/Drive masters are unchanged. Historical publication permission for these website files is superseded by this owner instruction. Direct website downloads of the withdrawn files are intended to return404 after publication. No private game, studio site or email library was changed.
+
+Other premium chapel windows (including chapter3/5 previews) remain unchanged pending the owner’s choice of preview policy. Ordinary Moonlit chapter artwork and global theme selection are preserved.
+
+Audit also found a second video alias and the final16-second teaser frame showing the paid completion. Both exposures are withdrawn; the normal free-chapel illumination clip is unaffected.
