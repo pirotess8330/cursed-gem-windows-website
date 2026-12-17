@@ -1207,33 +1207,16 @@
     "section": "showcase",
     "type": "image",
     "filename": "map.webp",
-    "path": "assets/game/chapels/crimson-vespers/map.webp",
+    "path": null,
     "aspectRatio": "672:1802",
     "targetWidth": 672,
     "targetHeight": 1802,
-    "status": "approved-for-publication",
+    "status": "withheld-by-owner",
     "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
     "alt": "Crimson Vespers chapter road.",
-    "approval": "public-approved",
-    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
-    "variants": [
-      {
-        "path": "assets/game/chapels/crimson-vespers/map-v2-web-180.webp",
-        "width": 180
-      },
-      {
-        "path": "assets/game/chapels/crimson-vespers/map-v2-web-360.webp",
-        "width": 360
-      },
-      {
-        "path": "assets/game/chapels/crimson-vespers/map-v2-web-600.webp",
-        "width": 600
-      },
-      {
-        "path": "assets/game/chapels/crimson-vespers/map-v2-web-672.webp",
-        "width": 672
-      }
-    ],
+    "approval": "owner-withheld",
+    "notes": "Premium chapter map includes restored paid-window thumbnails; withdrawn with paid reveals.",
+    "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
@@ -1441,33 +1424,16 @@
     "section": "showcase",
     "type": "image",
     "filename": "map.webp",
-    "path": "assets/game/chapels/obsidian-organum/map.webp",
+    "path": null,
     "aspectRatio": "672:1802",
     "targetWidth": 672,
     "targetHeight": 1802,
-    "status": "approved-for-publication",
+    "status": "withheld-by-owner",
     "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
     "alt": "Obsidian Organum chapter road.",
-    "approval": "public-approved",
-    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
-    "variants": [
-      {
-        "path": "assets/game/chapels/obsidian-organum/map-v2-web-180.webp",
-        "width": 180
-      },
-      {
-        "path": "assets/game/chapels/obsidian-organum/map-v2-web-360.webp",
-        "width": 360
-      },
-      {
-        "path": "assets/game/chapels/obsidian-organum/map-v2-web-600.webp",
-        "width": 600
-      },
-      {
-        "path": "assets/game/chapels/obsidian-organum/map-v2-web-672.webp",
-        "width": 672
-      }
-    ],
+    "approval": "owner-withheld",
+    "notes": "Premium chapter map includes restored paid-window thumbnails; withdrawn with paid reveals.",
+    "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
@@ -1683,33 +1649,16 @@
     "section": "showcase",
     "type": "image",
     "filename": "map.webp",
-    "path": "assets/game/chapels/emerald-abyss/map.webp",
+    "path": null,
     "aspectRatio": "672:1802",
     "targetWidth": 672,
     "targetHeight": 1802,
-    "status": "approved-for-publication",
+    "status": "withheld-by-owner",
     "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
     "alt": "Emerald Abyss chapter road.",
-    "approval": "public-approved",
-    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
-    "variants": [
-      {
-        "path": "assets/game/chapels/emerald-abyss/map-v2-web-180.webp",
-        "width": 180
-      },
-      {
-        "path": "assets/game/chapels/emerald-abyss/map-v2-web-360.webp",
-        "width": 360
-      },
-      {
-        "path": "assets/game/chapels/emerald-abyss/map-v2-web-600.webp",
-        "width": 600
-      },
-      {
-        "path": "assets/game/chapels/emerald-abyss/map-v2-web-672.webp",
-        "width": 672
-      }
-    ],
+    "approval": "owner-withheld",
+    "notes": "Premium chapter map includes restored paid-window thumbnails; withdrawn with paid reveals.",
+    "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
@@ -1925,33 +1874,16 @@
     "section": "showcase",
     "type": "image",
     "filename": "map.webp",
-    "path": "assets/game/chapels/astral-basilica/map.webp",
+    "path": null,
     "aspectRatio": "672:1802",
     "targetWidth": 672,
     "targetHeight": 1802,
-    "status": "approved-for-publication",
+    "status": "withheld-by-owner",
     "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
     "alt": "Astral Basilica chapter road.",
-    "approval": "public-approved",
-    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
-    "variants": [
-      {
-        "path": "assets/game/chapels/astral-basilica/map-v2-web-180.webp",
-        "width": 180
-      },
-      {
-        "path": "assets/game/chapels/astral-basilica/map-v2-web-360.webp",
-        "width": 360
-      },
-      {
-        "path": "assets/game/chapels/astral-basilica/map-v2-web-600.webp",
-        "width": 600
-      },
-      {
-        "path": "assets/game/chapels/astral-basilica/map-v2-web-672.webp",
-        "width": 672
-      }
-    ],
+    "approval": "owner-withheld",
+    "notes": "Premium chapter map includes restored paid-window thumbnails; withdrawn with paid reveals.",
+    "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,
@@ -2167,33 +2099,16 @@
     "section": "showcase",
     "type": "image",
     "filename": "map.webp",
-    "path": "assets/game/chapels/cathedral-of-cascades/map.webp",
+    "path": null,
     "aspectRatio": "672:1802",
     "targetWidth": 672,
     "targetHeight": 1802,
-    "status": "approved-for-publication",
+    "status": "withheld-by-owner",
     "source": "Owner-approved selected website media; public distribution authorized December 2, 2026.",
     "alt": "Cathedral of Cascades chapter road.",
-    "approval": "public-approved",
-    "notes": "Selected promotional derivative approved by owner; original game production libraries are excluded.",
-    "variants": [
-      {
-        "path": "assets/game/chapels/cathedral-of-cascades/map-v2-web-180.webp",
-        "width": 180
-      },
-      {
-        "path": "assets/game/chapels/cathedral-of-cascades/map-v2-web-360.webp",
-        "width": 360
-      },
-      {
-        "path": "assets/game/chapels/cathedral-of-cascades/map-v2-web-600.webp",
-        "width": 600
-      },
-      {
-        "path": "assets/game/chapels/cathedral-of-cascades/map-v2-web-672.webp",
-        "width": 672
-      }
-    ],
+    "approval": "owner-withheld",
+    "notes": "Premium chapter map includes restored paid-window thumbnails; withdrawn with paid reveals.",
+    "variants": [],
     "externalUrl": null,
     "captions": null,
     "poster": null,

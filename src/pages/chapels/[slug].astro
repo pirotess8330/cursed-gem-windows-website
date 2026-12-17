@@ -94,8 +94,8 @@ const breadcrumb = {
     </div>
     <div class="split">
       <div>
-        <h2>The path to the light.</h2>
-        <Media id={`CHAPEL-${c.slug}-MAP`} sizes="220px" />
+        <h2>{c.access === "free" ? "The path to the light." : "More to discover."}</h2>
+        {c.access === "free" ? <Media id={`CHAPEL-${c.slug}-MAP`} sizes="220px" /> : <p>Later windows are kept a mystery. Explore the six opening levels free; the remaining chapel content requires an optional purchase.</p>}
       </div>
       <div>
         <h2>A window restored.</h2>
