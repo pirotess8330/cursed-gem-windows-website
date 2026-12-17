@@ -245,3 +245,5 @@ Validation: Astro check has zero errors/warnings; review and production package 
 Premium chapter maps also withheld because their thumbnails reveal later paid windows. The public chapter pages explain the hidden content instead.
 
 Both legacy illustrated fact-sheet PDFs contained paid restoration art and are withdrawn. The canonical text fact sheet and web press information remain available.
+
+Publication verified: runtime `1a57abfabe5668db3f7f7e09f2c374171c58b342`, manual Pages run `49992767064` succeeded. All 238 withdrawn HTTPS files return 404; retained pages, unrestored Moonlit, free first window and text fact sheet return 200. Evidence `/workspace/artifacts/ggw-paid-live-verification.json`.
