@@ -230,3 +230,8 @@ Owner explicitly requested removal of the completed paid Moonlit Grand Restorati
 Other premium chapel windows (including chapter3/5 previews) remain unchanged pending the owner’s choice of preview policy. Ordinary Moonlit chapter artwork and global theme selection are preserved.
 
 Audit also found a second video alias and the final16-second teaser frame showing the paid completion. Both exposures are withdrawn; the normal free-chapel illumination clip is unaffected.
+
+
+### Withdrawal publication verified
+
+Runtime ef9e268e41ff9bf5a4e31a8b139e105c420f24e2 is live via successful manual launch49991160961. All20withdrawn direct URLs return404; gray Moonlit preview remains200 with the original SHA256. Live homepage/gallery/restoration HTML excludes withdrawn paths. Review/production checks pass24pages;Astro zero diagnostics. Four390/1440 browser cases pass gray-only Moonlit,no reveal/closeups,unaffected Abbey comparison,no overflow/runtime errors. Original files remain in ignored private storage. Other premium chapter3/5 previews remain unchanged pending the owner’s decision.
