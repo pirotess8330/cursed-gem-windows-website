@@ -247,3 +247,9 @@ Premium chapter maps also withheld because their thumbnails reveal later paid wi
 Both legacy illustrated fact-sheet PDFs contained paid restoration art and are withdrawn. The canonical text fact sheet and web press information remain available.
 
 Publication verified: runtime `1a57abfabe5668db3f7f7e09f2c374171c58b342`, manual Pages run `49992767064` succeeded. All 238 withdrawn HTTPS files return 404; retained pages, unrestored Moonlit, free first window and text fact sheet return 200. Evidence `/workspace/artifacts/ggw-paid-live-verification.json`.
+
+
+## Search Console sitemap repair
+Owner reported404 for the submitted /sitemap-index.xml. Live /sitemap.xml was200 and contained the canonical public routes; robots.txt referenced that working file. Added a standard sitemap-index.xml pointing to the existing sitemap, preserving both URLs and base-path handling. Production robots now advertises the index; review crawling remains blocked. No layout, media, release or indexing-eligibility changes.
+
+Validation: Astro check zero diagnostics; review, production and retained-base build/tests pass. Both XML files parse with the standard sitemap namespace; index points to the canonical existing sitemap containing21public URLs.

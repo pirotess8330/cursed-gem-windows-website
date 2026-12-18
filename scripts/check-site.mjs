@@ -108,6 +108,12 @@ for (const m of manifest) {
 for (let i = 1; i <= 17; i++)
   assert(ids.has(`HOME-${String(i).padStart(2, "0")}`));
 const sitemap = fs.readFileSync("dist/sitemap.xml", "utf8");
+const sitemapIndex = fs.readFileSync("dist/sitemap-index.xml", "utf8");
+assert(sitemapIndex.includes('<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'));
+assert.equal((sitemapIndex.match(/<sitemap>/g) || []).length, 1);
+const indexedSitemap = sitemapIndex.match(/<loc>([^<]+)<\/loc>/)?.[1];
+assert(indexedSitemap?.endsWith("/sitemap.xml"));
+assert(sitemap.includes(`<loc>${indexedSitemap.replace(/sitemap\.xml$/, "")}</loc>`), "Index and sitemap must share the canonical origin and base path");
 assert(!/\/demo\/|\/media-status\//.test(sitemap));
 assert(
   fs.readFileSync("dist/demo/index.html", "utf8").includes("noindex, nofollow"),

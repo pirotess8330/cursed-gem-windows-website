@@ -4,6 +4,6 @@ export const GET: APIRoute = ({ site }) =>
   new Response(
     review
       ? "User-agent: *\nDisallow: /\n"
-      : `User-agent: *\nAllow: /\nDisallow: ${url("demo/")}\nDisallow: ${url("media-status/")}\nSitemap: ${new URL(url("sitemap.xml"), site).href}\n`,
+      : `User-agent: *\nAllow: /\nDisallow: ${url("demo/")}\nDisallow: ${url("media-status/")}\nSitemap: ${new URL(url("sitemap-index.xml"), site).href}\n`,
     { headers: { "Content-Type": "text/plain" } },
   );
