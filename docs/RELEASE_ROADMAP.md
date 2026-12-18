@@ -253,3 +253,5 @@ Publication verified: runtime `1a57abfabe5668db3f7f7e09f2c374171c58b342`, manual
 Owner reported404 for the submitted /sitemap-index.xml. Live /sitemap.xml was200 and contained the canonical public routes; robots.txt referenced that working file. Added a standard sitemap-index.xml pointing to the existing sitemap, preserving both URLs and base-path handling. Production robots now advertises the index; review crawling remains blocked. No layout, media, release or indexing-eligibility changes.
 
 Validation: Astro check zero diagnostics; review, production and retained-base build/tests pass. Both XML files parse with the standard sitemap namespace; index points to the canonical existing sitemap containing21public URLs.
+
+Published and verified: runtime1647b6786db3ef2cd4bc801240fd2d5fd51b924b, manual Pages run50196237098 succeeded. Live index/child sitemap/robots all200; XML parses and all21listed canonical pages return200. Evidence /workspace/artifacts/ggw-sitemap-live-verification.json. Search Console must refetch/resubmit the existing entry; indexing itself is not certified.
