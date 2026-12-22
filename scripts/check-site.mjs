@@ -136,3 +136,14 @@ for (const file of html) {
   assert(!s.includes("93B7MufBgNo"), `${file} old trailer leak`);
   assert(s.includes(trailer.embedUrl), `${file} trailer schema embed URL`);
 }
+
+// Owner-confirmed YouTube publication date; no invented upload time/timezone.
+assert.equal(trailer.uploadDate, "2026-12-13");
+for (const file of html) {
+  const document = fs.readFileSync(file, "utf8");
+  const schemas = [...document.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1]));
+  const game = schemas.find(s => s["@type"] === "VideoGame");
+  assert.equal(game?.trailer?.uploadDate, trailer.uploadDate, `${file} trailer uploadDate`);
+  assert.equal(game?.trailer?.url, trailer.externalUrl);
+}
+console.log("PASS current official trailer has the owner-confirmed ISO publication date on every page.");

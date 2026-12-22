@@ -255,3 +255,7 @@ Owner reported404 for the submitted /sitemap-index.xml. Live /sitemap.xml was200
 Validation: Astro check zero diagnostics; review, production and retained-base build/tests pass. Both XML files parse with the standard sitemap namespace; index points to the canonical existing sitemap containing21public URLs.
 
 Published and verified: runtime1647b6786db3ef2cd4bc801240fd2d5fd51b924b, manual Pages run50196237098 succeeded. Live index/child sitemap/robots all200; XML parses and all21listed canonical pages return200. Evidence /workspace/artifacts/ggw-sitemap-live-verification.json. Search Console must refetch/resubmit the existing entry; indexing itself is not certified.
+
+
+## Trailer structured-data upload date correction
+Owner supplied a YouTube description screenshot confirming the current official Gothic Gem Windows gameplay trailer publication date as December13,2026. Added uploadDate2026-12-13 to the existing VID-01 record; existing shared Layout already emits this field on all pages. Date-only ISO8601 preserves the confirmed date without inventing a time/timezone. Current video ID VG_yh284hEc, title, thumbnail, links, design, canonical rules and release state remain unchanged. Regression parses generated JSON-LD on every page to check the exact current trailer/date. This repairs missing required video metadata; it does not guarantee Google video indexing or resolve the separate Mosaics watch-page classification. Publication evidence follows verification.
