@@ -6,6 +6,7 @@ content=json.loads((root/'src/data/press-content.json').read_text())
 manifest={a['id']:a for a in json.loads((root/'src/data/media-manifest.json').read_text())}
 expected={id for g in content['groups'] for id in g['assets']}
 assert {a['id'] for a in index['assets']}==expected
+assert 'HOME-16' not in expected, 'Owner-rejected faded landscape must not be distributed in the press kit'
 assert len([a for a in index['assets'] if a['category']=='chapels'])==9
 assert index['officialTrailer']=='https://www.youtube.com/watch?v=VG_yh284hEc'
 assert index['trailerDownload'] is None
@@ -28,8 +29,9 @@ with zipfile.ZipFile(archive) as z:
 public=(root/'dist/press/media-index.json').read_text()
 assert not any(s in public for s in ['drive.google.com','docs.google.com','sourceCommit','privatePath'])
 press=(root/'dist/press/index.html').read_text()
+assert 'data-press-asset="HOME-16"' not in press
 assert 'class="download-strip"' not in press
 assert 'Approved title-free Emerald Abyss artwork.' not in press
 assert all((str(int(a["width"])) if float(a["width"]).is_integer() else str(a["width"])) in press and a["format"] in press for a in index["assets"])
 assert 'Four complete chapels' in press and 'six free introductory levels' in press and 'not subscriptions' in press
-print('PASS editorial ZIP: exact public allowlist,57 assets,nine chapels,dimensions,formats,hashes,archive CRC,matching fact sheet,no withheld masters,no press dock.')
+print(f'PASS editorial ZIP: exact public allowlist,{len(expected)} assets,nine chapels,dimensions,formats,hashes,archive CRC,matching fact sheet,no rejected landscape/withheld masters,no press dock.')
