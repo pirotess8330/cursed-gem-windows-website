@@ -184,9 +184,9 @@ const navigation = [
       </details>
     </header>
     <ChapelPicker />
-    <aside class="download-strip" aria-label="Get the Android game" hidden>
+    {!Astro.url.pathname.includes("/press/") && <aside class="download-strip" aria-label="Get the Android game" hidden>
       <span class="download-title">Find your light.</span><PlayBadge />
-    </aside>
+    </aside>}
     <main id="main" tabindex="-1">
       <slot />
     </main>

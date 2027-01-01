@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "title": "Gothic Gem Windows editorial press kit",
+  "groups": [
+    {
+      "id": "logos",
+      "title": "Official icon and wordmarks",
+      "description": "Current approved game identity and the studio wordmark. SVG wordmarks remain vector artwork.",
+      "assets": [
+        "BRAND-03",
+        "BRAND-01",
+        "BRAND-06"
+      ]
+    },
+    {
+      "id": "key-art",
+      "title": "Promotional key art",
+      "description": "Branded Candlelit Abbey showcase and separate title-free architectural illustrations. These are promotional artwork, not screenshots.",
+      "assets": [
+        "PRESS-01",
+        "HOME-01",
+        "HOME-16",
+        "HOME-14"
+      ]
+    },
+    {
+      "id": "chapels",
+      "title": "All nine chapels — first-window previews",
+      "description": "Approved first-round restoration artwork for every chapel. These reveal-safe previews are not the withheld landscape showcase composites.",
+      "assets": [
+        "CHAPEL-candlelit-abbey-ROUND-V3",
+        "CHAPEL-moonlit-cathedral-ROUND-V3",
+        "CHAPEL-overgrown-chapel-ROUND-V3",
+        "CHAPEL-blooming-cloister-ROUND-V3",
+        "CHAPEL-crimson-vespers-ROUND-V3",
+        "CHAPEL-obsidian-organum-ROUND-V3",
+        "CHAPEL-emerald-abyss-ROUND-V3",
+        "CHAPEL-astral-basilica-ROUND-V3",
+        "CHAPEL-cathedral-of-cascades-ROUND-V3"
+      ]
+    },
+    {
+      "id": "gameplay",
+      "title": "Authentic sorting gameplay",
+      "description": "Portrait captures retain their supplied aspect ratio. The Astral six-strand capture is explicitly Challenge mode; other captures are labelled by chapel rather than inferring a mode from appearance.",
+      "assets": [
+        "CHAPEL-candlelit-abbey-GAMEPLAY",
+        "CHAPEL-moonlit-cathedral-GAMEPLAY",
+        "CHAPEL-overgrown-chapel-GAMEPLAY",
+        "CHAPEL-blooming-cloister-GAMEPLAY",
+        "CHAPEL-crimson-vespers-GAMEPLAY",
+        "CHAPEL-obsidian-organum-GAMEPLAY",
+        "CHAPEL-emerald-abyss-GAMEPLAY",
+        "CHAPEL-astral-basilica-GAMEPLAY",
+        "CHAPEL-cathedral-of-cascades-GAMEPLAY",
+        "GAME-03"
+      ]
+    },
+    {
+      "id": "restoration",
+      "title": "Stained-glass restoration progression",
+      "description": "Actual Candlelit Abbey milestone states and selected completed windows from the four free chapels.",
+      "assets": [
+        "GAME-04",
+        "GAME-04-STAGE-2",
+        "GAME-04-STAGE-5",
+        "GAME-04-STAGE-6",
+        "CHAPEL-candlelit-abbey-WINDOW",
+        "CHAPEL-moonlit-cathedral-WINDOW",
+        "CHAPEL-overgrown-chapel-WINDOW",
+        "CHAPEL-blooming-cloister-WINDOW"
+      ]
+    },
+    {
+      "id": "grand-restorations",
+      "title": "Grand Restorations",
+      "description": "The free Candlelit Abbey before/after and detail are included. Moonlit Cathedral is represented by its unrestored preview only; the paid completed reveal is not distributed.",
+      "assets": [
+        "GRAND-01",
+        "GRAND-02",
+        "GRAND-09",
+        "PUBLIC-ABBEY",
+        "GRAND-03"
+      ]
+    },
+    {
+      "id": "customization",
+      "title": "Gemstone and frame customization",
+      "description": "Authentic customization interfaces, palette/Opal previews and approved shop-visible cosmetic examples.",
+      "assets": [
+        "CUSTOM-05",
+        "PUBLIC-CUSTOM",
+        "CUSTOM-03",
+        "CUSTOM-04",
+        "COMPONENT-abbey-free-gem",
+        "COMPONENT-abbey-free-frame",
+        "COMPONENT-abbey-ornate-gem",
+        "COMPONENT-abbey-ornate-frame"
+      ]
+    },
+    {
+      "id": "rituals",
+      "title": "Chapter-gate rituals",
+      "description": "Actual Connect the Light, Gemstone Echoes and Lantern Weave captures.",
+      "assets": [
+        "GAME-05",
+        "GAME-06",
+        "GAME-07",
+        "GAME-08"
+      ]
+    },
+    {
+      "id": "video-clips",
+      "title": "Gameplay video clips",
+      "description": "Short authentic feature clips, supplied separately from the official whole-game YouTube trailer. These are not a substitute for its missing cleared MP4 master.",
+      "assets": [
+        "VID-02",
+        "VID-04",
+        "VID-06",
+        "VID-07",
+        "VID-08",
+        "VID-09"
+      ]
+    }
+  ],
+  "officialTrailer": "https://www.youtube.com/watch?v=VG_yh284hEc",
+  "trailerDownload": null,
+  "distributionNotes": [
+    "Only individually approved public media is included.",
+    "No image is stretched, cropped or enlarged for this kit. Dimensions describe the supplied files, not a claim of camera or generation-native resolution.",
+    "Portrait screenshots remain portrait; artwork and screenshots are identified separately.",
+    "The supplied 1920 × 1080 title-free architectural compositions are the largest currently cleared landscape selections meeting the requested dimensions."
+  ],
+  "limitations": [
+    "The title-free Emerald Abyss press composition and eight older branded chapel composites are withheld from public distribution.",
+    "Cleared original-resolution 1920 × 1080 or larger landscape showcases for all nine chapels require a Gaming Codex handoff.",
+    "The latest approved whole-game trailer MP4 has not been matched to the current public YouTube upload. Newer private-review files are not published here.",
+    "An explicitly mode-labelled Peaceful capture and additional Abbey Grand assembly-in-progress captures require a verified Gaming Codex handoff."
+  ],
+  "factSheet": [
+    "Gothic Gem Windows: Color Sort",
+    "Find your light.",
+    "A game by Velvet & Pixel.",
+    "Former title: Cursed Gem Windows",
+    "Platform: Android",
+    "Availability: Available on Google Play",
+    "Website: {site}{base}",
+    "Press: {site}{base}press/",
+    "Google Play: https://play.google.com/store/apps/details?id=com.velvetandpixel.cursedgemwindows",
+    "Android package: com.velvetandpixel.cursedgemwindows",
+    "Studio: https://velvetandpixel.com/",
+    "Media contact: velvetandpixel@gmail.com",
+    "Sort luminous jewels and restore stained-glass windows across nine fantasy chapels, with Peaceful and Challenge modes, gate mini-games and visual customization.",
+    "Four complete free chapels. Five optional premium chapels with six introductory levels free in each. Optional one-time purchases; see Google Play and in-game screens for current prices.",
+    "Previously published artwork/captures may retain the former title. Promotional artwork is not a gameplay screenshot.",
+    "FREE CONTENT: Candlelit Abbey, Moonlit Cathedral, Overgrown Chapel and Blooming Cloister; Peaceful and Challenge modes; Candlelit Abbey Grand Restoration.",
+    "OPTIONAL PREMIUM CONTENT: Crimson Vespers, Obsidian Organum, Emerald Abyss, Astral Basilica and Cathedral of Cascades, each with six free introductory levels; separate Moonlit Cathedral Grand Restoration; optional cosmetics.",
+    "PURCHASES: Permanent one-time unlocks, not subscriptions. Consult Google Play and the in-game purchase screens for current regional prices.",
+    "OFFLINE: Core puzzles work offline. Google Play purchases and purchase recovery require an online connection.",
+    "SHORT DESCRIPTION: Find your light. Sort luminous jewels and discover intricate stained-glass windows in an atmospheric gothic fantasy puzzle game.",
+    "LONG DESCRIPTION: Journey through nine distinct chapels, from candlelit interiors to celestial worlds. Choose Peaceful or Challenge gameplay, restore collectible windows, encounter three gate mini-games and personalize your gemstones and frames. Four complete chapels form the free experience, with introductory levels in five additional premium worlds and optional one-time purchases."
+  ],
+  "assetTitles": {
+    "BRAND-03": "Official app icon",
+    "BRAND-01": "Official game wordmark",
+    "BRAND-06": "Velvet and Pixel wordmark",
+    "PRESS-01": "Candlelit Abbey — branded showcase",
+    "HOME-01": "Candlelit chapel — title-free landscape",
+    "HOME-16": "Luminous cathedral — title-free landscape",
+    "HOME-14": "Gemstone and frame studies",
+    "GAME-03": "Astral Basilica — six-strand Challenge",
+    "GAME-04": "Candlelit Abbey — restoration stage 0 of 6",
+    "GAME-04-STAGE-2": "Candlelit Abbey — restoration stage 2 of 6",
+    "GAME-04-STAGE-5": "Candlelit Abbey — restoration stage 5 of 6",
+    "GAME-04-STAGE-6": "Candlelit Abbey — restoration stage 6 of 6",
+    "GRAND-01": "Candlelit Abbey Grand — unrestored",
+    "GRAND-02": "Candlelit Abbey Grand — completed artwork",
+    "GRAND-09": "Candlelit Abbey Grand — glass detail",
+    "PUBLIC-ABBEY": "Candlelit Abbey Grand — completed gameplay screen",
+    "GRAND-03": "Moonlit Cathedral Grand — unrestored preview",
+    "CUSTOM-05": "Moonlit Cathedral — customization interface",
+    "PUBLIC-CUSTOM": "Gemstone customization — portrait screenshot",
+    "CUSTOM-03": "Gemstone palette preview",
+    "CUSTOM-04": "Opal finish preview",
+    "GAME-05": "Connect the Light — gameplay",
+    "GAME-06": "Gemstone Echoes — gameplay",
+    "GAME-07": "Lantern Weave — gameplay",
+    "GAME-08": "Gemstone Echoes — completed sequence",
+    "VID-02": "Sorting gameplay — feature clip",
+    "VID-04": "Moonlit window illumination — feature clip",
+    "VID-06": "Connect the Light — feature clip",
+    "VID-07": "Gemstone Echoes — feature clip",
+    "VID-08": "Lantern Weave — feature clip",
+    "VID-09": "Customization — feature clip"
+  }
+}

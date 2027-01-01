@@ -7,10 +7,11 @@
     "dev": "astro dev --host 0.0.0.0",
     "build": "astro build",
     "check": "astro check",
-    "test": "node scripts/check-site.mjs && node scripts/test-chapel-preferences.mjs",
+    "test": "node scripts/check-site.mjs && node scripts/test-chapel-preferences.mjs && python3 scripts/check-press-kit.py",
     "preview": "astro preview --host 0.0.0.0",
     "test:browser": "node scripts/browser-qa.mjs",
-    "test:performance": "node scripts/performance-qa.mjs"
+    "test:performance": "node scripts/performance-qa.mjs",
+    "prebuild": "python3 scripts/build-press-kit.py"
   },
   "dependencies": {
     "astro": "7.4.5"
