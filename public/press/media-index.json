@@ -7,7 +7,25 @@
   "studio": "https://velvetandpixel.com/",
   "mediaContact": "velvetandpixel@gmail.com",
   "officialTrailer": "https://www.youtube.com/watch?v=VG_yh284hEc",
-  "trailerDownload": null,
+  "trailerDownload": "https://gothicgemwindows.velvetandpixel.com/press/ggw-cinematic-gameplay-trailer-1080p-v5.mp4",
+  "trailer": {
+    "id": "VID-TRAILER-V5",
+    "category": "official-trailer",
+    "title": "Gameplay trailer V5",
+    "alt": "Gameplay trailer V5 — authentic Gothic Gem Windows gameplay with included Candlelit Abbey Grand Restoration footage.",
+    "path": "press/ggw-cinematic-gameplay-trailer-1080p-v5.mp4",
+    "width": 1920,
+    "height": 1080,
+    "format": "MP4",
+    "bytes": 10896268,
+    "sha256": "35cec730e86af5c355b13d569181ff5c3fc2dfdba49a6d07dc2ab11e88e212ee",
+    "url": "https://gothicgemwindows.velvetandpixel.com/press/ggw-cinematic-gameplay-trailer-1080p-v5.mp4",
+    "archivePath": null,
+    "includedInZip": false,
+    "durationSeconds": 39,
+    "frameRate": 30,
+    "kind": "Gameplay trailer"
+  },
   "distributionNotes": [
     "Only individually approved public media is included.",
     "No image is stretched, cropped or enlarged for this kit. Dimensions describe the supplied files, not a claim of camera or generation-native resolution.",
@@ -17,7 +35,6 @@
   "limitations": [
     "The title-free Emerald Abyss press composition and eight older branded chapel composites are withheld from public distribution.",
     "Cleared original-resolution 1920 × 1080 or larger landscape showcases for all nine chapels require a Gaming Codex handoff.",
-    "The latest approved whole-game trailer MP4 has not been matched to the current public YouTube upload. Newer private-review files are not published here.",
     "An explicitly mode-labelled Peaceful capture and additional Abbey Grand assembly-in-progress captures require a verified Gaming Codex handoff."
   ],
   "assets": [
@@ -35,7 +52,8 @@
       "sha256": "b4dac90242b40036c0b53b9761c6171401cfcbc6b4c723d5bf2f61e2127c1bfa",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/branding/app-icon-ggw-v3.png",
       "archivePath": "logos/official-app-icon.png",
-      "kind": "Official product icon"
+      "kind": "Official product icon",
+      "includedInZip": true
     },
     {
       "id": "BRAND-01",
@@ -51,7 +69,8 @@
       "sha256": "6ab8c7904aa7d1460ae18f335c717e57449e1266ee7af6aad80d003aa2c4d5d9",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/branding/game-wordmark-ggw-v2.svg",
       "archivePath": "logos/official-game-wordmark.svg",
-      "kind": "Vector identity"
+      "kind": "Vector identity",
+      "includedInZip": true
     },
     {
       "id": "BRAND-06",
@@ -67,7 +86,8 @@
       "sha256": "7123c8375f6b8399cfd9f0e5ad184ae7fd0b3656fa11a9e25ad3493226d6c0f5",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/branding/vp-wordmark.svg",
       "archivePath": "logos/velvet-and-pixel-wordmark.svg",
-      "kind": "Vector identity"
+      "kind": "Vector identity",
+      "includedInZip": true
     },
     {
       "id": "PRESS-01",
@@ -83,7 +103,8 @@
       "sha256": "c62e717e85c51c45c1c0274d3e0c32854e09c8f33174c77bf762b094136b8367",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/chapels/candlelit-abbey/cover-ggw-v2.webp",
       "archivePath": "key-art/candlelit-abbey-branded-showcase.webp",
-      "kind": "Promotional illustration"
+      "kind": "Promotional illustration",
+      "includedInZip": true
     },
     {
       "id": "HOME-01",
@@ -99,7 +120,8 @@
       "sha256": "c47fde67a2a1fbc56a57bf104ef33d70aad509cab60a31fddad69df72833cd69",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/home/home-01.webp",
       "archivePath": "key-art/candlelit-chapel-title-free-landscape.webp",
-      "kind": "Promotional illustration"
+      "kind": "Promotional illustration",
+      "includedInZip": true
     },
     {
       "id": "HOME-14",
@@ -115,7 +137,8 @@
       "sha256": "459d56afe2bc24949926b1aafd04b7f50e852331efa949070ac7d18749b136ad",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/home/home-14.webp",
       "archivePath": "key-art/gemstone-and-frame-studies.webp",
-      "kind": "Promotional illustration"
+      "kind": "Promotional illustration",
+      "includedInZip": true
     },
     {
       "id": "CHAPEL-candlelit-abbey-ROUND-V3",
@@ -131,7 +154,8 @@
       "sha256": "fa3d8dedc9c3e1a2ddc22cf597dff6be12acf77f0209dcefe56904788a37a8b9",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/chapels/candlelit-abbey/round-production-v3-960.webp",
       "archivePath": "chapels/candlelit-abbey-the-golden-vigil-the-first-round-restoration-window.webp",
-      "kind": "Promotional illustration"
+      "kind": "Promotional illustration",
+      "includedInZip": true
     },
     {
       "id": "CHAPEL-moonlit-cathedral-ROUND-V3",
@@ -147,7 +171,8 @@
       "sha256": "0ef44c696764da2afc7ae33108806c6577b88682b642ec61b658ee403c771a6e",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/chapels/moonlit-cathedral/round-production-v3-960.webp",
       "archivePath": "chapels/moonlit-cathedral-the-lunar-observatory-the-first-round-restoration-window.webp",
-      "kind": "Promotional illustration"
+      "kind": "Promotional illustration",
+      "includedInZip": true
     },
     {
       "id": "CHAPEL-overgrown-chapel-ROUND-V3",
@@ -163,7 +188,8 @@
       "sha256": "2aae111050dc35b9f3334e99bd447e9087be89b7a60788a33f691f09f7edda15",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/chapels/overgrown-chapel/round-production-v3-960.webp",
       "archivePath": "chapels/overgrown-chapel-the-midnight-garden-the-first-round-restoration-window.webp",
-      "kind": "Promotional illustration"
+      "kind": "Promotional illustration",
+      "includedInZip": true
     },
     {
       "id": "CHAPEL-blooming-cloister-ROUND-V3",
@@ -179,7 +205,8 @@
       "sha256": "fdf1c5f8d19e78d76ba42c92148b3777669292a5aa26d21b76c8f65a1e7ac42d",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/chapels/blooming-cloister/round-production-v3-475.webp",
       "archivePath": "chapels/blooming-cloister-the-first-blossom-the-first-round-restoration-window.webp",
-      "kind": "Promotional illustration"
+      "kind": "Promotional illustration",
+      "includedInZip": true
     },
     {
       "id": "CHAPEL-crimson-vespers-ROUND-V3",
@@ -195,7 +222,8 @@
       "sha256": "95a8d096d247bd458e56aa78f4311cc917147b1c301d57ff1e48b470b166b115",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/chapels/crimson-vespers/round-production-v3-960.webp",
       "archivePath": "chapels/crimson-vespers-the-crimson-eclipse-the-first-round-restoration-window.webp",
-      "kind": "Promotional illustration"
+      "kind": "Promotional illustration",
+      "includedInZip": true
     },
     {
       "id": "CHAPEL-obsidian-organum-ROUND-V3",
@@ -211,7 +239,8 @@
       "sha256": "74bb618792f5dc1caa8b70c5cb277a27f0ad9416a778dd2a734689483f43f3b2",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/chapels/obsidian-organum/round-production-v3-960.webp",
       "archivePath": "chapels/obsidian-organum-the-synthetic-choir-the-first-round-restoration-window.webp",
-      "kind": "Promotional illustration"
+      "kind": "Promotional illustration",
+      "includedInZip": true
     },
     {
       "id": "CHAPEL-emerald-abyss-ROUND-V3",
@@ -227,7 +256,8 @@
       "sha256": "8812c51806e5a9ec266f9c83f5f12093bd8b42620660de1bdd26576a485c1cfc",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/chapels/emerald-abyss/round-production-v3-960.webp",
       "archivePath": "chapels/emerald-abyss-the-heartwood-oculus-the-first-round-restoration-window.webp",
-      "kind": "Promotional illustration"
+      "kind": "Promotional illustration",
+      "includedInZip": true
     },
     {
       "id": "CHAPEL-astral-basilica-ROUND-V3",
@@ -243,7 +273,8 @@
       "sha256": "36bcd714e01d1f59adb27591a6cd7b61c71d00b718fbe9c6a0a98937a9843864",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/chapels/astral-basilica/round-production-v3-488.webp",
       "archivePath": "chapels/astral-basilica-the-dawn-rose-the-first-round-restoration-window.webp",
-      "kind": "Promotional illustration"
+      "kind": "Promotional illustration",
+      "includedInZip": true
     },
     {
       "id": "CHAPEL-cathedral-of-cascades-ROUND-V3",
@@ -259,7 +290,8 @@
       "sha256": "c4aeb03e93b8374f2fc5fc87641492b19c97507ccd7e53483fb08b65090647dc",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/chapels/cathedral-of-cascades/round-production-v3-494.webp",
       "archivePath": "chapels/cathedral-of-cascades-the-river-rose-the-first-round-restoration-window.webp",
-      "kind": "Promotional illustration"
+      "kind": "Promotional illustration",
+      "includedInZip": true
     },
     {
       "id": "CHAPEL-candlelit-abbey-GAMEPLAY",
@@ -275,7 +307,8 @@
       "sha256": "ef4f1e9e2f5f78cc3e30c014529e924c41694d244fd67583b7048d0a017880cf",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/chapels/candlelit-abbey/gameplay.webp",
       "archivePath": "gameplay/candlelit-abbey-sorting-gameplay.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "CHAPEL-moonlit-cathedral-GAMEPLAY",
@@ -291,7 +324,8 @@
       "sha256": "a8a8d7dba3e26713774aad7af3c5cdea680c3b3a4b9abbb079eecb4a7a71b3c3",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/chapels/moonlit-cathedral/gameplay.webp",
       "archivePath": "gameplay/moonlit-cathedral-sorting-gameplay.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "CHAPEL-overgrown-chapel-GAMEPLAY",
@@ -307,7 +341,8 @@
       "sha256": "adb02370ae22517ff267675f0aebc86ef07e5916eb1c080b35be80511fd108b0",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/chapels/overgrown-chapel/gameplay.webp",
       "archivePath": "gameplay/overgrown-chapel-sorting-gameplay.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "CHAPEL-blooming-cloister-GAMEPLAY",
@@ -323,7 +358,8 @@
       "sha256": "750631a8686b78efe1affcc77b27964a5c4ef4230cf2c07f8f72dc0e0dda0319",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/chapels/blooming-cloister/gameplay.webp",
       "archivePath": "gameplay/blooming-cloister-sorting-gameplay.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "CHAPEL-crimson-vespers-GAMEPLAY",
@@ -339,7 +375,8 @@
       "sha256": "3c3e074675b8eeb6db3b0e66ef61fa4a344436b4f0ffa8a9aea35328c75b73b0",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/chapels/crimson-vespers/gameplay.webp",
       "archivePath": "gameplay/crimson-vespers-sorting-gameplay.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "CHAPEL-obsidian-organum-GAMEPLAY",
@@ -355,7 +392,8 @@
       "sha256": "e63a1bd2b1a936d1cdcba57dc7c644885ba461c6df87e93fb31cf60f773c832a",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/chapels/obsidian-organum/gameplay.webp",
       "archivePath": "gameplay/obsidian-organum-sorting-gameplay.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "CHAPEL-emerald-abyss-GAMEPLAY",
@@ -371,7 +409,8 @@
       "sha256": "d8fa7c9e97510f096cd3348c8247fef5ad0c80da526713f5d3be3f11c7acd0d5",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/chapels/emerald-abyss/gameplay.webp",
       "archivePath": "gameplay/emerald-abyss-sorting-gameplay.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "CHAPEL-astral-basilica-GAMEPLAY",
@@ -387,7 +426,8 @@
       "sha256": "a4be1127d1e124ad9ea27c1d1ac4e2a0bce5886383e20e6b47ee39bf96b579c9",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/chapels/astral-basilica/gameplay.webp",
       "archivePath": "gameplay/astral-basilica-sorting-gameplay.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "CHAPEL-cathedral-of-cascades-GAMEPLAY",
@@ -403,7 +443,8 @@
       "sha256": "eb5804ccfc99f4cdd4ab632279244ea713ff7adf2a757d585d21e731e64a2a49",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/chapels/cathedral-of-cascades/gameplay.webp",
       "archivePath": "gameplay/cathedral-of-cascades-sorting-gameplay.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "GAME-03",
@@ -419,7 +460,8 @@
       "sha256": "54e834a58d57e660870bac2dfae966fbaa10892653f0063763b6654994b550a7",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/gameplay/six-strand-challenge.webp",
       "archivePath": "gameplay/astral-basilica-six-strand-challenge.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "GAME-04",
@@ -435,7 +477,8 @@
       "sha256": "5312a0c5aa6b231f0a12197ea5c133036db25bc3bfe59b4a4103e34086e42866",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/gameplay/restoration-stage-0.webp",
       "archivePath": "restoration/candlelit-abbey-restoration-stage-0-of-6.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "GAME-04-STAGE-2",
@@ -451,7 +494,8 @@
       "sha256": "9fe1bc86dab9ba6d03e6aea63b296eb33cfede5ee5c329d24d976bbd87893c35",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/gameplay/restoration-stage-2.webp",
       "archivePath": "restoration/candlelit-abbey-restoration-stage-2-of-6.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "GAME-04-STAGE-5",
@@ -467,7 +511,8 @@
       "sha256": "c8942ee2f5219b8d9b0dfafc07077882281b7852a43942f88e2c632c0f82efca",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/gameplay/restoration-stage-5.webp",
       "archivePath": "restoration/candlelit-abbey-restoration-stage-5-of-6.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "GAME-04-STAGE-6",
@@ -483,7 +528,8 @@
       "sha256": "5670812856b8e081cb01ab9c0ca5629bafc3af5db1c33c233f08813d049113ff",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/gameplay/restoration-stage-6.webp",
       "archivePath": "restoration/candlelit-abbey-restoration-stage-6-of-6.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "CHAPEL-candlelit-abbey-WINDOW",
@@ -499,7 +545,8 @@
       "sha256": "6f1b3f9dcec0e4f8b13b63e83b180d3cf3c4b755bad10e8b6e772e14cf0936a6",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/chapels/candlelit-abbey/window-1.webp",
       "archivePath": "restoration/candlelit-abbey-restored-chapter-1-window.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "CHAPEL-moonlit-cathedral-WINDOW",
@@ -515,7 +562,8 @@
       "sha256": "0b1e7b4e46364c55a88e695d3a0e41f6873f8d0fb72f0aaedd574ab65ded0369",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/chapels/moonlit-cathedral/window-1.webp",
       "archivePath": "restoration/moonlit-cathedral-restored-chapter-1-window.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "CHAPEL-overgrown-chapel-WINDOW",
@@ -531,7 +579,8 @@
       "sha256": "25e3f69933df87d133e484d5dd1d9febbaf4916af83913bb5c3e590f02bc130a",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/chapels/overgrown-chapel/window-1.webp",
       "archivePath": "restoration/overgrown-chapel-restored-chapter-1-window.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "CHAPEL-blooming-cloister-WINDOW",
@@ -547,7 +596,8 @@
       "sha256": "c70654b9bd615d6a65482d1b2ed804f1305304e154e3dbe99d7f6c315c76f001",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/chapels/blooming-cloister/window-1.webp",
       "archivePath": "restoration/blooming-cloister-restored-chapter-1-window.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "GRAND-01",
@@ -563,7 +613,8 @@
       "sha256": "09e1d84a24cfe50cfac0085dd28b6e58321d5b9e7b60fb15cc8fc1fa5fc30b2d",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/grand/abbey-before.webp",
       "archivePath": "grand-restorations/candlelit-abbey-grand-unrestored.webp",
-      "kind": "Restoration artwork"
+      "kind": "Restoration artwork",
+      "includedInZip": true
     },
     {
       "id": "GRAND-02",
@@ -579,7 +630,8 @@
       "sha256": "fb3baa1ab4224ca8d4fcae9b909e791e0a620543334054ef3a2d2e292e4f4d35",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/grand/abbey-after.webp",
       "archivePath": "grand-restorations/candlelit-abbey-grand-completed-artwork.webp",
-      "kind": "Restoration artwork"
+      "kind": "Restoration artwork",
+      "includedInZip": true
     },
     {
       "id": "GRAND-09",
@@ -595,7 +647,8 @@
       "sha256": "be94c56349ed6b1face64aebfbc38fda8941dec87b22af740f9722e6c9a7bfae",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/grand/abbey-detail.webp",
       "archivePath": "grand-restorations/candlelit-abbey-grand-glass-detail.webp",
-      "kind": "Restoration artwork"
+      "kind": "Restoration artwork",
+      "includedInZip": true
     },
     {
       "id": "PUBLIC-ABBEY",
@@ -611,7 +664,8 @@
       "sha256": "45edf2b95267f561892807606227c63cba6d9b305521cd22835ae99f7136ca5e",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/gameplay/grand-abbey-window.webp",
       "archivePath": "grand-restorations/candlelit-abbey-grand-completed-gameplay-screen.webp",
-      "kind": "Approved public game media"
+      "kind": "Approved public game media",
+      "includedInZip": true
     },
     {
       "id": "GRAND-03",
@@ -627,7 +681,8 @@
       "sha256": "b58613533d6f1046db3da596181cdd1a78cdf783d7935a021b9139b993a8af62",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/grand/moonlit-before.webp",
       "archivePath": "grand-restorations/moonlit-cathedral-grand-unrestored-preview.webp",
-      "kind": "Restoration artwork"
+      "kind": "Restoration artwork",
+      "includedInZip": true
     },
     {
       "id": "CUSTOM-05",
@@ -643,7 +698,8 @@
       "sha256": "62d9074ba83d1d1503ff2a308c7b14f20441029a3ea339c2a46eb28dc4b9634e",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/customization/interface.webp",
       "archivePath": "customization/moonlit-cathedral-customization-interface.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "PUBLIC-CUSTOM",
@@ -659,7 +715,8 @@
       "sha256": "c608b975a271435d25dd864e6c5518c19fc358198b459b8648db7f2e8c570789",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/customization/gem-customization.webp",
       "archivePath": "customization/gemstone-customization-portrait-screenshot.webp",
-      "kind": "Approved public game media"
+      "kind": "Approved public game media",
+      "includedInZip": true
     },
     {
       "id": "CUSTOM-03",
@@ -675,7 +732,8 @@
       "sha256": "91bcc37b6a5e0bcdf0b96d8098f3876eb130513477b3acb75345a58b9800c142",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/customization/palette-preview.webp",
       "archivePath": "customization/gemstone-palette-preview.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "CUSTOM-04",
@@ -691,7 +749,8 @@
       "sha256": "c0e736fb1f2a0cbeec9861c858a6c568a55afb4314c39773f3fcd5640d3771ec",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/customization/opal-preview.webp",
       "archivePath": "customization/opal-finish-preview.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "COMPONENT-abbey-free-gem",
@@ -707,7 +766,8 @@
       "sha256": "52a9e1f3e0982280c999b93f37b082f595c906f9fe93a416c6f79e2d15ffdaba",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/customization/abbey-free-gem.webp",
       "archivePath": "customization/candlelit-abbey-free-gem.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "COMPONENT-abbey-free-frame",
@@ -723,7 +783,8 @@
       "sha256": "098c4b04933d6f76239e2d9bb4efa8d275c27b00c44455e71e4bd3dd4000a282",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/customization/abbey-free-frame.webp",
       "archivePath": "customization/candlelit-abbey-free-frame.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "COMPONENT-abbey-ornate-gem",
@@ -739,7 +800,8 @@
       "sha256": "ad99e6723602c8825b0e73441551bd8f9febae2c7570342183ab8053965fd637",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/customization/abbey-ornate-gem.webp",
       "archivePath": "customization/candlelit-abbey-ornate-gem.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "COMPONENT-abbey-ornate-frame",
@@ -755,7 +817,8 @@
       "sha256": "0a054a3ea66be3a2bbed6d25660c9a46d0c03a20e3082da6b5790ce5c9b82f1e",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/customization/abbey-ornate-frame.webp",
       "archivePath": "customization/candlelit-abbey-ornate-frame.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "GAME-05",
@@ -771,7 +834,8 @@
       "sha256": "0d4b88a60ba73b03bbddc07f7d9823a78696050d11d136f6474ab0defce65d54",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/rituals/light.webp",
       "archivePath": "rituals/connect-the-light-gameplay.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "GAME-06",
@@ -787,7 +851,8 @@
       "sha256": "91a14ebf8b4f731d9e2844356863a90ed25ae4e8754a93b59b2ae216a350de90",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/rituals/memory.webp",
       "archivePath": "rituals/gemstone-echoes-gameplay.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "GAME-07",
@@ -803,7 +868,8 @@
       "sha256": "4515c77da0160ad5ce687491521456e9df9dc7b8b6849f57313f5f222d062b5f",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/rituals/lantern.webp",
       "archivePath": "rituals/lantern-weave-gameplay.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "GAME-08",
@@ -819,7 +885,8 @@
       "sha256": "e631250e06caa050eda9cb69845e191f7d801d240bb1bec7184688148bad8ce8",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/rituals/completed.webp",
       "archivePath": "rituals/gemstone-echoes-completed-sequence.webp",
-      "kind": "Actual game screenshot"
+      "kind": "Actual game screenshot",
+      "includedInZip": true
     },
     {
       "id": "VID-02",
@@ -835,7 +902,8 @@
       "sha256": "89558875806d285412f7f44eeee04138f3b71bfb61fb63967876cdbfa60b261e",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/videos/sorting.mp4",
       "archivePath": "video-clips/sorting-gameplay-feature-clip.mp4",
-      "kind": "Video clip"
+      "kind": "Video clip",
+      "includedInZip": true
     },
     {
       "id": "VID-04",
@@ -851,7 +919,8 @@
       "sha256": "5c7bf9c86c773a066479ece01e3cd60ddd5cf95131c012ff7db0d99c65106a9e",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/videos/illumination.mp4",
       "archivePath": "video-clips/moonlit-window-illumination-feature-clip.mp4",
-      "kind": "Video clip"
+      "kind": "Video clip",
+      "includedInZip": true
     },
     {
       "id": "VID-06",
@@ -867,7 +936,8 @@
       "sha256": "629ef497257c781e9bf005e7baa46c25aff056458989b986094876131a1823c5",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/videos/light.mp4",
       "archivePath": "video-clips/connect-the-light-feature-clip.mp4",
-      "kind": "Video clip"
+      "kind": "Video clip",
+      "includedInZip": true
     },
     {
       "id": "VID-07",
@@ -883,7 +953,8 @@
       "sha256": "c05b2bc6293f29ef70900fb0b29a44f64ea7b1429fd4367dd64dd580755dd6f7",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/videos/memory.mp4",
       "archivePath": "video-clips/gemstone-echoes-feature-clip.mp4",
-      "kind": "Video clip"
+      "kind": "Video clip",
+      "includedInZip": true
     },
     {
       "id": "VID-08",
@@ -899,7 +970,8 @@
       "sha256": "fff028f971c328cf88e453b90c6ead1683ca956b59d77b95b2f9c99fdb36d1cf",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/videos/lantern.mp4",
       "archivePath": "video-clips/lantern-weave-feature-clip.mp4",
-      "kind": "Video clip"
+      "kind": "Video clip",
+      "includedInZip": true
     },
     {
       "id": "VID-09",
@@ -915,7 +987,26 @@
       "sha256": "ea030b2a200ccda7ab016fdd492fd7690cf73782bc42858b25c37078ed14d68b",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/videos/customization.mp4",
       "archivePath": "video-clips/customization-feature-clip.mp4",
-      "kind": "Video clip"
+      "kind": "Video clip",
+      "includedInZip": true
+    },
+    {
+      "id": "VID-TRAILER-V5",
+      "category": "official-trailer",
+      "title": "Gameplay trailer V5",
+      "alt": "Gameplay trailer V5 — authentic Gothic Gem Windows gameplay with included Candlelit Abbey Grand Restoration footage.",
+      "path": "press/ggw-cinematic-gameplay-trailer-1080p-v5.mp4",
+      "width": 1920,
+      "height": 1080,
+      "format": "MP4",
+      "bytes": 10896268,
+      "sha256": "35cec730e86af5c355b13d569181ff5c3fc2dfdba49a6d07dc2ab11e88e212ee",
+      "url": "https://gothicgemwindows.velvetandpixel.com/press/ggw-cinematic-gameplay-trailer-1080p-v5.mp4",
+      "archivePath": null,
+      "includedInZip": false,
+      "durationSeconds": 39,
+      "frameRate": 30,
+      "kind": "Gameplay trailer"
     }
   ]
 }
