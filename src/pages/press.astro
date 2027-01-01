@@ -21,6 +21,7 @@ const size = (bytes:number) => bytes < 1000000 ? `${Math.ceil(bytes/1000)} KB` :
     description="Approved Gothic Gem Windows descriptions, public artwork and media contact for press and creators."
   />
   <div class="wrap prose section">
+    <nav class="press-downloads" aria-label="Press kit quick links"><a class="button" href={url(kit.zipPath)} download>Download press kit ZIP · {size(kit.zipBytes)}</a><a class="text-link" href="#downloads">Browse media categories</a><a class="text-link" href={url("press/fact-sheet.txt")} download>Download fact sheet</a></nav>
     <section>
       <h2>At a glance</h2>
       <p>Previously known as Cursed Gem Windows. The Google Play package and your existing installation are unchanged.</p>
