@@ -12,7 +12,7 @@
     "Only individually approved public media is included.",
     "No image is stretched, cropped or enlarged for this kit. Dimensions describe the supplied files, not a claim of camera or generation-native resolution.",
     "Portrait screenshots remain portrait; artwork and screenshots are identified separately.",
-    "The supplied 1920 × 1080 title-free architectural compositions are the largest currently cleared landscape selections meeting the requested dimensions."
+    "The supplied 1920 × 1080 title-free Candlelit architectural composition is the currently cleared landscape selection meeting the requested dimensions."
   ],
   "limitations": [
     "The title-free Emerald Abyss press composition and eight older branded chapel composites are withheld from public distribution.",
@@ -99,22 +99,6 @@
       "sha256": "c47fde67a2a1fbc56a57bf104ef33d70aad509cab60a31fddad69df72833cd69",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/home/home-01.webp",
       "archivePath": "key-art/candlelit-chapel-title-free-landscape.webp",
-      "kind": "Promotional illustration"
-    },
-    {
-      "id": "HOME-16",
-      "category": "key-art",
-      "title": "Luminous cathedral — title-free landscape",
-      "alt": "Luminous opalescent cathedral arches framing the final invitation to explore the chapels.",
-      "path": "assets/game/home/home-16.webp",
-      "preview": "assets/game/home/home-16-600.webp",
-      "width": 1920,
-      "height": 1080,
-      "format": "WebP",
-      "bytes": 190276,
-      "sha256": "8f4540050c838f463589fee5bd408b9fc72cf52c5b2f6d7b6ce08989b6d6c541",
-      "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/home/home-16.webp",
-      "archivePath": "key-art/luminous-cathedral-title-free-landscape.webp",
       "kind": "Promotional illustration"
     },
     {

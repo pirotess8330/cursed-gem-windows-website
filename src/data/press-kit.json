@@ -1,7 +1,7 @@
 {
-  "assetCount": 57,
-  "zipBytes": 15137505,
-  "zipSha256": "9b3e593ca4b20006d0acbfa82b9422d521e8ece3c3f797f13b17924fd47d8ebc",
+  "assetCount": 56,
+  "zipBytes": 14946770,
+  "zipSha256": "34b62834c582c6ce48f5eeefa5db980ead789c6264b168f9d185c5486dcb19e8",
   "zipPath": "press/gothic-gem-windows-press-kit.zip",
   "assets": [
     {
@@ -82,22 +82,6 @@
       "sha256": "c47fde67a2a1fbc56a57bf104ef33d70aad509cab60a31fddad69df72833cd69",
       "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/home/home-01.webp",
       "archivePath": "key-art/candlelit-chapel-title-free-landscape.webp",
-      "kind": "Promotional illustration"
-    },
-    {
-      "id": "HOME-16",
-      "category": "key-art",
-      "title": "Luminous cathedral — title-free landscape",
-      "alt": "Luminous opalescent cathedral arches framing the final invitation to explore the chapels.",
-      "path": "assets/game/home/home-16.webp",
-      "preview": "assets/game/home/home-16-600.webp",
-      "width": 1920,
-      "height": 1080,
-      "format": "WebP",
-      "bytes": 190276,
-      "sha256": "8f4540050c838f463589fee5bd408b9fc72cf52c5b2f6d7b6ce08989b6d6c541",
-      "url": "https://gothicgemwindows.velvetandpixel.com/assets/game/home/home-16.webp",
-      "archivePath": "key-art/luminous-cathedral-title-free-landscape.webp",
       "kind": "Promotional illustration"
     },
     {
