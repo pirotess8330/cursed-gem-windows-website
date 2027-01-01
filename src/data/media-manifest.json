@@ -5285,5 +5285,31 @@
     "externalUrl": null,
     "poster": null,
     "captions": null
+  },
+  {
+    "id": "VID-TRAILER-V5",
+    "aliases": [],
+    "page": "/press/",
+    "section": "official-trailer",
+    "type": "video",
+    "filename": "ggw-cinematic-gameplay-trailer-1080p-v5.mp4",
+    "path": "press/ggw-cinematic-gameplay-trailer-1080p-v5.mp4",
+    "aspectRatio": "1920:1080",
+    "targetWidth": 1920,
+    "targetHeight": 1080,
+    "status": "approved-for-publication",
+    "source": "Owner explicitly approved this exact V5 file for public distribution January 1,2027.",
+    "alt": "Gameplay trailer V5 — authentic Gothic Gem Windows gameplay with included Candlelit Abbey Grand Restoration footage.",
+    "approval": "public-approved",
+    "notes": "Approved original bytes preserved,including audio,footage and artwork. Offered separately from the ZIP. The existing YouTube upload remains separate; no identity equivalence is claimed.",
+    "variants": [],
+    "externalUrl": null,
+    "poster": null,
+    "captions": null,
+    "expectedPath": "press/ggw-cinematic-gameplay-trailer-1080p-v5.mp4",
+    "duration": "PT39S",
+    "gallery": false,
+    "kind": "Gameplay trailer",
+    "category": "Press"
   }
 ]

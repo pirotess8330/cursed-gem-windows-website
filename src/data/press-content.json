@@ -111,7 +111,7 @@
     {
       "id": "video-clips",
       "title": "Gameplay video clips",
-      "description": "Short authentic feature clips, supplied separately from the official whole-game YouTube trailer. These are not a substitute for its missing cleared MP4 master.",
+      "description": "Short authentic feature clips, distinct from the separately downloadable Gameplay trailer V5 and the existing YouTube upload.",
       "assets": [
         "VID-02",
         "VID-04",
@@ -123,7 +123,7 @@
     }
   ],
   "officialTrailer": "https://www.youtube.com/watch?v=VG_yh284hEc",
-  "trailerDownload": null,
+  "trailerDownload": "https://gothicgemwindows.velvetandpixel.com/press/ggw-cinematic-gameplay-trailer-1080p-v5.mp4",
   "distributionNotes": [
     "Only individually approved public media is included.",
     "No image is stretched, cropped or enlarged for this kit. Dimensions describe the supplied files, not a claim of camera or generation-native resolution.",
@@ -133,7 +133,6 @@
   "limitations": [
     "The title-free Emerald Abyss press composition and eight older branded chapel composites are withheld from public distribution.",
     "Cleared original-resolution 1920 × 1080 or larger landscape showcases for all nine chapels require a Gaming Codex handoff.",
-    "The latest approved whole-game trailer MP4 has not been matched to the current public YouTube upload. Newer private-review files are not published here.",
     "An explicitly mode-labelled Peaceful capture and additional Abbey Grand assembly-in-progress captures require a verified Gaming Codex handoff."
   ],
   "factSheet": [
@@ -157,7 +156,10 @@
     "PURCHASES: Permanent one-time unlocks, not subscriptions. Consult Google Play and the in-game purchase screens for current regional prices.",
     "OFFLINE: Core puzzles work offline. Google Play purchases and purchase recovery require an online connection.",
     "SHORT DESCRIPTION: Find your light. Sort luminous jewels and discover intricate stained-glass windows in an atmospheric gothic fantasy puzzle game.",
-    "LONG DESCRIPTION: Journey through nine distinct chapels, from candlelit interiors to celestial worlds. Choose Peaceful or Challenge gameplay, restore collectible windows, encounter three gate mini-games and personalize your gemstones and frames. Four complete chapels form the free experience, with introductory levels in five additional premium worlds and optional one-time purchases."
+    "LONG DESCRIPTION: Journey through nine distinct chapels, from candlelit interiors to celestial worlds. Choose Peaceful or Challenge gameplay, restore collectible windows, encounter three gate mini-games and personalize your gemstones and frames. Four complete chapels form the free experience, with introductory levels in five additional premium worlds and optional one-time purchases.",
+    "DOWNLOADABLE TRAILER: Gameplay trailer V5 — MP4, 1920 × 1080, 30 fps, 39 seconds, 10,896,268 bytes. {site}{base}press/ggw-cinematic-gameplay-trailer-1080p-v5.mp4",
+    "YOUTUBE TRAILER: https://www.youtube.com/watch?v=VG_yh284hEc . This existing published upload is separate and is not claimed to be identical to Gameplay trailer V5.",
+    "PRESS KIT ZIP: The full V5 MP4 is offered separately to keep the archive lightweight. Its direct URL and metadata are included in the ZIP media indexes and README."
   ],
   "assetTitles": {
     "BRAND-03": "Official app icon",
@@ -190,5 +192,18 @@
     "VID-07": "Gemstone Echoes — feature clip",
     "VID-08": "Lantern Weave — feature clip",
     "VID-09": "Customization — feature clip"
+  },
+  "trailer": {
+    "id": "VID-TRAILER-V5",
+    "title": "Gameplay trailer V5",
+    "path": "press/ggw-cinematic-gameplay-trailer-1080p-v5.mp4",
+    "width": 1920,
+    "height": 1080,
+    "durationSeconds": 39,
+    "frameRate": 30,
+    "bytes": 10896268,
+    "sha256": "35cec730e86af5c355b13d569181ff5c3fc2dfdba49a6d07dc2ab11e88e212ee",
+    "approvedForPublicDistribution": true,
+    "approvedOn": "2027-01-01"
   }
 }
